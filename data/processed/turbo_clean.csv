@@ -1,0 +1,1801 @@
+price,url,brand,model,year,engine,mileage,city,car_age,mileage_per_year
+44500,https://turbo.az/autos/10240337-mercedes-c-300,Mercedes,C 300,2018,2.0,159000,Bakı,8,17666.666666666668
+39800,https://turbo.az/autos/10310389-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+13900,https://turbo.az/autos/10317152-jeep-compass,Jeep,Compass,2012,2.4,172000,Bakı,14,11466.666666666666
+94860,https://turbo.az/autos/10364679-porsche-cayenne,Porsche,Cayenne,2019,3.0,130000,Bakı,7,16250.0
+18500,https://turbo.az/autos/9816831-mercedes-s-55-amg,Mercedes,S 55 AMG,2004,5.4,228700,Bakı,22,9943.478260869566
+22500,https://turbo.az/autos/9897600-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+66900,https://turbo.az/autos/10098109-jetour-t2-i-dm,JETOUR,T2 i-DM,2025,1.5,0,Bakı,1,0.0
+43350,https://turbo.az/autos/10103559-mazda-cx-5,Mazda,CX-5,2022,2.0,67000,Bakı,4,13400.0
+104900,https://turbo.az/autos/10299862-bmw-x5,BMW,X5,2022,2.0,96000,Bakı,4,19200.0
+4100,https://turbo.az/autos/10358449-lada-vaz-21011,LADA,(VAZ) 21011,1982,1.3,20000,Qax,44,444.44444444444446
+18000,https://turbo.az/autos/10367126-chery-tiggo-2-pro,Chery,Tiggo 2 Pro,2022,1.5,80555,Bakı,4,16111.0
+27800,https://turbo.az/autos/10388420-kia-sportage,Kia,Sportage,2016,1.7,205194,Bakı,10,18654.0
+168130,https://turbo.az/autos/10090095-land-rover-range-rover,Land,Rover Range Rover,2021,3.0,60000,Bakı,5,10000.0
+52500,https://turbo.az/autos/10389368-land-rover-range-rover,Land,Rover Range Rover,2016,3.0,210000,Bakı,10,19090.909090909092
+28800,https://turbo.az/autos/9968835-toyota-corolla,Toyota,Corolla,2020,1.6,70000,Bakı,6,10000.0
+6400,https://turbo.az/autos/10399428-lada-vaz-2107,LADA,(VAZ) 2107,2007,1.7,97000,Bakı,19,4850.0
+18900,https://turbo.az/autos/10380283-mercedes-vito-111-cdi,Mercedes,Vito 111 CDI,2007,2.1,380000,Bakı,19,19000.0
+29500,https://turbo.az/autos/10350050-toyota-corolla,Toyota,Corolla,2020,1.6,100000,Bakı,6,14285.714285714286
+24800,https://turbo.az/autos/10224050-hyundai-accent,Hyundai,Accent,2021,1.6,69000,Bakı,5,11500.0
+45800,https://turbo.az/autos/10381658-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2014,2.7,150000,Bakı,12,11538.461538461539
+15500,https://turbo.az/autos/10399432-mercedes-e-240,Mercedes,E 240,2002,2.6,241000,Ağdam,24,9640.0
+21800,https://turbo.az/autos/10384751-chevrolet-equinox,Chevrolet,Equinox,2018,1.5,70000,Bakı,8,7777.777777777777
+5500,https://turbo.az/autos/10392209-lada-vaz-2107,LADA,(VAZ) 2107,1995,1.6,350000,Bakı,31,10937.5
+10800,https://turbo.az/autos/10398869-mercedes-e-240,Mercedes,E 240,2000,2.4,294500,Bakı,26,10907.407407407407
+7900,https://turbo.az/autos/10345134-opel-astra,Opel,Astra,1999,1.6,280000,Bakı,27,10000.0
+23000,https://turbo.az/autos/10399430-hyundai-elantra,Hyundai,Elantra,2020,2.0,115873,Bakı,6,16553.285714285714
+14500,https://turbo.az/autos/10399424-nissan-note,Nissan,Note,2015,1.2,167000,Bakı,11,13916.666666666666
+35000,https://turbo.az/autos/10392010-jeep-wrangler,Jeep,Wrangler,2011,3.8,208000,Bakı,15,13000.0
+20900,https://turbo.az/autos/9911210-ford-fusion-north-america,Ford,Fusion (North America),2020,1.5,160000,Bakı,6,22857.14285714286
+13500,https://turbo.az/autos/10399425-hyundai-sonata,Hyundai,Sonata,2008,2.0,221351,Bakı,18,11650.052631578947
+6500,https://turbo.az/autos/10399422-lada-vaz-niva,LADA,(VAZ) Niva,2010,1.7,55000,Gəncə,16,3235.294117647059
+46900,https://turbo.az/autos/10048576-toyota-corolla,Toyota,Corolla,2025,1.8,115,Bakı,1,57.5
+29300,https://turbo.az/autos/10307193-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2008,2.7,152100,Bakı,18,8005.263157894737
+63700,https://turbo.az/autos/10394601-toyota-rav4,Toyota,RAV4,2026,2.0,0,Bakı,0,0.0
+12000,https://turbo.az/autos/10399431-mercedes-c-200,Mercedes,C 200,1998,2.0,363000,Bakı,28,12517.241379310344
+25900,https://turbo.az/autos/9959644-changan-qiyuan-a05,Changan,Qiyuan A05,2025,1.5,0,Bakı,1,0.0
+38200,https://turbo.az/autos/9960051-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+198220,https://turbo.az/autos/10062024-toyota-land-cruiser,Toyota,Land Cruiser,2026,3.5,0,Bakı,0,0.0
+22500,https://turbo.az/autos/10177833-changan-eado,Changan,Eado,2025,1.5,0,Bakı,1,0.0
+44000,https://turbo.az/autos/10245260-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+15500,https://turbo.az/autos/9910410-volkswagen-golf,Volkswagen,Golf,2013,1.6,135000,Bakı,13,9642.857142857143
+36200,https://turbo.az/autos/10169263-porsche-cayenne,Porsche,Cayenne,2012,3.6,168000,Bakı,14,11200.0
+30500,https://turbo.az/autos/10340476-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2011,2.7,182000,Bakı,15,11375.0
+58650,https://turbo.az/autos/10377399-bmw-530e,BMW,530e,2020,2.0,98750,Bakı,6,14107.142857142857
+21800,https://turbo.az/autos/10384751-chevrolet-equinox,Chevrolet,Equinox,2018,1.5,70000,Bakı,8,7777.777777777777
+15200,https://turbo.az/autos/10385918-kia-rio,Kia,Rio,2012,1.4,207000,Sumqayıt,14,13800.0
+63750,https://turbo.az/autos/10387872-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2018,2.7,76000,Bakı,8,8444.444444444445
+14300,https://turbo.az/autos/10391889-hyundai-elantra-gt,Hyundai,Elantra GT,2013,1.8,170000,Bakı,13,12142.857142857143
+9000,https://turbo.az/autos/10353287-ford-transit,Ford,Transit,2000,2.5,315679,Qəbələ,26,11691.814814814816
+13800,https://turbo.az/autos/10399421-mercedes-e-200,Mercedes,E 200,2000,2.2,350000,Balakən,26,12962.962962962964
+39300,https://turbo.az/autos/10374219-kia-sorento,Kia,Sorento,2017,2.2,140000,Bakı,9,14000.0
+17500,https://turbo.az/autos/10380794-nissan-note,Nissan,Note,2019,1.2,41600,Bakı,7,5200.0
+16700,https://turbo.az/autos/10349204-hyundai-avante,Hyundai,Avante,2015,1.6,205000,Bakı,11,17083.333333333332
+13200,https://turbo.az/autos/10399407-toyota-yaris,Toyota,Yaris,2012,1.5,223200,Bakı,14,14880.0
+18500,https://turbo.az/autos/10399408-hyundai-accent,Hyundai,Accent,2017,1.6,173809,Bakı,9,17380.9
+22950,https://turbo.az/autos/10257075-volkswagen-touareg,Volkswagen,Touareg,2010,3.6,211400,Bakı,16,12435.29411764706
+25500,https://turbo.az/autos/10367054-ford-fusion-north-america,Ford,Fusion (North America),2020,2.0,180000,Bakı,6,25714.285714285714
+38900,https://turbo.az/autos/10351682-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+15700,https://turbo.az/autos/10334147-land-rover-discovery,Land,Rover Discovery,2005,2.7,390000,Bakı,21,17727.272727272728
+18500,https://turbo.az/autos/10289535-hyundai-elantra,Hyundai,Elantra,2016,2.0,160934,Bakı,10,14630.363636363636
+65400,https://turbo.az/autos/10355652-toyota-rav4,Toyota,RAV4,2026,2.0,0,Bakı,0,0.0
+25800,https://turbo.az/autos/10209213-toyota-corolla,Toyota,Corolla,2023,1.8,120000,Bakı,3,30000.0
+84500,https://turbo.az/autos/10391707-land-rover-range-rover,Land,Rover Range Rover,2019,3.0,157000,Bakı,7,19625.0
+53300,https://turbo.az/autos/10225821-mercedes-gl-350-4matic,Mercedes,GL 350 4MATIC,2013,3.0,253000,Bakı,13,18071.428571428572
+26400,https://turbo.az/autos/10221749-changan-oshan-x5-plus,Changan,Oshan X5 Plus,2026,1.5,0,Bakı,0,0.0
+7500,https://turbo.az/autos/10218685-lada-vaz-2104,LADA,(VAZ) 2104,2012,1.6,178000,Bakı,14,11866.666666666666
+17800,https://turbo.az/autos/10390744-ford-fusion-north-america,Ford,Fusion (North America),2013,2.0,248480,Bakı,13,17748.571428571428
+17300,https://turbo.az/autos/10392070-hyundai-accent,Hyundai,Accent,2015,1.6,185000,Bakı,11,15416.666666666666
+37200,https://turbo.az/autos/10026833-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+63750,https://turbo.az/autos/10397049-mercedes-e-400-4matic,Mercedes,E 400 4MATIC,2017,3.0,148429,Bakı,9,14842.9
+7400,https://turbo.az/autos/10399420-mitsubishi-pajero-io,Mitsubishi,Pajero io,2000,1.8,270000,Bakı,26,10000.0
+28000,https://turbo.az/autos/10232324-geely-atlas-pro,Geely,Atlas Pro,2022,1.5,42500,Bakı,4,8500.0
+46900,https://turbo.az/autos/9980289-baic-x7,Baic,X7,2025,1.5,0,Bakı,1,0.0
+134640,https://turbo.az/autos/9993667-mercedes-cle-200,Mercedes,CLE 200,2023,2.0,21000,Bakı,3,5250.0
+42500,https://turbo.az/autos/10090875-toyota-frontlander,Toyota,Frontlander,2025,2.0,0,Bakı,1,0.0
+182160,https://turbo.az/autos/10388925-mercedes-gle-450-e-4matic,Mercedes,GLE 450 e 4MATIC,2025,2.0,0,Bakı,1,0.0
+29160,https://turbo.az/autos/10045642-changan-qiyuan-a05,Changan,Qiyuan A05,2025,1.5,45000,Bakı,1,22500.0
+60000,https://turbo.az/autos/10242133-kia-sorento,Kia,Sorento,2023,1.6,24000,Bakı,3,6000.0
+16000,https://turbo.az/autos/10351289-chevrolet-cobalt,Chevrolet,Cobalt,2026,1.5,0,Bakı,0,0.0
+49500,https://turbo.az/autos/10351351-byd-sea-lion-06,BYD,Sea Lion 06,2025,1.5,1400,Bakı,1,700.0
+22800,https://turbo.az/autos/10369322-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,129162,Bakı,7,16145.25
+17500,https://turbo.az/autos/10383366-hyundai-sonata,Hyundai,Sonata,2010,2.4,224000,Bakı,16,13176.470588235294
+6900,https://turbo.az/autos/10387384-mercedes-e-220,Mercedes,E 220,1994,2.2,424000,Bakı,32,12848.484848484848
+27500,https://turbo.az/autos/10397954-changan-cs-55-plus,Changan,CS 55 Plus,2025,1.5,5300,Bakı,1,2650.0
+28000,https://turbo.az/autos/10232324-geely-atlas-pro,Geely,Atlas Pro,2022,1.5,42500,Bakı,4,8500.0
+54740,https://turbo.az/autos/10377787-toyota-corolla-cross,Toyota,Corolla Cross,2026,2.0,0,Bakı,0,0.0
+147143,https://turbo.az/autos/9193943-land-rover-range-rover,Land,Rover Range Rover,2018,5.0,71000,Bakı,8,7888.888888888889
+140590,https://turbo.az/autos/10318800-mercedes-v-300,Mercedes,V 300,2025,2.0,6000,Bakı,1,3000.0
+10500,https://turbo.az/autos/10316078-toyota-prius,Toyota,Prius,2008,1.5,300000,Bakı,18,15789.473684210527
+74500,https://turbo.az/autos/10003636-toyota-camry,Toyota,Camry,2025,2.5,0,Bakı,1,0.0
+19800,https://turbo.az/autos/10397034-ford-edge,Ford,Edge,2014,3.5,230000,Bakı,12,17692.30769230769
+21000,https://turbo.az/autos/10313103-ford-transit,Ford,Transit,2007,2.4,200000,Bakı,19,10000.0
+6950,https://turbo.az/autos/10399417-gaz-gazel-33021,GAZ,GAZel (33021),1998,2.4,250000,Bakı,28,8620.689655172413
+44200,https://turbo.az/autos/10391992-toyota-land-cruiser,Toyota,Land Cruiser,2009,5.7,289682,Bakı,17,16093.444444444445
+26500,https://turbo.az/autos/10241005-mercedes-vito-111-cdi,Mercedes,Vito 111 CDI,2009,2.1,210000,Bakı,17,11666.666666666666
+44500,https://turbo.az/autos/10391649-mercedes-cls-350,Mercedes,CLS 350,2011,3.5,131000,Bakı,15,8187.5
+45900,https://turbo.az/autos/9004802-mercedes-e-220-d,Mercedes,E 220 d,2016,2.0,169000,Bakı,10,15363.636363636364
+116500,https://turbo.az/autos/10029161-toyota-highlander,Toyota,Highlander,2025,2.5,0,Bakı,1,0.0
+60800,https://turbo.az/autos/9740520-mitsubishi-l200,Mitsubishi,L200,2025,2.4,0,Bakı,1,0.0
+103600,https://turbo.az/autos/10355962-toyota-land-cruiser,Toyota,Land Cruiser,2019,4.0,147500,Bakı,7,18437.5
+42900,https://turbo.az/autos/9910797-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+15500,https://turbo.az/autos/10399415-nissan-latio,Nissan,Latio,2017,1.2,99000,Sumqayıt,9,9900.0
+98600,https://turbo.az/autos/10331857-bmw-x5,BMW,X5,2019,3.0,51515,Bakı,7,6439.375
+9000,https://turbo.az/autos/10389342-mercedes-c-180,Mercedes,C 180,1999,1.8,500000,Bakı,27,17857.14285714286
+4600,https://turbo.az/autos/10383444-lada-vaz-2107,LADA,(VAZ) 2107,2003,1.6,125000,Bakı,23,5208.333333333333
+30800,https://turbo.az/autos/10399379-hyundai-grand-santa-fe,Hyundai,Grand Santa Fe,2014,2.2,187250,Bakı,12,14403.846153846154
+62500,https://turbo.az/autos/10399412-toyota-camry,Toyota,Camry,2025,2.0,0,Bakı,1,0.0
+28000,https://turbo.az/autos/10111829-mazda-cx-9,Mazda,CX-9,2014,3.7,183000,Bakı,12,14076.923076923076
+16500,https://turbo.az/autos/9713162-nissan-note,Nissan,Note,2017,1.2,48000,Bakı,9,4800.0
+38500,https://turbo.az/autos/10040632-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+23000,https://turbo.az/autos/10324124-changan-eado,Changan,Eado,2025,1.5,0,Bakı,1,0.0
+32700,https://turbo.az/autos/10362652-icar-v23,iCar,V23,2025,9000.0,126500,Bakı,1,63250.0
+23800,https://turbo.az/autos/9754951-mercedes-e-250-4matic,Mercedes,E 250 4MATIC,2013,2.1,290000,Bakı,13,20714.285714285714
+29900,https://turbo.az/autos/9882472-kia-sorento,Kia,Sorento,2016,2.0,179800,Bakı,10,16345.454545454546
+18500,https://turbo.az/autos/10288561-ford-transit,Ford,Transit,2008,2.2,189000,Bakı,18,9947.368421052632
+29600,https://turbo.az/autos/10346864-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2009,2.7,198000,Bakı,17,11000.0
+4100,https://turbo.az/autos/10358449-lada-vaz-21011,LADA,(VAZ) 21011,1982,1.3,20000,Qax,44,444.44444444444446
+11800,https://turbo.az/autos/10358784-kia-sorento,Kia,Sorento,2006,2.5,409000,Bakı,20,19476.190476190477
+51500,https://turbo.az/autos/10376700-genesis-g70,Genesis,G70,2022,2.0,56242,Bakı,4,11248.4
+28300,https://turbo.az/autos/10377905-changan-cs-55-plus,Changan,CS 55 Plus,2025,1.5,0,Bakı,1,0.0
+62500,https://turbo.az/autos/10399412-toyota-camry,Toyota,Camry,2025,2.0,0,Bakı,1,0.0
+28000,https://turbo.az/autos/10111829-mazda-cx-9,Mazda,CX-9,2014,3.7,183000,Bakı,12,14076.923076923076
+72250,https://turbo.az/autos/10377581-land-rover-rr-velar,Land,Rover RR Velar,2021,2.0,72800,Bakı,5,12133.333333333334
+7600,https://turbo.az/autos/10373016-opel-astra,Opel,Astra,2000,1.6,123212,Bakı,26,4563.407407407408
+7500,https://turbo.az/autos/10399362-mg-6,MG,6,2014,1.8,294000,Bakı,12,22615.384615384617
+12500,https://turbo.az/autos/10399404-nissan-sunny,Nissan,Sunny,2014,1.5,218000,Bakı,12,16769.23076923077
+10500,https://turbo.az/autos/10335121-gac-trumpchi-ga5,GAC,Trumpchi GA5,2014,2.0,188400,Bakı,12,14492.307692307691
+22000,https://turbo.az/autos/10389330-gaz-gazel-next-a21r32-30,GAZ,GAZel Next A21R32-30,2020,2.8,143000,Bakı,6,20428.571428571428
+27000,https://turbo.az/autos/10047888-lincoln-mkz,Lincoln,MKZ,2019,2.0,54718,Bakı,7,6839.75
+9000,https://turbo.az/autos/10399413-bmw-525,BMW,525,2002,2.5,333000,Sumqayıt,24,13320.0
+4800,https://turbo.az/autos/10393697-lada-vaz-21099,LADA,(VAZ) 21099,2001,1.5,379000,Sumqayıt,25,14576.923076923076
+38000,https://turbo.az/autos/10392000-bmw-530,BMW,530,2017,2.0,183241,Bakı,9,18324.1
+6400,https://turbo.az/autos/10399410-chevrolet-aveo,Chevrolet,Aveo,2006,1.4,207000,Lerik,20,9857.142857142857
+2300,https://turbo.az/autos/10399409-opel-vectra,Opel,Vectra,1995,1.8,190000,Qax,31,5937.5
+65300,https://turbo.az/autos/10090371-jetour-t2-i-dm,JETOUR,T2 i-DM,2025,1.5,0,Bakı,1,0.0
+3000,https://turbo.az/autos/10399396-lada-vaz-2106,LADA,(VAZ) 2106,1994,1.6,258055,Sabirabad,32,7819.848484848485
+32000,https://turbo.az/autos/10200607-toyota-corolla,Toyota,Corolla,2025,1.8,0,Bakı,1,0.0
+17500,https://turbo.az/autos/10305564-toyota-aqua,Toyota,Aqua,2018,1.5,167000,Bakı,8,18555.555555555555
+24700,https://turbo.az/autos/10283821-tesla-model-s,Tesla,Model S,2016,134000.0,126500,Bakı,10,11500.0
+6900,https://turbo.az/autos/10399401-lada-vaz-2107,LADA,(VAZ) 2107,2008,1.6,33000,Bakı,18,1736.842105263158
+7500,https://turbo.az/autos/10188026-volkswagen-passat,Volkswagen,Passat,2006,2.0,565000,Bakı,20,26904.761904761905
+35300,https://turbo.az/autos/10361303-bmw-530,BMW,530,2017,2.0,230000,Bakı,9,23000.0
+32000,https://turbo.az/autos/9978915-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+20300,https://turbo.az/autos/10116910-hyundai-accent,Hyundai,Accent,2019,1.4,88500,Bakı,7,11062.5
+24900,https://turbo.az/autos/9269427-changan-qiyuan-a05,Changan,Qiyuan A05,2025,1.5,0,Bakı,1,0.0
+20400,https://turbo.az/autos/9947015-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,0,Bakı,1,0.0
+24899,https://turbo.az/autos/9954966-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,0,Bakı,1,0.0
+23500,https://turbo.az/autos/10069230-kia-optima,Kia,Optima,2015,2.0,141000,Xırdalan,11,11750.0
+25400,https://turbo.az/autos/9844906-mercedes-e-280,Mercedes,E 280,2006,3.0,179400,Bakı,20,8542.857142857143
+67830,https://turbo.az/autos/10288053-toyota-camry,Toyota,Camry,2024,2.5,2300,Bakı,2,766.6666666666666
+10900,https://turbo.az/autos/10309135-renault-scenic,Renault,Scenic,2010,1.5,295000,Bakı,16,17352.941176470587
+15500,https://turbo.az/autos/10343170-kia-rio,Kia,Rio,2013,1.6,196000,Gəncə,13,14000.0
+26500,https://turbo.az/autos/10345897-audi-a5,Audi,A5,2015,2.0,120000,Bakı,11,10000.0
+16500,https://turbo.az/autos/10352573-toyota-aqua,Toyota,Aqua,2019,1.5,135000,Bakı,7,16875.0
+25500,https://turbo.az/autos/10353148-ford-transit,Ford,Transit,2007,2.4,212028,Bakı,19,10601.4
+26500,https://turbo.az/autos/10382450-mercedes-vito-115-cdi,Mercedes,Vito 115 CDI,2008,2.1,270000,Bakı,18,14210.526315789473
+20300,https://turbo.az/autos/10116910-hyundai-accent,Hyundai,Accent,2019,1.4,88500,Bakı,7,11062.5
+19900,https://turbo.az/autos/10360761-lexus-gx-470,Lexus,GX 470,2007,4.7,245000,Bakı,19,12250.0
+75500,https://turbo.az/autos/9760545-hyundai-grandeur,Hyundai,Grandeur,2023,1.6,29000,Bakı,3,7250.0
+38800,https://turbo.az/autos/10058859-toyota-corolla-cross,Toyota,Corolla Cross,2025,2.0,0,Bakı,1,0.0
+25500,https://turbo.az/autos/10352681-nissan-kicks,Nissan,Kicks,2019,1.6,45000,Bakı,7,5625.0
+24800,https://turbo.az/autos/10374066-ford-transit,Ford,Transit,2008,2.4,213000,Bakı,18,11210.526315789473
+17300,https://turbo.az/autos/10396968-ford-transit,Ford,Transit,2007,2.5,232000,Bakı,19,11600.0
+38250,https://turbo.az/autos/10303297-toyota-corolla-cross,Toyota,Corolla Cross,2026,2.0,0,Bakı,0,0.0
+36800,https://turbo.az/autos/10368311-kia-sorento,Kia,Sorento,2016,2.0,89000,Bakı,10,8090.909090909091
+78710,https://turbo.az/autos/9847399-lynk-co-900,Lynk,& Co 900,2025,1.5,0,Bakı,1,0.0
+11000,https://turbo.az/autos/10389323-opel-astra,Opel,Astra,2006,1.3,320000,Şəki,20,15238.095238095239
+31800,https://turbo.az/autos/10307662-kia-sorento,Kia,Sorento,2014,2.4,150500,Bakı,12,11576.923076923076
+93670,https://turbo.az/autos/10377765-toyota-rav4,Toyota,RAV4,2026,2.5,0,Bakı,0,0.0
+49000,https://turbo.az/autos/10399402-mercedes-e-300-4matic,Mercedes,E 300 4MATIC,2016,2.0,113000,Bakı,10,10272.727272727272
+31450,https://turbo.az/autos/10219841-changan-uni-z,Changan,Uni-Z,2026,1.5,0,Bakı,0,0.0
+33900,https://turbo.az/autos/10072402-changan-cs-55-plus,Changan,CS 55 Plus,2026,1.5,0,Bakı,0,0.0
+29500,https://turbo.az/autos/10307042-ford-transit,Ford,Transit,2011,2.4,210000,Bakı,15,13125.0
+30974,https://turbo.az/autos/10303305-toyota-corolla,Toyota,Corolla,2026,1.8,0,Bakı,0,0.0
+54553,https://turbo.az/autos/10303294-toyota-camry,Toyota,Camry,2026,2.0,0,Bakı,0,0.0
+27795,https://turbo.az/autos/10240580-changan-cs-55-plus,Changan,CS 55 Plus,2026,1.5,0,Bakı,0,0.0
+29500,https://turbo.az/autos/10399399-hyundai-sonata,Hyundai,Sonata,2018,2.0,97000,Bakı,8,10777.777777777777
+90499,https://turbo.az/autos/10131945-lynk-co-900,Lynk,& Co 900,2026,1.5,0,Bakı,0,0.0
+13700,https://turbo.az/autos/10170793-nissan-tiida,Nissan,Tiida,2008,1.6,130000,Bakı,18,6842.105263157895
+49546,https://turbo.az/autos/10389243-toyota-camry,Toyota,Camry,2026,2.0,0,Bakı,0,0.0
+91000,https://turbo.az/autos/9729497-toyota-highlander,Toyota,Highlander,2025,2.5,0,Bakı,1,0.0
+88700,https://turbo.az/autos/10026997-toyota-land-cruiser,Toyota,Land Cruiser,2016,4.5,239000,Bakı,10,21727.272727272728
+50000,https://turbo.az/autos/10067063-jetour-x90-plus,JETOUR,X90 PLUS,2024,1.6,0,Bakı,2,0.0
+50500,https://turbo.az/autos/10341971-tesla-model-y,Tesla,Model Y,2024,16000.0,126500,Bakı,2,42166.666666666664
+67500,https://turbo.az/autos/9202393-mitsubishi-l200,Mitsubishi,L200,2021,2.4,74000,Bakı,5,12333.333333333334
+17000,https://turbo.az/autos/9913003-ford-fusion-north-america,Ford,Fusion (North America),2014,1.5,148000,Bakı,12,11384.615384615385
+35900,https://turbo.az/autos/10033347-mercedes-vito-116-cdi,Mercedes,Vito 116 CDI,2015,2.1,361236,Bakı,11,30103.0
+17000,https://turbo.az/autos/10172984-chevrolet-malibu,Chevrolet,Malibu,2017,1.5,350000,Xırdalan,9,35000.0
+34000,https://turbo.az/autos/10348307-lada-vaz-niva,LADA,(VAZ) Niva,2025,1.7,250,Bakı,1,125.0
+40000,https://turbo.az/autos/10361958-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,11000,Bakı,1,5500.0
+81430,https://turbo.az/autos/10373234-toyota-land-cruiser,Toyota,Land Cruiser,2018,4.0,182000,Bakı,8,20222.222222222223
+16900,https://turbo.az/autos/10396985-chevrolet-cruze,Chevrolet,Cruze,2018,1.4,206000,Bakı,8,22888.88888888889
+4900,https://turbo.az/autos/10393096-lada-vaz-2107,LADA,(VAZ) 2107,2004,1.6,150000,Bakı,22,6521.739130434783
+99297,https://turbo.az/autos/10389276-lynk-co-900,Lynk,& Co 900,2026,2.0,0,Bakı,0,0.0
+66810,https://turbo.az/autos/10009964-toyota-land-cruiser,Toyota,Land Cruiser,2012,4.0,34000,Bakı,14,2266.6666666666665
+24300,https://turbo.az/autos/9500932-changan-eado,Changan,Eado,2025,1.5,0,Bakı,1,0.0
+20900,https://turbo.az/autos/10399400-hyundai-ix35,Hyundai,ix35,2013,2.0,188000,Bakı,13,13428.57142857143
+23159,https://turbo.az/autos/10072288-changan-qiyuan-q05,Changan,Qiyuan Q05,2026,0.0,126500,Bakı,0,126500.0
+62050,https://turbo.az/autos/10303314-toyota-rav4,Toyota,RAV4,2026,2.0,0,Bakı,0,0.0
+20500,https://turbo.az/autos/10399391-mercedes-e-220,Mercedes,E 220,2007,2.2,300000,Zaqatala,19,15000.0
+31300,https://turbo.az/autos/9825262-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+17200,https://turbo.az/autos/10399392-toyota-aqua,Toyota,Aqua,2017,1.5,130000,Gəncə,9,13000.0
+9900,https://turbo.az/autos/10327045-volkswagen-passat,Volkswagen,Passat,2010,2.0,343000,Bakı,16,20176.470588235294
+7400,https://turbo.az/autos/10399388-lada-vaz-2107,LADA,(VAZ) 2107,2007,1.6,96000,Bakı,19,4800.0
+52200,https://turbo.az/autos/10017479-lynk-co-08,Lynk,& Co 08,2025,1.5,0,Bakı,1,0.0
+11800,https://turbo.az/autos/10300010-ford-transit,Ford,Transit,1997,2.5,211245,Bərdə,29,7041.5
+7500,https://turbo.az/autos/10399393-renault-logan,Renault,Logan,2013,1.6,450000,Xırdalan,13,32142.85714285714
+22100,https://turbo.az/autos/10374106-hyundai-accent,Hyundai,Accent,2019,1.4,89300,Bakı,7,11162.5
+4900,https://turbo.az/autos/10391737-lada-vaz-2107,LADA,(VAZ) 2107,2005,1.6,215000,Sumqayıt,21,9772.727272727272
+7900,https://turbo.az/autos/10377638-opel-astra,Opel,Astra,1998,1.8,357000,Bakı,28,12310.344827586207
+20700,https://turbo.az/autos/10399394-kia-k3,Kia,K3,2017,1.6,108000,Bakı,9,10800.0
+9500,https://turbo.az/autos/10396706-nissan-sunny,Nissan,Sunny,2006,1.6,219000,Bakı,20,10428.57142857143
+61030,https://turbo.az/autos/10393615-lexus-es-300h,Lexus,ES 300h,2022,2.5,59000,Bakı,4,11800.0
+33333,https://turbo.az/autos/10280766-toyota-raize,Toyota,Raize,2022,1.2,33421,Bakı,4,6684.2
+19900,https://turbo.az/autos/10387860-chevrolet-equinox,Chevrolet,Equinox,2018,1.5,172000,Gəncə,8,19111.11111111111
+37700,https://turbo.az/autos/10392470-kia-sorento,Kia,Sorento,2016,2.0,126000,Bakı,10,11454.545454545454
+146000,https://turbo.az/autos/7967830-hyundai-county,Hyundai,County,2025,3.9,0,Bakı,1,0.0
+75000,https://turbo.az/autos/10010293-jaecoo-j8,JAECOO,J8,2025,1.5,0,Bakı,1,0.0
+250000,https://turbo.az/autos/10056249-nissan-patrol,Nissan,Patrol,2023,5.6,32000,Bakı,3,8000.0
+71082,https://turbo.az/autos/10221724-mini-cooper-se,Mini,Cooper SE,2025,0.0,126500,Bakı,1,63250.0
+28200,https://turbo.az/autos/10211613-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,0,Bakı,1,0.0
+32000,https://turbo.az/autos/10217244-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2005,4.0,81000,Bakı,21,3681.818181818182
+10900,https://turbo.az/autos/10328545-kawasaki-vn-1700-vulcan,Kawasaki,VN 1700 Vulcan,2004,15003.0,31464,Bakı,22,1368.0
+16200,https://turbo.az/autos/10333904-hyundai-tucson,Hyundai,Tucson,2007,2.0,205000,Bakı,19,10250.0
+28000,https://turbo.az/autos/10360063-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,27000,Sumqayıt,1,13500.0
+18500,https://turbo.az/autos/10370303-chevrolet-monza,Chevrolet,Monza,2023,1.3,116000,Bakı,3,29000.0
+20900,https://turbo.az/autos/10375600-hyundai-avante,Hyundai,Avante,2017,1.6,124000,Bakı,9,12400.0
+21500,https://turbo.az/autos/10397747-mitsubishi-pajero,Mitsubishi,Pajero,2011,3.5,236000,Bakı,15,14750.0
+37700,https://turbo.az/autos/10392470-kia-sorento,Kia,Sorento,2016,2.0,126000,Bakı,10,11454.545454545454
+15000,https://turbo.az/autos/10399390-mercedes-vito-110-cdi,Mercedes,Vito 110 CDI,2001,2.1,725000,Şəmkir,25,27884.615384615383
+14900,https://turbo.az/autos/10398039-hyundai-elantra,Hyundai,Elantra,2014,1.8,416000,Bakı,12,32000.0
+28500,https://turbo.az/autos/10364484-kia-k3,Kia,K3,2019,1.6,147000,Bakı,7,18375.0
+24300,https://turbo.az/autos/10393280-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2008,2.7,174000,Gəncə,18,9157.894736842105
+7300,https://turbo.az/autos/10395123-mercedes-c-200,Mercedes,C 200,1995,2.0,325650,Bakı,31,10176.5625
+49218,https://turbo.az/autos/10334861-changan-deepal-g318,Changan,Deepal G318,2026,1.5,0,Bakı,0,0.0
+18700,https://turbo.az/autos/10381519-ford-fusion-north-america,Ford,Fusion (North America),2019,1.5,147422,Bakı,7,18427.75
+45000,https://turbo.az/autos/10336246-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2015,2.7,248000,Bakı,11,20666.666666666668
+26500,https://turbo.az/autos/10371473-changan-qiyuan-a05,Changan,Qiyuan A05,2025,1.5,15224,Bakı,1,7612.0
+10500,https://turbo.az/autos/10379463-toyota-prius,Toyota,Prius,2006,1.5,252449,Bakı,20,12021.380952380952
+2950,https://turbo.az/autos/10399382-tofas-sahin,Tofas,Sahin,2004,1.6,254687,Bakı,22,11073.347826086956
+199000,https://turbo.az/autos/10377204-bmw-x7,BMW,X7,2024,3.0,53000,Bakı,2,17666.666666666668
+60000,https://turbo.az/autos/10242133-kia-sorento,Kia,Sorento,2023,1.6,24000,Bakı,3,6000.0
+178500,https://turbo.az/autos/9652220-bentley-bentayga,Bentley,Bentayga,2016,6.0,50000,Bakı,10,4545.454545454545
+49900,https://turbo.az/autos/9996548-hyundai-tucson-l,Hyundai,Tucson L,2025,2.0,0,Bakı,1,0.0
+89590,https://turbo.az/autos/10377744-toyota-rav4,Toyota,RAV4,2026,2.5,0,Bakı,0,0.0
+19000,https://turbo.az/autos/10387589-kia-optima,Kia,Optima,2014,2.4,130000,Bakı,12,10000.0
+66900,https://turbo.az/autos/10352804-toyota-rav4,Toyota,RAV4,2026,2.0,0,Bakı,0,0.0
+6700,https://turbo.az/autos/10399384-lada-vaz-2115,LADA,(VAZ) 2115,2007,1.6,310000,Masallı,19,15500.0
+21300,https://turbo.az/autos/10399385-jeep-renegade,Jeep,Renegade,2019,1.4,104000,Bakı,7,13000.0
+3200,https://turbo.az/autos/10399387-daewoo-nexia,Daewoo,Nexia,2005,1.5,169600,Goranboy,21,7709.090909090909
+11000,https://turbo.az/autos/10387195-lada-vaz-priora,LADA,(VAZ) Priora,2015,1.6,123000,Biləsuvar,11,10250.0
+15500,https://turbo.az/autos/10399210-toyota-prius,Toyota,Prius,2010,1.8,230000,Bakı,16,13529.411764705883
+169874,https://turbo.az/autos/9832447-mercedes-e-350-e,Mercedes,E 350 e,2025,2.0,0,Bakı,1,0.0
+9500,https://turbo.az/autos/10033335-mercedes-c-270,Mercedes,C 270,2003,2.7,669968,Sumqayıt,23,27915.333333333332
+30100,https://turbo.az/autos/10084851-hyundai-elantra,Hyundai,Elantra,2026,1.5,0,Bakı,0,0.0
+20300,https://turbo.az/autos/10392071-mitsubishi-pajero,Mitsubishi,Pajero,2007,3.0,278021,Xırdalan,19,13901.05
+16500,https://turbo.az/autos/10243199-kia-sportage,Kia,Sportage,2009,2.0,315000,Bakı,17,17500.0
+23000,https://turbo.az/autos/10339358-hyundai-sonata,Hyundai,Sonata,2015,2.0,189000,Bakı,11,15750.0
+16300,https://turbo.az/autos/10346837-ford-escape,Ford,Escape,2016,1.5,240000,Bakı,10,21818.18181818182
+23500,https://turbo.az/autos/10360487-ford-fusion-north-america,Ford,Fusion (North America),2018,2.0,161354,Bakı,8,17928.222222222223
+21900,https://turbo.az/autos/10361190-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,51700,Bakı,7,6462.5
+27000,https://turbo.az/autos/10365148-toyota-rav4,Toyota,RAV4,2011,2.0,111386,Bakı,15,6961.625
+23500,https://turbo.az/autos/10386750-kia-sportage,Kia,Sportage,2014,2.0,112000,Bakı,12,8615.384615384615
+12000,https://turbo.az/autos/10391287-mercedes-e-220,Mercedes,E 220,1999,2.2,422000,Bakı,27,15071.42857142857
+14500,https://turbo.az/autos/10356431-volkswagen-passat-cc,Volkswagen,Passat CC,2012,1.8,233000,Sumqayıt,14,15533.333333333334
+13200,https://turbo.az/autos/10399386-chevrolet-cruze,Chevrolet,Cruze,2016,1.4,180000,Bakı,10,16363.636363636364
+14400,https://turbo.az/autos/10343655-lada-vaz-priora,LADA,(VAZ) Priora,2018,1.6,171334,Bakı,8,19037.11111111111
+64500,https://turbo.az/autos/10297366-toyota-camry,Toyota,Camry,2026,2.0,0,Bakı,0,0.0
+42500,https://turbo.az/autos/9568575-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+21300,https://turbo.az/autos/10351005-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,1988,Bakı,1,994.0
+96730,https://turbo.az/autos/10385934-mercedes-e-300-e-4matic,Mercedes,E 300 e 4MATIC,2022,2.0,58000,Bakı,4,11600.0
+37500,https://turbo.az/autos/9391451-ford-edge,Ford,Edge,2019,2.0,98000,Bakı,7,12250.0
+12000,https://turbo.az/autos/10399383-toyota-prius,Toyota,Prius,2005,1.5,418429,Bakı,21,19019.5
+19800,https://turbo.az/autos/9856650-mercedes-vito-115-cdi,Mercedes,Vito 115 CDI,2007,2.1,480000,Bakı,19,24000.0
+25800,https://turbo.az/autos/10379067-bmw-x5,BMW,X5,2008,3.0,260000,Bakı,18,13684.21052631579
+55500,https://turbo.az/autos/10367436-mercedes-s-350-d-4matic,Mercedes,S 350 d 4MATIC,2014,3.0,190331,Bakı,12,14640.846153846154
+9800,https://turbo.az/autos/10399380-mercedes-200-d,Mercedes,200 D,1992,2.0,268000,Bakı,34,7657.142857142857
+12400,https://turbo.az/autos/10358654-chevrolet-cruze,Chevrolet,Cruze,2016,1.4,140000,Bakı,10,12727.272727272728
+36000,https://turbo.az/autos/10232121-ford-mustang,Ford,Mustang,2019,2.3,92000,Bakı,7,11500.0
+69500,https://turbo.az/autos/10314716-kia-sorento,Kia,Sorento,2024,1.6,10400,Bakı,2,3466.6666666666665
+28700,https://turbo.az/autos/10399367-honda-accord,Honda,Accord,2016,2.0,288633,Bakı,10,26239.363636363636
+22900,https://turbo.az/autos/10399375-hyundai-sonata,Hyundai,Sonata,2014,2.4,198000,Şəki,12,15230.76923076923
+32500,https://turbo.az/autos/10345772-hyundai-elantra,Hyundai,Elantra,2023,1.6,27000,Bakı,3,6750.0
+4800,https://turbo.az/autos/10395434-lada-vaz-2107,LADA,(VAZ) 2107,2004,1.6,387000,Yevlax,22,16826.08695652174
+22200,https://turbo.az/autos/10242823-hyundai-elantra,Hyundai,Elantra,2017,1.6,193121,Bakı,9,19312.1
+16300,https://turbo.az/autos/10345269-nissan-sentra,Nissan,Sentra,2014,1.8,151000,Bakı,12,11615.384615384615
+16300,https://turbo.az/autos/10199183-nissan-note,Nissan,Note,2017,1.2,61000,Bakı,9,6100.0
+16400,https://turbo.az/autos/9664640-nissan-note,Nissan,Note,2017,1.2,44500,Bakı,9,4450.0
+39900,https://turbo.az/autos/8965631-lynk-co-06,Lynk,& Co 06,2025,1.5,0,Bakı,1,0.0
+37800,https://turbo.az/autos/10114797-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+75000,https://turbo.az/autos/10334485-jaecoo-j8,JAECOO,J8,2026,1.5,0,Bakı,0,0.0
+89500,https://turbo.az/autos/10373716-toyota-rav4,Toyota,RAV4,2026,2.5,0,Gəncə,0,0.0
+31900,https://turbo.az/autos/9986140-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+72000,https://turbo.az/autos/10317663-mercedes-cls-300,Mercedes,CLS 300,2019,2.0,114000,Bakı,7,14250.0
+47500,https://turbo.az/autos/10329800-mg-7,MG,7,2024,2.0,11500,Bakı,2,3833.3333333333335
+39500,https://turbo.az/autos/10339748-mercedes-ml-350-4matic,Mercedes,ML 350 4MATIC,2012,3.5,98000,Bakı,14,6533.333333333333
+31400,https://turbo.az/autos/10356675-hyundai-sonata,Hyundai,Sonata,2021,1.6,96000,Naxçıvan,5,16000.0
+22200,https://turbo.az/autos/10369854-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,84600,Bakı,7,10575.0
+14500,https://turbo.az/autos/10372583-mercedes-e-320,Mercedes,E 320,2005,3.0,397000,Bakı,21,18045.454545454544
+15300,https://turbo.az/autos/10388022-lada-vaz-niva,LADA,(VAZ) Niva,2015,1.7,150000,Bakı,11,12500.0
+16300,https://turbo.az/autos/10199183-nissan-note,Nissan,Note,2017,1.2,61000,Bakı,9,6100.0
+16400,https://turbo.az/autos/9664640-nissan-note,Nissan,Note,2017,1.2,44500,Bakı,9,4450.0
+16500,https://turbo.az/autos/10378540-toyota-aurion,Toyota,Aurion,2011,3.5,175000,Bakı,15,10937.5
+8800,https://turbo.az/autos/10399324-chevrolet-aveo,Chevrolet,Aveo,2011,1.4,207834,Bakı,15,12989.625
+21300,https://turbo.az/autos/10285871-chevrolet-malibu,Chevrolet,Malibu,2023,1.5,134000,Gəncə,3,33500.0
+41000,https://turbo.az/autos/10399372-hyundai-sonata,Hyundai,Sonata,2021,2.0,17000,Xırdalan,5,2833.3333333333335
+27200,https://turbo.az/autos/10391659-changan-oshan-x5-plus,Changan,Oshan X5 Plus,2026,1.5,0,Bakı,0,0.0
+2850,https://turbo.az/autos/10399370-lada-vaz-21099,LADA,(VAZ) 21099,1998,1.6,206488,Şəmkir,28,7120.275862068966
+32800,https://turbo.az/autos/10399371-hyundai-santa-fe,Hyundai,Santa Fe,2017,2.0,188446,Bakı,9,18844.6
+38500,https://turbo.az/autos/9871616-kia-sorento,Kia,Sorento,2019,2.0,252000,Beyləqan,7,31500.0
+17500,https://turbo.az/autos/10199201-nissan-note,Nissan,Note,2017,1.2,53000,Bakı,9,5300.0
+17200,https://turbo.az/autos/9664870-nissan-note,Nissan,Note,2017,1.2,45750,Bakı,9,4575.0
+16000,https://turbo.az/autos/9757918-nissan-note,Nissan,Note,2017,1.2,50000,Bakı,9,5000.0
+15800,https://turbo.az/autos/9718534-nissan-note,Nissan,Note,2017,1.2,116000,Bakı,9,11600.0
+16500,https://turbo.az/autos/9713162-nissan-note,Nissan,Note,2017,1.2,48000,Bakı,9,4800.0
+17700,https://turbo.az/autos/9815977-nissan-note,Nissan,Note,2020,1.2,52000,Bakı,6,7428.571428571428
+17300,https://turbo.az/autos/9664673-nissan-note,Nissan,Note,2017,1.2,51400,Bakı,9,5140.0
+6500,https://turbo.az/autos/10390210-lifan-x60,Lifan,X60,2012,1.8,183358,Sabirabad,14,12223.866666666667
+20900,https://turbo.az/autos/10382023-cadillac-srx,Cadillac,SRX,2010,3.0,110000,Bakı,16,6470.588235294118
+100000,https://turbo.az/autos/10315913-bmw-x5,BMW,X5,2022,2.0,100000,Bakı,4,20000.0
+19000,https://turbo.az/autos/10399357-kamaz-55111,KamAz,55111,1983,11.0,600000,Bakı,43,13636.363636363636
+35500,https://turbo.az/autos/10399368-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2011,2.7,172000,Bakı,15,10750.0
+18800,https://turbo.az/autos/10329523-nissan-note,Nissan,Note,2017,1.2,58250,Bakı,9,5825.0
+17200,https://turbo.az/autos/10329020-nissan-note,Nissan,Note,2017,1.2,55200,Bakı,9,5520.0
+47770,https://turbo.az/autos/9509416-toyota-corolla,Toyota,Corolla,2026,1.8,0,Bakı,0,0.0
+149000,https://turbo.az/autos/9558564-samauto-hd50,SamAuto,HD50,2025,5.2,0,Bakı,1,0.0
+25500,https://turbo.az/autos/9892984-changan-eado,Changan,Eado,2025,1.5,0,Bakı,1,0.0
+55500,https://turbo.az/autos/10367436-mercedes-s-350-d-4matic,Mercedes,S 350 d 4MATIC,2014,3.0,190331,Bakı,12,14640.846153846154
+25900,https://turbo.az/autos/9744777-hyundai-tucson,Hyundai,Tucson,2016,2.0,81300,Bakı,10,7390.909090909091
+17900,https://turbo.az/autos/10288275-chevrolet-trax,Chevrolet,Trax,2017,1.4,139000,Gəncə,9,13900.0
+13500,https://turbo.az/autos/10313528-kia-sorento,Kia,Sorento,2004,2.5,280555,Bakı,22,12198.04347826087
+29600,https://turbo.az/autos/10343459-bmw-528,BMW,528,2015,2.0,113000,Bakı,11,9416.666666666666
+21000,https://turbo.az/autos/10390324-kia-cerato,Kia,Cerato,2013,2.0,260000,Bakı,13,18571.428571428572
+17000,https://turbo.az/autos/10391279-chevrolet-cruze,Chevrolet,Cruze,2018,1.4,171000,Bakı,8,19000.0
+22200,https://turbo.az/autos/10391622-mitsubishi-pajero,Mitsubishi,Pajero,2008,3.0,195000,Bakı,18,10263.157894736842
+26800,https://turbo.az/autos/10394987-bmw-528,BMW,528,2016,2.0,128000,Bakı,10,11636.363636363636
+17200,https://turbo.az/autos/10329020-nissan-note,Nissan,Note,2017,1.2,55200,Bakı,9,5520.0
+14600,https://turbo.az/autos/10294324-nissan-march,Nissan,March,2018,1.2,63981,Bakı,8,7109.0
+17300,https://turbo.az/autos/10286412-nissan-note,Nissan,Note,2017,1.2,58259,Bakı,9,5825.9
+14000,https://turbo.az/autos/10286331-nissan-note,Nissan,Note,2014,1.2,146238,Bakı,12,11249.076923076924
+14500,https://turbo.az/autos/10286213-nissan-march,Nissan,March,2017,1.2,54322,Bakı,9,5432.2
+19500,https://turbo.az/autos/10252527-nissan-note,Nissan,Note,2017,1.2,64278,Bakı,9,6427.8
+16200,https://turbo.az/autos/10209270-nissan-note,Nissan,Note,2018,1.2,68700,Bakı,8,7633.333333333333
+18200,https://turbo.az/autos/10208102-nissan-note,Nissan,Note,2019,1.2,58000,Bakı,7,7250.0
+15400,https://turbo.az/autos/8762246-nissan-note,Nissan,Note,2016,1.2,38440,Bakı,10,3494.5454545454545
+44900,https://turbo.az/autos/10335300-tesla-model-3,Tesla,Model 3,2024,6400.0,126500,Bakı,2,42166.666666666664
+15900,https://turbo.az/autos/10379424-nissan-juke,Nissan,Juke,2013,1.6,120000,Bakı,13,8571.42857142857
+26400,https://turbo.az/autos/10351391-hyundai-grandeur,Hyundai,Grandeur,2014,2.2,173000,Bakı,12,13307.692307692309
+54000,https://turbo.az/autos/10360636-land-rover-range-rover,Land,Rover Range Rover,2017,3.0,164000,Bakı,9,16400.0
+18200,https://turbo.az/autos/10274450-toyota-camry,Toyota,Camry,2010,2.5,198699,Bakı,16,11688.176470588236
+19500,https://turbo.az/autos/10326081-nissan-note,Nissan,Note,2019,1.2,59300,Bakı,7,7412.5
+17100,https://turbo.az/autos/10321625-nissan-note,Nissan,Note,2017,1.2,55290,Bakı,9,5529.0
+17200,https://turbo.az/autos/10284602-nissan-note,Nissan,Note,2018,1.2,73440,Bakı,8,8160.0
+17900,https://turbo.az/autos/10261646-nissan-note,Nissan,Note,2020,1.2,67300,Bakı,6,9614.285714285714
+16500,https://turbo.az/autos/10261558-nissan-note,Nissan,Note,2017,1.2,53300,Bakı,9,5330.0
+17500,https://turbo.az/autos/10257386-nissan-note,Nissan,Note,2018,1.2,75172,Bakı,8,8352.444444444445
+17200,https://turbo.az/autos/10199211-nissan-note,Nissan,Note,2017,1.2,52568,Bakı,9,5256.8
+17500,https://turbo.az/autos/9768635-nissan-note,Nissan,Note,2019,1.2,50000,Bakı,7,6250.0
+16900,https://turbo.az/autos/9713478-nissan-note,Nissan,Note,2016,1.2,41370,Bakı,10,3760.909090909091
+17500,https://turbo.az/autos/9666018-nissan-note,Nissan,Note,2018,1.2,50640,Bakı,8,5626.666666666667
+45900,https://turbo.az/autos/7805255-baic-x55-ii,Baic,X55 II,2025,1.5,0,Bakı,1,0.0
+21200,https://turbo.az/autos/9965125-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+27200,https://turbo.az/autos/10245280-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,0,Bakı,1,0.0
+4000,https://turbo.az/autos/10397249-mitsubishi-pajero,Mitsubishi,Pajero,1998,2.5,248000,Xırdalan,28,8551.724137931034
+47500,https://turbo.az/autos/9749738-bmw-x5,BMW,X5,2017,2.0,272000,Bakı,9,27200.0
+17900,https://turbo.az/autos/10259168-mitsubishi-asx,Mitsubishi,ASX,2014,2.0,185000,Bakı,12,14230.76923076923
+29500,https://turbo.az/autos/10307042-ford-transit,Ford,Transit,2011,2.4,210000,Bakı,15,13125.0
+37775,https://turbo.az/autos/10358333-hyundai-elantra,Hyundai,Elantra,2024,1.6,2200,Gəncə,2,733.3333333333334
+71400,https://turbo.az/autos/10371667-volvo-xc60,Volvo,XC60,2022,2.0,40450,Bakı,4,8090.0
+63750,https://turbo.az/autos/10387872-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2018,2.7,76000,Bakı,8,8444.444444444445
+13500,https://turbo.az/autos/10388176-nissan-note,Nissan,Note,2016,1.2,176000,Bakı,10,16000.0
+20900,https://turbo.az/autos/10398771-ford-fusion-north-america,Ford,Fusion (North America),2019,1.5,143800,Bakı,7,17975.0
+17500,https://turbo.az/autos/9450310-nissan-note,Nissan,Note,2018,1.2,38000,Bakı,8,4222.222222222223
+15500,https://turbo.az/autos/7972584-nissan-note,Nissan,Note,2016,1.2,33541,Bakı,10,3049.181818181818
+20700,https://turbo.az/autos/10390190-kia-optima,Kia,Optima,2013,2.0,190001,Sumqayıt,13,13571.5
+105060,https://turbo.az/autos/9679213-rox-polar-stone-01,ROX,(Polar Stone) 01,2025,1.5,0,Bakı,1,0.0
+64000,https://turbo.az/autos/10341878-bmw-530e,BMW,530e,2022,2.0,73500,Bakı,4,14700.0
+12900,https://turbo.az/autos/10338828-opel-corsa,Opel,Corsa,2015,1.4,243888,Sumqayıt,11,20324.0
+12000,https://turbo.az/autos/10399355-nissan-note,Nissan,Note,2012,1.6,103000,Bakı,14,6866.666666666667
+8200,https://turbo.az/autos/10399356-bmw-320,BMW,320,1997,2.0,674548,Bakı,29,22484.933333333334
+14500,https://turbo.az/autos/10393239-hyundai-sonata,Hyundai,Sonata,2008,2.0,243000,Bakı,18,12789.473684210527
+14900,https://turbo.az/autos/10368344-hyundai-sonata,Hyundai,Sonata,2008,2.4,284888,Sumqayıt,18,14994.105263157895
+15900,https://turbo.az/autos/10384155-hyundai-sonata,Hyundai,Sonata,2009,2.4,182888,Sumqayıt,17,10160.444444444445
+10900,https://turbo.az/autos/10399363-opel-astra,Opel,Astra,2009,1.4,222000,Gəncə,17,12333.333333333334
+15700,https://turbo.az/autos/10395148-hyundai-i10,Hyundai,i10,2014,1.3,151001,Sumqayıt,12,11615.461538461539
+13500,https://turbo.az/autos/10397630-toyota-camry,Toyota,Camry,2007,3.5,261001,Sumqayıt,19,13050.05
+30800,https://turbo.az/autos/10390824-kia-k7,Kia,K7,2016,2.2,206000,Bakı,10,18727.272727272728
+20400,https://turbo.az/autos/10065194-bmw-f-900-xr,BMW,F 900 XR,2020,0.9,13518,Bakı,6,1931.142857142857
+4000,https://turbo.az/autos/10358325-lada-vaz-2107,LADA,(VAZ) 2107,2004,1.6,31452,Bakı,22,1367.4782608695652
+5500,https://turbo.az/autos/10332590-mercedes-c-220,Mercedes,C 220,1994,2.2,515000,Bakı,32,15606.060606060606
+163200,https://turbo.az/autos/10374715-bmw-x7,BMW,X7,2023,3.0,68000,Bakı,3,17000.0
+72700,https://turbo.az/autos/10203324-voyah-passion,Voyah,Passion,2024,1.5,4000,Bakı,2,1333.3333333333333
+14200,https://turbo.az/autos/10167650-mazda-3,Mazda,3,2014,2.0,256000,Bakı,12,19692.30769230769
+27300,https://turbo.az/autos/10399354-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2008,2.7,202000,Bakı,18,10631.578947368422
+16300,https://turbo.az/autos/10390245-toyota-prius,Toyota,Prius,2012,1.8,258624,Bakı,14,17241.6
+19300,https://turbo.az/autos/10202578-hyundai-santa-fe,Hyundai,Santa Fe,2010,2.2,197000,Bakı,16,11588.235294117647
+45900,https://turbo.az/autos/9652708-kia-sportage,Kia,Sportage,2026,2.0,0,Bakı,0,0.0
+186912,https://turbo.az/autos/9974218-maserati-grecale-folgore,Maserati,Grecale Folgore,2025,0.0,126500,Bakı,1,63250.0
+61000,https://turbo.az/autos/10114827-hyundai-santa-fe,Hyundai,Santa Fe,2024,1.6,28000,Bakı,2,9333.333333333334
+47400,https://turbo.az/autos/10375140-toyota-land-cruiser,Toyota,Land Cruiser,2012,4.0,238789,Bakı,14,15919.266666666666
+43900,https://turbo.az/autos/9977862-mercedes-e-300,Mercedes,E 300,2016,2.0,151000,Bakı,10,13727.272727272728
+12122,https://turbo.az/autos/10337811-toyota-auris,Toyota,Auris,2008,1.4,363000,Sumqayıt,18,19105.263157894737
+33500,https://turbo.az/autos/10355728-ford-mustang,Ford,Mustang,2016,2.3,189101,Bakı,10,17191.0
+37500,https://turbo.az/autos/10356587-mercedes-viano,Mercedes,Viano,2013,3.5,105700,Bakı,13,7550.0
+38700,https://turbo.az/autos/10378507-kia-sorento,Kia,Sorento,2017,2.0,124000,Bakı,9,12400.0
+30500,https://turbo.az/autos/10387370-volkswagen-id-6-crozz,Volkswagen,ID.6 Crozz,2022,92000.0,126500,Bakı,4,25300.0
+33000,https://turbo.az/autos/10394554-hongqi-hs5,Hongqi,HS5,2022,2.0,54000,Bakı,4,10800.0
+14300,https://turbo.az/autos/10397349-lexus-ls-430,Lexus,LS 430,2003,4.3,255000,Sumqayıt,23,10625.0
+251600,https://turbo.az/autos/10346394-land-rover-range-rover,Land,Rover Range Rover,2023,3.0,65000,Bakı,3,16250.0
+11500,https://turbo.az/autos/10197225-volkswagen-passat,Volkswagen,Passat,2008,1.8,266000,Bakı,18,14000.0
+65000,https://turbo.az/autos/10304205-mitsubishi-outlander,Mitsubishi,Outlander,2025,2.5,1599,Bakı,1,799.5
+26900,https://turbo.az/autos/10399360-kia-optima,Kia,Optima,2016,2.0,125000,Bakı,10,11363.636363636364
+14500,https://turbo.az/autos/10391131-nissan-sunny,Nissan,Sunny,2011,1.6,183300,Bakı,15,11456.25
+54000,https://turbo.az/autos/10358465-toyota-land-cruiser,Toyota,Land Cruiser,2012,4.0,139000,Bakı,14,9266.666666666666
+69800,https://turbo.az/autos/10213027-mitsubishi-pajero-sport,Mitsubishi,Pajero Sport,2024,3.0,38614,Bakı,2,12871.333333333334
+21400,https://turbo.az/autos/10370953-mercedes-vito-115-cdi,Mercedes,Vito 115 CDI,2005,2.1,470000,Bakı,21,21363.636363636364
+11400,https://turbo.az/autos/10384149-mercedes-c-180,Mercedes,C 180,1997,1.8,346000,Sumqayıt,29,11533.333333333334
+39200,https://turbo.az/autos/9699504-toyota-camry,Toyota,Camry,2019,2.5,123000,Bakı,7,15375.0
+17500,https://turbo.az/autos/10389667-chevrolet-trax,Chevrolet,Trax,2020,1.4,146000,Bakı,6,20857.14285714286
+13200,https://turbo.az/autos/10389225-nissan-tiida,Nissan,Tiida,2011,1.5,149000,Bakı,15,9312.5
+17900,https://turbo.az/autos/10399298-hyundai-ix35,Hyundai,ix35,2012,2.4,234000,Bakı,14,15600.0
+66000,https://turbo.az/autos/9974959-im-ls7,IM,LS7,2024,8600.0,126500,Bakı,2,42166.666666666664
+25700,https://turbo.az/autos/10399348-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2007,2.7,190000,Bakı,19,9500.0
+7300,https://turbo.az/autos/10399336-opel-astra,Opel,Astra,2009,1.8,312000,Gəncə,17,17333.333333333332
+45500,https://turbo.az/autos/9924024-mercedes-sprinter-518,Mercedes,Sprinter 518,2007,3.0,198000,Bakı,19,9900.0
+42500,https://turbo.az/autos/9924081-ford-transit,Ford,Transit,2015,2.2,219000,Bakı,11,18250.0
+48800,https://turbo.az/autos/10373903-changan-uni-v,Changan,Uni-V,2026,2.0,0,Bakı,0,0.0
+28500,https://turbo.az/autos/9923691-ford-transit,Ford,Transit,2012,2.2,278000,Bakı,14,18533.333333333332
+19000,https://turbo.az/autos/10399353-mercedes-ml-350-4matic,Mercedes,ML 350 4MATIC,2006,3.5,474081,Şamaxı,20,22575.285714285714
+7700,https://turbo.az/autos/10335531-nissan-teana,Nissan,Teana,2005,2.3,428000,Bakı,21,19454.545454545456
+3500,https://turbo.az/autos/10399351-mercedes-190,Mercedes,190,1992,2.6,378153,Xızı,34,10804.371428571429
+20400,https://turbo.az/autos/10397982-hyundai-elantra,Hyundai,Elantra,2015,1.8,106700,Bakı,11,8891.666666666666
+34900,https://turbo.az/autos/9938501-hyundai-venue,Hyundai,Venue,2025,1.6,0,Bakı,1,0.0
+49980,https://turbo.az/autos/10058594-toyota-corolla-cross,Toyota,Corolla Cross,2026,2.0,0,Bakı,0,0.0
+24800,https://turbo.az/autos/10276931-hyundai-elantra,Hyundai,Elantra,2019,2.0,101000,Bakı,7,12625.0
+38700,https://turbo.az/autos/10340890-mercedes-e-220-d-4matic,Mercedes,E 220 d 4MATIC,2018,2.0,195000,Bakı,8,21666.666666666668
+26900,https://turbo.az/autos/9440599-hyundai-santa-fe,Hyundai,Santa Fe,2014,2.0,184500,Bakı,12,14192.307692307691
+33500,https://turbo.az/autos/10191859-mercedes-cls-350,Mercedes,CLS 350,2012,3.5,161000,Bakı,14,10733.333333333334
+18200,https://turbo.az/autos/10274450-toyota-camry,Toyota,Camry,2010,2.5,198699,Bakı,16,11688.176470588236
+54000,https://turbo.az/autos/10358465-toyota-land-cruiser,Toyota,Land Cruiser,2012,4.0,139000,Bakı,14,9266.666666666666
+52500,https://turbo.az/autos/10364874-mitsubishi-l200,Mitsubishi,L200,2021,2.4,18000,Bakı,5,3000.0
+19500,https://turbo.az/autos/10386318-lada-vaz-niva,LADA,(VAZ) Niva,2023,1.7,9100,Şəmkir,3,2275.0
+17200,https://turbo.az/autos/10397158-chevrolet-cruze,Chevrolet,Cruze,2016,1.4,186500,Bakı,10,16954.545454545456
+25700,https://turbo.az/autos/10397732-kia-sorento,Kia,Sorento,2011,2.0,116000,Bakı,15,7250.0
+40000,https://turbo.az/autos/9540237-lexus-ls-600h,Lexus,LS 600h,2013,5.0,218000,Bakı,13,15571.42857142857
+12900,https://turbo.az/autos/10399352-audi-q7,Audi,Q7,2007,4.2,229000,Gəncə,19,11450.0
+12500,https://turbo.az/autos/10369739-nissan-tiida,Nissan,Tiida,2008,1.6,193000,Bakı,18,10157.894736842105
+7900,https://turbo.az/autos/10361464-opel-zafira,Opel,Zafira,2006,1.9,320000,Bakı,20,15238.095238095239
+22800,https://turbo.az/autos/9820824-land-rover-range-rover,Land,Rover Range Rover,2006,4.2,245000,Sumqayıt,20,11666.666666666666
+15900,https://turbo.az/autos/10399344-hyundai-genesis-coupe,Hyundai,Genesis Coupe,2010,2.0,242174,Bakı,16,14245.529411764706
+12500,https://turbo.az/autos/10399342-toyota-corolla,Toyota,Corolla,2004,1.4,329965,Bakı,22,14346.304347826086
+13000,https://turbo.az/autos/10399160-ford-transit,Ford,Transit,2006,2.0,260000,Bakı,20,12380.952380952382
+29700,https://turbo.az/autos/10375190-bmw-328,BMW,328,2016,2.0,214000,Bakı,10,19454.545454545456
+21900,https://turbo.az/autos/10399347-chevrolet-equinox,Chevrolet,Equinox,2018,1.5,142000,Gəncə,8,15777.777777777777
+37800,https://turbo.az/autos/10351002-hyundai-sonata,Hyundai,Sonata,2020,1.6,91000,Bakı,6,13000.0
+38200,https://turbo.az/autos/9960051-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+59900,https://turbo.az/autos/10228961-avatr-12,Avatr,12,2024,35990.0,126500,Bakı,2,42166.666666666664
+78500,https://turbo.az/autos/10399345-mercedes-g-55-amg,Mercedes,G 55 AMG,2011,5.5,109000,Bakı,15,6812.5
+38500,https://turbo.az/autos/10364249-toyota-corolla-cross,Toyota,Corolla Cross,2025,2.0,0,Bakı,1,0.0
+12800,https://turbo.az/autos/10399343-mercedes-e-300,Mercedes,E 300,2006,3.0,325005,Masallı,20,15476.42857142857
+40500,https://turbo.az/autos/10040114-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+18500,https://turbo.az/autos/10388498-kia-forte,Kia,Forte,2016,1.8,223699,Bakı,10,20336.272727272728
+40500,https://turbo.az/autos/9930608-geely-galaxy-starship-7,Geely,Galaxy Starship 7,2025,1.5,0,Bakı,1,0.0
+18000,https://turbo.az/autos/10316209-mercedes-vito-111-cdi,Mercedes,Vito 111 CDI,2009,2.1,226000,Bakı,17,12555.555555555555
+10600,https://turbo.az/autos/10399332-toyota-corolla,Toyota,Corolla,2005,1.4,380000,Bakı,21,17272.727272727272
+27900,https://turbo.az/autos/10030267-changan-cs-55-plus,Changan,CS 55 Plus,2025,1.5,6000,Bakı,1,3000.0
+37500,https://turbo.az/autos/10377590-man-tgs-18-440,MAN,TGS 18.440,2013,12.0,994000,Bakı,13,71000.0
+35700,https://turbo.az/autos/9932375-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+224185,https://turbo.az/autos/8318869-mercedes-eqs-580-4matic-suv,Mercedes,EQS 580 4MATIC SUV,2024,2000.0,126500,Bakı,2,42166.666666666664
+115600,https://turbo.az/autos/9685782-bmw-x5,BMW,X5,2023,2.0,21000,Bakı,3,5250.0
+65450,https://turbo.az/autos/9830756-bmw-530e,BMW,530e,2021,2.0,80000,Bakı,5,13333.333333333334
+22900,https://turbo.az/autos/10381584-kia-sportage,Kia,Sportage,2012,2.4,193000,Xırdalan,14,12866.666666666666
+16000,https://turbo.az/autos/9497268-chevrolet-cobalt,Chevrolet,Cobalt,2026,1.5,0,Bakı,0,0.0
+20999,https://turbo.az/autos/10008215-mercedes-e-200,Mercedes,E 200,2007,1.8,230000,Bakı,19,11500.0
+14200,https://turbo.az/autos/10188742-volkswagen-passat-north-america,Volkswagen,Passat (North America),2014,1.8,208000,Bakı,12,16000.0
+10900,https://turbo.az/autos/10314868-bmw-530,BMW,530,2001,3.0,400000,Bakı,25,15384.615384615385
+9900,https://turbo.az/autos/10324682-opel-astra,Opel,Astra,2006,1.3,365600,Bakı,20,17409.52380952381
+7000,https://turbo.az/autos/10370153-lada-vaz-2107,LADA,(VAZ) 2107,2010,1.7,24000,Bakı,16,1411.764705882353
+89250,https://turbo.az/autos/10385526-land-rover-range-rover,Land,Rover Range Rover,2018,3.0,109000,Bakı,8,12111.111111111111
+45000,https://turbo.az/autos/10392596-bmw-x5,BMW,X5,2017,2.0,126000,Bakı,9,12600.0
+37500,https://turbo.az/autos/10377590-man-tgs-18-440,MAN,TGS 18.440,2013,12.0,994000,Bakı,13,71000.0
+35700,https://turbo.az/autos/9932375-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+95200,https://turbo.az/autos/10312252-li-auto-l9,Li,Auto L9,2024,1.5,14000,Bakı,2,4666.666666666667
+72250,https://turbo.az/autos/10399339-maserati-levante,Maserati,Levante,2017,3.0,145000,Bakı,9,14500.0
+20900,https://turbo.az/autos/10373454-byd-seal-05,BYD,Seal 05,2025,1.5,10000,Bakı,1,5000.0
+30900,https://turbo.az/autos/10396951-toyota-corolla-levin,Toyota,Corolla Levin,2025,1.8,0,Bakı,1,0.0
+15780,https://turbo.az/autos/10338653-chevrolet-cobalt,Chevrolet,Cobalt,2023,1.5,175000,Bakı,3,43750.0
+77593,https://turbo.az/autos/10319401-volkswagen-teramont,Volkswagen,Teramont,2026,2.0,0,Bakı,0,0.0
+44200,https://turbo.az/autos/8659256-mercedes-e-220-d,Mercedes,E 220 d,2016,2.2,199000,Bakı,10,18090.909090909092
+197000,https://turbo.az/autos/10396489-zeekr-9x,ZEEKR,9X,2026,2.0,0,Bakı,0,0.0
+102000,https://turbo.az/autos/10139337-li-auto-l9,Li,Auto L9,2025,1.5,0,Bakı,1,0.0
+5000,https://turbo.az/autos/10397988-lada-vaz-2105,LADA,(VAZ) 2105,2005,1.3,80122,Tovuz,21,3641.909090909091
+36720,https://turbo.az/autos/10221634-toyota-camry,Toyota,Camry,2017,2.5,166000,Bakı,9,16600.0
+66104,https://turbo.az/autos/10319376-volkswagen-tiguan,Volkswagen,Tiguan,2026,2.0,0,Bakı,0,0.0
+25200,https://turbo.az/autos/9902291-hyundai-grandeur,Hyundai,Grandeur,2015,2.2,170000,Bakı,11,14166.666666666666
+8700,https://turbo.az/autos/10395435-lada-vaz-niva,LADA,(VAZ) Niva,2014,1.7,167000,Bakı,12,12846.153846153846
+19900,https://turbo.az/autos/10383468-volkswagen-jetta,Volkswagen,Jetta,2017,1.5,101500,Kürdəmir,9,10150.0
+14900,https://turbo.az/autos/10399027-opel-insignia,Opel,Insignia,2012,2.0,343000,Bakı,14,22866.666666666668
+37800,https://turbo.az/autos/10017222-porsche-cayenne-gts,Porsche,Cayenne GTS,2012,4.8,169000,Bakı,14,11266.666666666666
+17500,https://turbo.az/autos/9839183-fiat-500,Fiat,500,2017,1.2,54000,Bakı,9,5400.0
+7500,https://turbo.az/autos/10399315-gaz-gazel-33021,GAZ,GAZel (33021),2000,2.9,410412,Şəmkir,26,15200.444444444445
+36000,https://turbo.az/autos/10399333-mercedes-sprinter-313,Mercedes,Sprinter 313,2012,2.2,234000,Bakı,14,15600.0
+65600,https://turbo.az/autos/10088056-jetour-t2-i-dm,JETOUR,T2 i-DM,2025,1.5,0,Bakı,1,0.0
+33500,https://turbo.az/autos/10391924-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+41900,https://turbo.az/autos/10001607-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+45900,https://turbo.az/autos/10040885-cfmoto-zforce-z10,CFMOTO,ZFORCE Z10,2025,1.0,0,Bakı,1,0.0
+285600,https://turbo.az/autos/10294451-lexus-lx-600,Lexus,LX 600,2026,3.5,0,Bakı,0,0.0
+49700,https://turbo.az/autos/10310851-lexus-lx-570,Lexus,LX 570,2010,5.7,202300,Bakı,16,11900.0
+66300,https://turbo.az/autos/9839920-jaguar-xj,Jaguar,XJ,2013,3.0,54000,Bakı,13,3857.1428571428573
+19800,https://turbo.az/autos/10270409-hyundai-elantra,Hyundai,Elantra,2014,1.8,171231,Bakı,12,13171.615384615385
+13400,https://turbo.az/autos/10360472-kia-ceed-sw,Kia,Ceed SW,2008,1.6,327000,Bakı,18,17210.526315789473
+20800,https://turbo.az/autos/10366309-kia-optima,Kia,Optima,2016,2.0,97500,Bakı,10,8863.636363636364
+28000,https://turbo.az/autos/10373403-bmw-520,BMW,520,2009,2.0,147000,Bakı,17,8166.666666666667
+7800,https://turbo.az/autos/10374435-lada-vaz-2115,LADA,(VAZ) 2115,2012,1.6,198000,Bakı,14,13200.0
+61030,https://turbo.az/autos/10379297-land-rover-rr-sport,Land,Rover RR Sport,2016,3.0,136000,Bakı,10,12363.636363636364
+19300,https://turbo.az/autos/10382929-kia-forte,Kia,Forte,2015,1.8,135000,Göyçay,11,11250.0
+33500,https://turbo.az/autos/10391924-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+38000,https://turbo.az/autos/10004213-toyota-corolla-cross,Toyota,Corolla Cross,2025,2.0,13000,Bakı,1,6500.0
+39900,https://turbo.az/autos/10330212-hyundai-sonata,Hyundai,Sonata,2026,1.5,0,Bakı,0,0.0
+7000,https://turbo.az/autos/10399331-lada-vaz-priora,LADA,(VAZ) Priora,2007,1.6,457058,Sumqayıt,19,22852.9
+23800,https://turbo.az/autos/10374578-nissan-patrol,Nissan,Patrol,2001,3.0,505342,Bakı,25,19436.23076923077
+87000,https://turbo.az/autos/10398798-li-auto-l9,Li,Auto L9,2024,1.5,28000,Bakı,2,9333.333333333334
+6900,https://turbo.az/autos/10394471-chevrolet-aveo,Chevrolet,Aveo,2011,1.2,140000,Gəncə,15,8750.0
+29900,https://turbo.az/autos/10285706-ford-cargo,Ford,Cargo,2007,7.5,260000,Bakı,19,13000.0
+7500,https://turbo.az/autos/10349534-renault-megane,Renault,Megane,2007,1.5,328000,Bakı,19,16400.0
+28500,https://turbo.az/autos/10316909-kia-sportage,Kia,Sportage,2016,2.0,162000,Bakı,10,14727.272727272728
+46240,https://turbo.az/autos/10347740-toyota-camry,Toyota,Camry,2018,2.5,89000,Bakı,8,9888.888888888889
+40800,https://turbo.az/autos/10348541-mercedes-e-250,Mercedes,E 250,2017,2.0,135000,Bakı,9,13500.0
+22000,https://turbo.az/autos/9601504-jac-js4,JAC,JS4,2026,1.5,0,Bakı,0,0.0
+61030,https://turbo.az/autos/10330527-zeekr-x,ZEEKR,X,2026,0.0,126500,Bakı,0,126500.0
+23500,https://turbo.az/autos/10338216-hyundai-sonata,Hyundai,Sonata,2017,2.0,235500,Bakı,9,23550.0
+67830,https://turbo.az/autos/10335103-bentley-continental-gt,Bentley,Continental GT,2011,6.0,82000,Bakı,15,5125.0
+15200,https://turbo.az/autos/10399330-toyota-prius,Toyota,Prius,2010,1.8,232000,Bakı,16,13647.058823529413
+14900,https://turbo.az/autos/10150165-hyundai-sonata,Hyundai,Sonata,2008,2.4,289522,Bakı,18,15238.0
+61030,https://turbo.az/autos/10330545-zeekr-x,ZEEKR,X,2026,0.0,126500,Bakı,0,126500.0
+18900,https://turbo.az/autos/10357159-ford-fusion-north-america,Ford,Fusion (North America),2016,1.5,140242,Gəncə,10,12749.272727272728
+18700,https://turbo.az/autos/10371447-hyundai-elantra,Hyundai,Elantra,2014,1.8,254276,Bakı,12,19559.69230769231
+34000,https://turbo.az/autos/10213013-hyundai-elantra,Hyundai,Elantra,2024,1.5,40000,Bakı,2,13333.333333333334
+40900,https://turbo.az/autos/10380171-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+11200,https://turbo.az/autos/10399329-chevrolet-cruze,Chevrolet,Cruze,2013,1.4,228000,Xırdalan,13,16285.714285714286
+21600,https://turbo.az/autos/9358971-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,0,Bakı,1,0.0
+27900,https://turbo.az/autos/9548374-nissan-magnite,Nissan,Magnite,2025,1.0,0,Bakı,1,0.0
+4090,https://turbo.az/autos/9998581-haojue-ka150,Haojue,KA150,2025,0.2,0,Bakı,1,0.0
+21900,https://turbo.az/autos/10372845-hyundai-sonata,Hyundai,Sonata,2020,1.6,167190,Bakı,6,23884.285714285714
+56500,https://turbo.az/autos/10190019-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2017,2.7,117250,Bakı,9,11725.0
+20800,https://turbo.az/autos/10277795-kia-k3,Kia,K3,2017,1.6,118341,Sumqayıt,9,11834.1
+99999,https://turbo.az/autos/10323332-li-auto-l7,Li,Auto L7,2025,1.5,0,Bakı,1,0.0
+33500,https://turbo.az/autos/10343807-geely-tugella-s,Geely,Tugella S,2022,2.0,46000,Sumqayıt,4,9200.0
+4000,https://turbo.az/autos/10358325-lada-vaz-2107,LADA,(VAZ) 2107,2004,1.6,31452,Bakı,22,1367.4782608695652
+14700,https://turbo.az/autos/10360365-infiniti-g25,Infiniti,G25,2011,2.5,184000,Bakı,15,11500.0
+48600,https://turbo.az/autos/10390113-toyota-rav4,Toyota,RAV4,2022,2.0,85000,Bakı,4,17000.0
+5000,https://turbo.az/autos/10397988-lada-vaz-2105,LADA,(VAZ) 2105,2005,1.3,80122,Tovuz,21,3641.909090909091
+40900,https://turbo.az/autos/10380171-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+11200,https://turbo.az/autos/10399329-chevrolet-cruze,Chevrolet,Cruze,2013,1.4,228000,Xırdalan,13,16285.714285714286
+21300,https://turbo.az/autos/10154417-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,0,Bakı,1,0.0
+22000,https://turbo.az/autos/10399328-byd-seal-05,BYD,Seal 05,2025,1.5,11582,Bakı,1,5791.0
+20900,https://turbo.az/autos/10366556-hyundai-grandeur,Hyundai,Grandeur,2012,2.4,300000,Xaçmaz,14,20000.0
+4090,https://turbo.az/autos/9998581-haojue-ka150,Haojue,KA150,2025,0.2,0,Bakı,1,0.0
+9300,https://turbo.az/autos/10399325-chevrolet-aveo,Chevrolet,Aveo,2012,1.4,209000,Gəncə,14,13933.333333333334
+50300,https://turbo.az/autos/10318310-land-rover-rr-evoque,Land,Rover RR Evoque,2020,2.0,95000,Bakı,6,13571.42857142857
+10600,https://turbo.az/autos/10385590-mercedes-c-230,Mercedes,C 230,1998,2.3,385000,Sumqayıt,28,13275.862068965518
+93500,https://turbo.az/autos/10357316-land-rover-range-rover,Land,Rover Range Rover,2019,3.0,83000,Bakı,7,10375.0
+3490,https://turbo.az/autos/9420753-haojue-tf125,Haojue,TF125,2025,0.1,0,Bakı,1,0.0
+14200,https://turbo.az/autos/9781741-infiniti-ex35,Infiniti,EX35,2008,3.5,176000,Bakı,18,9263.157894736842
+43000,https://turbo.az/autos/10033958-dongfeng-fengshen-l8,DongFeng,Fengshen L8,2025,1.5,0,Bakı,1,0.0
+31500,https://turbo.az/autos/10399323-toyota-camry,Toyota,Camry,2014,2.5,172000,Bakı,12,13230.76923076923
+3000,https://turbo.az/autos/10399321-lada-vaz-2106,LADA,(VAZ) 2106,1997,1.5,222855,Qəbələ,29,7428.5
+39900,https://turbo.az/autos/10372595-kia-sorento,Kia,Sorento,2016,2.0,199000,Bakı,10,18090.909090909092
+49640,https://turbo.az/autos/10036130-volvo-xc90,Volvo,XC90,2017,2.0,60800,Bakı,9,6080.0
+7200,https://turbo.az/autos/10399320-gaz-gazel-33021,GAZ,GAZel (33021),1997,2.4,90260,Biləsuvar,29,3008.6666666666665
+5900,https://turbo.az/autos/10392800-mercedes-c-280,Mercedes,C 280,1997,2.8,380000,Xaçmaz,29,12666.666666666666
+33000,https://turbo.az/autos/10025432-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+18900,https://turbo.az/autos/10263777-toyota-land-cruiser,Toyota,Land Cruiser,2004,4.5,398000,Bakı,22,17304.347826086956
+39950,https://turbo.az/autos/10289942-land-rover-range-rover,Land,Rover Range Rover,2012,5.0,170000,Bakı,14,11333.333333333334
+22500,https://turbo.az/autos/9897600-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+6800,https://turbo.az/autos/10399318-opel-meriva,Opel,Meriva,2006,1.3,283000,Sumqayıt,20,13476.190476190477
+27900,https://turbo.az/autos/9958130-dfsk-c-32-s,DFSK,C-32 S,2025,1.6,0,Bakı,1,0.0
+95200,https://turbo.az/autos/10054750-lynk-co-900,Lynk,& Co 900,2025,1.5,0,Bakı,1,0.0
+40500,https://turbo.az/autos/10107373-changan-deepal-s07,Changan,Deepal S07,2025,1.5,0,Bakı,1,0.0
+68850,https://turbo.az/autos/10257340-jeep-grand-cherokee,Jeep,Grand Cherokee,2023,2.0,55000,Bakı,3,13750.0
+59330,https://turbo.az/autos/9387863-mitsubishi-pajero-sport,Mitsubishi,Pajero Sport,2022,3.0,72000,Bakı,4,14400.0
+16000,https://turbo.az/autos/10316536-changan-cs-35-plus,Changan,CS 35 Plus,2022,1.4,28000,Sumqayıt,4,5600.0
+15000,https://turbo.az/autos/10347796-nissan-note,Nissan,Note,2017,1.2,65200,Bakı,9,6520.0
+14500,https://turbo.az/autos/10355413-chevrolet-cruze,Chevrolet,Cruze,2014,1.4,330000,Bakı,12,25384.615384615383
+23600,https://turbo.az/autos/10365662-nissan-juke,Nissan,Juke,2015,1.6,116467,Bakı,11,9705.583333333334
+20900,https://turbo.az/autos/10366556-hyundai-grandeur,Hyundai,Grandeur,2012,2.4,300000,Xaçmaz,14,20000.0
+10500,https://turbo.az/autos/10390466-ford-mondeo,Ford,Mondeo,2005,2.0,180000,Bakı,21,8181.818181818182
+24800,https://turbo.az/autos/10390922-jac-j7,JAC,J7,2026,1.5,0,Gəncə,0,0.0
+37500,https://turbo.az/autos/10304610-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+30500,https://turbo.az/autos/10005844-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+220000,https://turbo.az/autos/10277375-lexus-lx-600,Lexus,LX 600,2023,3.5,48155,Bakı,3,12038.75
+32500,https://turbo.az/autos/10315446-leapmotor-c11,Leapmotor,C11,2024,1.5,11000,Bakı,2,3666.6666666666665
+6000,https://turbo.az/autos/10399317-lada-vaz-niva,LADA,(VAZ) Niva,2008,1.7,261257,Gədəbəy,18,13750.368421052632
+18500,https://turbo.az/autos/10254390-honda-cr-v,Honda,CR-V,2009,2.4,205000,Bakı,17,11388.888888888889
+15400,https://turbo.az/autos/10316351-chevrolet-cruze,Chevrolet,Cruze,2015,1.4,256000,Bakı,11,21333.333333333332
+5300,https://turbo.az/autos/10391953-mercedes-190,Mercedes,190,1991,2.5,239001,Bakı,35,6638.916666666667
+33500,https://turbo.az/autos/10191859-mercedes-cls-350,Mercedes,CLS 350,2012,3.5,161000,Bakı,14,10733.333333333334
+34500,https://turbo.az/autos/10235261-dongfeng-yipai-007,DongFeng,YiPai 007,2025,1.5,8000,Bakı,1,4000.0
+11900,https://turbo.az/autos/10399314-kia-ceed,Kia,Ceed,2007,1.4,400000,Quba,19,20000.0
+49500,https://turbo.az/autos/10366511-mercedes-cla-250,Mercedes,CLA 250,2020,2.0,63000,Bakı,6,9000.0
+123000,https://turbo.az/autos/10386262-mercedes-g-350,Mercedes,G 350,2015,3.0,165000,Bakı,11,13750.0
+127500,https://turbo.az/autos/10396826-mercedes-gle-350-4matic,Mercedes,GLE 350 4MATIC,2023,2.0,65000,Bakı,3,16250.0
+47250,https://turbo.az/autos/10382932-mercedes-e-220-d,Mercedes,E 220 d,2018,2.0,160000,Bakı,8,17777.777777777777
+47500,https://turbo.az/autos/9967358-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+43800,https://turbo.az/autos/9602921-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+33800,https://turbo.az/autos/9598255-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+33800,https://turbo.az/autos/9434789-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+28000,https://turbo.az/autos/10399303-tesla-model-3,Tesla,Model 3,2023,76000.0,126500,Bakı,3,31625.0
+31500,https://turbo.az/autos/10347944-hyundai-tucson,Hyundai,Tucson,2017,2.0,112095,Sumqayıt,9,11209.5
+20500,https://turbo.az/autos/10309868-jeep-grand-cherokee,Jeep,Grand Cherokee,2011,3.6,193000,Sumqayıt,15,12062.5
+78500,https://turbo.az/autos/10380143-land-rover-range-rover,Land,Rover Range Rover,2018,3.0,96000,Bakı,8,10666.666666666666
+19700,https://turbo.az/autos/10369776-chevrolet-malibu,Chevrolet,Malibu,2018,1.5,138500,Bakı,8,15388.888888888889
+23200,https://turbo.az/autos/9908754-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+36500,https://turbo.az/autos/10047640-toyota-corolla,Toyota,Corolla,2025,1.8,0,Bakı,1,0.0
+18800,https://turbo.az/autos/10329523-nissan-note,Nissan,Note,2017,1.2,58250,Bakı,9,5825.0
+25900,https://turbo.az/autos/10394820-kia-k5,Kia,K5,2022,1.6,106217,Bakı,4,21243.4
+23800,https://turbo.az/autos/9754951-mercedes-e-250-4matic,Mercedes,E 250 4MATIC,2013,2.1,290000,Bakı,13,20714.285714285714
+18599,https://turbo.az/autos/9951469-nissan-note,Nissan,Note,2020,1.2,144000,Gəncə,6,20571.428571428572
+30500,https://turbo.az/autos/10088654-hyundai-grandeur,Hyundai,Grandeur,2017,2.4,280000,Bakı,9,28000.0
+32000,https://turbo.az/autos/10303465-skoda-octavia,Skoda,Octavia,2023,1.4,50000,Bakı,3,12500.0
+62050,https://turbo.az/autos/10338365-land-rover-range-rover,Land,Rover Range Rover,2015,3.0,170000,Bakı,11,14166.666666666666
+24900,https://turbo.az/autos/10397676-infiniti-fx35,Infiniti,FX35,2012,3.5,183000,Bakı,14,12200.0
+25700,https://turbo.az/autos/10397732-kia-sorento,Kia,Sorento,2011,2.0,116000,Bakı,15,7250.0
+24800,https://turbo.az/autos/10398965-jac-j7,JAC,J7,2026,1.5,0,Bakı,0,0.0
+19700,https://turbo.az/autos/10369776-chevrolet-malibu,Chevrolet,Malibu,2018,1.5,138500,Bakı,8,15388.888888888889
+14800,https://turbo.az/autos/10373099-mercedes-e-240,Mercedes,E 240,2002,2.6,228000,Bakı,24,9120.0
+10000,https://turbo.az/autos/10293239-mercedes-e-230,Mercedes,E 230,1996,2.3,402277,Qusar,30,12976.677419354839
+12400,https://turbo.az/autos/10272886-mercedes-c-200,Mercedes,C 200,1999,2.0,295000,Şamaxı,27,10535.714285714286
+24500,https://turbo.az/autos/10310972-chevrolet-equinox,Chevrolet,Equinox,2021,1.5,89000,Bakı,5,14833.333333333334
+23900,https://turbo.az/autos/10278031-chevrolet-equinox,Chevrolet,Equinox,2020,1.5,96000,Bakı,6,13714.285714285714
+23800,https://turbo.az/autos/9869660-chevrolet-equinox,Chevrolet,Equinox,2020,1.5,72000,Bakı,6,10285.714285714286
+23900,https://turbo.az/autos/10227147-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,98000,Bakı,7,12250.0
+23500,https://turbo.az/autos/9789848-chevrolet-equinox,Chevrolet,Equinox,2018,1.5,98000,Bakı,8,10888.888888888889
+23500,https://turbo.az/autos/10093423-chevrolet-equinox,Chevrolet,Equinox,2018,1.5,120000,Bakı,8,13333.333333333334
+24300,https://turbo.az/autos/10167480-chevrolet-equinox,Chevrolet,Equinox,2020,1.5,101000,Bakı,6,14428.57142857143
+23900,https://turbo.az/autos/10189803-chevrolet-equinox,Chevrolet,Equinox,2018,1.5,98000,Bakı,8,10888.888888888889
+8200,https://turbo.az/autos/10388000-mercedes-c-280,Mercedes,C 280,2000,2.8,452000,Sumqayıt,26,16740.74074074074
+25000,https://turbo.az/autos/10396915-mercedes-e-220,Mercedes,E 220,2008,2.2,273000,Goranboy,18,14368.421052631578
+4500,https://turbo.az/autos/10399288-volkswagen-passat,Volkswagen,Passat,2004,1.8,209299,Bakı,22,9099.95652173913
+21500,https://turbo.az/autos/10366750-ford-fusion-north-america,Ford,Fusion (North America),2019,1.5,73000,Bakı,7,9125.0
+21800,https://turbo.az/autos/10213061-ford-fusion-north-america,Ford,Fusion (North America),2020,1.5,94000,Bakı,6,13428.57142857143
+22100,https://turbo.az/autos/10190209-ford-fusion-north-america,Ford,Fusion (North America),2018,1.5,118000,Bakı,8,13111.111111111111
+10900,https://turbo.az/autos/10045345-ford-fusion,Ford,Fusion,2006,1.4,440000,Masallı,20,20952.380952380954
+22800,https://turbo.az/autos/10371532-chevrolet-equinox,Chevrolet,Equinox,2020,1.5,155000,Gəncə,6,22142.85714285714
+17900,https://turbo.az/autos/10399306-chevrolet-malibu,Chevrolet,Malibu,2019,1.5,160000,Şəmkir,7,20000.0
+277100,https://turbo.az/autos/10372055-land-rover-range-rover,Land,Rover Range Rover,2024,3.0,28000,Bakı,2,9333.333333333334
+36720,https://turbo.az/autos/10240819-mercedes-c-300-4matic,Mercedes,C 300 4MATIC,2016,2.0,102000,Bakı,10,9272.727272727272
+18800,https://turbo.az/autos/10375589-toyota-aqua,Toyota,Aqua,2019,1.5,92000,Bakı,7,11500.0
+58900,https://turbo.az/autos/10174324-gac-s7,GAC,S7,2025,1.5,0,Bakı,1,0.0
+24500,https://turbo.az/autos/10240322-bmw-328,BMW,328,2013,2.0,167000,Bakı,13,11928.57142857143
+55250,https://turbo.az/autos/10243817-toyota-corolla-cross,Toyota,Corolla Cross,2026,2.0,0,Bakı,0,0.0
+39800,https://turbo.az/autos/10310389-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+59330,https://turbo.az/autos/9387863-mitsubishi-pajero-sport,Mitsubishi,Pajero Sport,2022,3.0,72000,Bakı,4,14400.0
+19000,https://turbo.az/autos/10229727-kia-k3,Kia,K3,2016,1.6,186000,Bakı,10,16909.090909090908
+77350,https://turbo.az/autos/10259143-ford-f-150,Ford,F-150,2020,2.7,61000,Bakı,6,8714.285714285714
+30800,https://turbo.az/autos/10390824-kia-k7,Kia,K7,2016,2.2,206000,Bakı,10,18727.272727272728
+22700,https://turbo.az/autos/10392363-hyundai-elantra,Hyundai,Elantra,2019,2.0,120731,Bakı,7,15091.375
+56500,https://turbo.az/autos/10396713-lexus-lx-570,Lexus,LX 570,2013,5.7,273000,Gəncə,13,19500.0
+25500,https://turbo.az/autos/10399066-kia-sorento,Kia,Sorento,2009,2.0,310000,Bakı,17,17222.222222222223
+6900,https://turbo.az/autos/10399401-lada-vaz-2107,LADA,(VAZ) 2107,2008,1.6,33000,Bakı,18,1736.842105263158
+18800,https://turbo.az/autos/10375589-toyota-aqua,Toyota,Aqua,2019,1.5,92000,Bakı,7,11500.0
+58500,https://turbo.az/autos/10348446-hyundai-santa-fe,Hyundai,Santa Fe,2023,1.6,90000,Bakı,3,22500.0
+29500,https://turbo.az/autos/10311770-hyundai-sonata,Hyundai,Sonata,2019,2.0,130000,Bakı,7,16250.0
+53900,https://turbo.az/autos/10391731-jeep-wrangler,Jeep,Wrangler,2023,2.0,106217,Bakı,3,26554.25
+22800,https://turbo.az/autos/10369322-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,129162,Bakı,7,16145.25
+18900,https://turbo.az/autos/10399313-kia-k5,Kia,K5,2016,1.7,210000,Bakı,10,19090.909090909092
+14400,https://turbo.az/autos/10157362-chevrolet-cruze,Chevrolet,Cruze,2019,1.4,145000,Bakı,7,18125.0
+17900,https://turbo.az/autos/10375109-ford-fusion-north-america,Ford,Fusion (North America),2016,1.5,112000,Bakı,10,10181.818181818182
+104550,https://turbo.az/autos/9588655-li-auto-l7,Li,Auto L7,2025,1.5,0,Bakı,1,0.0
+23500,https://turbo.az/autos/10348470-hyundai-elantra,Hyundai,Elantra,2017,2.0,68000,Bakı,9,6800.0
+24300,https://turbo.az/autos/10348457-hyundai-elantra,Hyundai,Elantra,2017,2.0,111000,Bakı,9,11100.0
+22800,https://turbo.az/autos/10348428-hyundai-elantra,Hyundai,Elantra,2018,2.0,106000,Bakı,8,11777.777777777777
+24400,https://turbo.az/autos/10227308-hyundai-elantra,Hyundai,Elantra,2019,2.0,102000,Bakı,7,12750.0
+24800,https://turbo.az/autos/10276931-hyundai-elantra,Hyundai,Elantra,2019,2.0,101000,Bakı,7,12625.0
+24800,https://turbo.az/autos/10068592-hyundai-elantra,Hyundai,Elantra,2020,2.0,98000,Bakı,6,14000.0
+24800,https://turbo.az/autos/10068373-hyundai-elantra,Hyundai,Elantra,2020,2.0,70000,Bakı,6,10000.0
+22200,https://turbo.az/autos/10048669-hyundai-elantra,Hyundai,Elantra,2017,2.0,110000,Bakı,9,11000.0
+22200,https://turbo.az/autos/9960525-hyundai-elantra,Hyundai,Elantra,2017,2.0,135000,Bakı,9,13500.0
+22300,https://turbo.az/autos/9960519-hyundai-elantra,Hyundai,Elantra,2017,2.0,97000,Bakı,9,9700.0
+115600,https://turbo.az/autos/9823506-lynk-co-900,Lynk,& Co 900,2025,2.0,0,Bakı,1,0.0
+29900,https://turbo.az/autos/10297146-hyundai-elantra,Hyundai,Elantra,2020,2.0,85000,Bakı,6,12142.857142857143
+125000,https://turbo.az/autos/9822190-li-auto-l9,Li,Auto L9,2025,1.5,0,Bakı,1,0.0
+104550,https://turbo.az/autos/9747747-li-auto-l7,Li,Auto L7,2025,1.5,0,Bakı,1,0.0
+38900,https://turbo.az/autos/10310910-geely-galaxy-starshine-6,Geely,Galaxy Starshine 6,2026,1.5,0,Bakı,0,0.0
+21999,https://turbo.az/autos/9893462-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+42300,https://turbo.az/autos/10153882-changan-deepal-s07,Changan,Deepal S07,2026,1.5,0,Bakı,0,0.0
+120530,https://turbo.az/autos/10265167-denza-n9,Denza,N9,2025,2.0,5407,Bakı,1,2703.5
+24800,https://turbo.az/autos/10349382-lexus-lx-470,Lexus,LX 470,2006,4.7,189000,Bakı,20,9000.0
+17300,https://turbo.az/autos/10321946-chevrolet-malibu,Chevrolet,Malibu,2017,1.5,185698,Sumqayıt,9,18569.8
+82960,https://turbo.az/autos/10334022-bmw-i5,BMW,i5,2023,18000.0,126500,Bakı,3,31625.0
+22900,https://turbo.az/autos/10337377-ford-fusion-north-america,Ford,Fusion (North America),2017,2.0,77000,Bakı,9,7700.0
+15900,https://turbo.az/autos/10379424-nissan-juke,Nissan,Juke,2013,1.6,120000,Bakı,13,8571.42857142857
+22300,https://turbo.az/autos/10382101-kia-optima,Kia,Optima,2014,2.4,151419,Bakı,12,11647.615384615385
+6500,https://turbo.az/autos/10391530-gaz-31105-volga,GAZ,"31105 ""Volga""",2006,2.3,322044,Sabirabad,20,15335.42857142857
+40000,https://turbo.az/autos/10393608-mercedes-e-300,Mercedes,E 300,2017,2.0,226000,Bakı,9,22600.0
+26800,https://turbo.az/autos/10394987-bmw-528,BMW,528,2016,2.0,128000,Bakı,10,11636.363636363636
+125000,https://turbo.az/autos/9822190-li-auto-l9,Li,Auto L9,2025,1.5,0,Bakı,1,0.0
+104550,https://turbo.az/autos/9747747-li-auto-l7,Li,Auto L7,2025,1.5,0,Bakı,1,0.0
+38900,https://turbo.az/autos/10310910-geely-galaxy-starshine-6,Geely,Galaxy Starshine 6,2026,1.5,0,Bakı,0,0.0
+75500,https://turbo.az/autos/10102584-byd-leopard-7,BYD,Leopard 7,2025,1.5,0,Bakı,1,0.0
+246500,https://turbo.az/autos/9358657-nissan-patrol,Nissan,Patrol,2025,3.5,0,Bakı,1,0.0
+16900,https://turbo.az/autos/10257643-nissan-note,Nissan,Note,2017,1.2,51800,Bakı,9,5180.0
+16900,https://turbo.az/autos/10257593-nissan-note,Nissan,Note,2018,1.2,72000,Bakı,8,8000.0
+15300,https://turbo.az/autos/10104174-nissan-note,Nissan,Note,2016,1.2,76000,Bakı,10,6909.090909090909
+16500,https://turbo.az/autos/10097497-nissan-note,Nissan,Note,2018,1.2,14000,Bakı,8,1555.5555555555557
+15300,https://turbo.az/autos/10035842-nissan-note,Nissan,Note,2016,1.2,65000,Bakı,10,5909.090909090909
+16500,https://turbo.az/autos/10035795-nissan-note,Nissan,Note,2019,1.2,65000,Bakı,7,8125.0
+16700,https://turbo.az/autos/10010167-nissan-note,Nissan,Note,2018,1.2,68000,Bakı,8,7555.555555555556
+17200,https://turbo.az/autos/10010158-nissan-note,Nissan,Note,2020,1.2,87000,Bakı,6,12428.57142857143
+115600,https://turbo.az/autos/9962920-lynk-co-900,Lynk,& Co 900,2025,2.0,0,Bakı,1,0.0
+49000,https://turbo.az/autos/10187056-toyota-camry,Toyota,Camry,2024,2.5,8700,Bakı,2,2900.0
+104550,https://turbo.az/autos/9190024-li-auto-l7,Li,Auto L7,2025,1.5,0,Bakı,1,0.0
+125000,https://turbo.az/autos/9582599-li-auto-l9,Li,Auto L9,2025,1.5,0,Bakı,1,0.0
+30500,https://turbo.az/autos/10389181-mercedes-c-300-4matic,Mercedes,C 300 4MATIC,2015,2.0,179000,Bakı,11,14916.666666666666
+30900,https://turbo.az/autos/10327316-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+12122,https://turbo.az/autos/10337811-toyota-auris,Toyota,Auris,2008,1.4,363000,Sumqayıt,18,19105.263157894737
+67900,https://turbo.az/autos/10362179-byd-leopard-5,BYD,Leopard 5,2025,1.5,8000,Bakı,1,4000.0
+197000,https://turbo.az/autos/10336466-zeekr-9x,ZEEKR,9X,2026,2.0,0,Bakı,0,0.0
+15900,https://turbo.az/autos/10390730-hyundai-sonata,Hyundai,Sonata,2010,2.4,218963,Qazax,16,12880.176470588236
+8500,https://turbo.az/autos/10372638-mercedes-c-200,Mercedes,C 200,2001,1.8,379000,Şirvan,25,14576.923076923076
+40900,https://turbo.az/autos/8265146-jac-ld1a2,JAC,LD1A2,2025,2.2,0,Bakı,1,0.0
+151300,https://turbo.az/autos/10303704-land-rover-range-rover,Land,Rover Range Rover,2018,5.0,120000,Bakı,8,13333.333333333334
+135000,https://turbo.az/autos/10345855-land-rover-range-rover,Land,Rover Range Rover,2019,3.0,165000,Bakı,7,20625.0
+204000,https://turbo.az/autos/10357493-lotus-eletre,Lotus,Eletre,2024,0.0,126500,Bakı,2,42166.666666666664
+46900,https://turbo.az/autos/10048576-toyota-corolla,Toyota,Corolla,2025,1.8,115,Bakı,1,57.5
+21800,https://turbo.az/autos/10207838-ford-transit,Ford,Transit,2015,2.2,272356,Bakı,11,22696.333333333332
+14500,https://turbo.az/autos/10272504-chevrolet-malibu,Chevrolet,Malibu,2016,1.5,221000,Bakı,10,20090.909090909092
+15000,https://turbo.az/autos/10321014-toyota-aqua,Toyota,Aqua,2016,1.5,97500,Bakı,10,8863.636363636364
+17700,https://turbo.az/autos/10335284-hyundai-avante,Hyundai,Avante,2014,1.6,161154,Bakı,12,12396.461538461539
+32500,https://turbo.az/autos/10385380-bmw-528,BMW,528,2015,2.0,170000,Bakı,11,14166.666666666666
+43000,https://turbo.az/autos/10386689-volvo-fh-460,Volvo,FH 460,2015,12.0,700000,Bakı,11,58333.333333333336
+24800,https://turbo.az/autos/10388245-mercedes-ml-350-4matic,Mercedes,ML 350 4MATIC,2008,3.5,152000,Bakı,18,8000.0
+8500,https://turbo.az/autos/10372638-mercedes-c-200,Mercedes,C 200,2001,1.8,379000,Şirvan,25,14576.923076923076
+39900,https://turbo.az/autos/10380141-hyundai-grandeur,Hyundai,Grandeur,2017,2.2,181000,Bakı,9,18100.0
+17900,https://turbo.az/autos/10399310-mercedes-vito-115-cdi,Mercedes,Vito 115 CDI,2004,2.2,330000,Bakı,22,14347.826086956522
+22000,https://turbo.az/autos/10020555-jac-js4,JAC,JS4,2026,1.5,0,Bakı,0,0.0
+44600,https://turbo.az/autos/10215027-mercedes-e-300,Mercedes,E 300,2016,2.0,199000,Bakı,10,18090.909090909092
+18300,https://turbo.az/autos/10367260-ford-fusion-north-america,Ford,Fusion (North America),2017,1.5,192000,Qəbələ,9,19200.0
+29900,https://turbo.az/autos/9886182-kia-sorento,Kia,Sorento,2013,2.0,192185,Bakı,13,13727.5
+71230,https://turbo.az/autos/10254826-toyota-camry,Toyota,Camry,2024,2.5,23200,Bakı,2,7733.333333333333
+10500,https://turbo.az/autos/10399309-chevrolet-cruze,Chevrolet,Cruze,2010,1.8,170000,Bakı,16,10000.0
+32500,https://turbo.az/autos/10274707-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+37550,https://turbo.az/autos/10014173-toyota-corolla-cross,Toyota,Corolla Cross,2025,2.0,0,Bakı,1,0.0
+14600,https://turbo.az/autos/10399307-mercedes-e-220,Mercedes,E 220,2001,2.2,260325,Bakı,25,10012.5
+20700,https://turbo.az/autos/10393987-hyundai-elantra,Hyundai,Elantra,2024,1.5,96000,Bakı,2,32000.0
+59700,https://turbo.az/autos/10067961-zeekr-001,ZEEKR,001,2024,0.0,126500,Bakı,2,42166.666666666664
+8300,https://turbo.az/autos/10399301-lada-vaz-2107,LADA,(VAZ) 2107,2009,1.6,95000,Sumqayıt,17,5277.777777777777
+14950,https://turbo.az/autos/10366837-chevrolet-cruze,Chevrolet,Cruze,2017,1.4,147000,Gəncə,9,14700.0
+87500,https://turbo.az/autos/9023975-bmw-x5,BMW,X5,2019,3.0,125000,Bakı,7,15625.0
+32680,https://turbo.az/autos/10012723-toyota-corolla,Toyota,Corolla,2025,1.8,0,Bakı,1,0.0
+27000,https://turbo.az/autos/10399304-toyota-corolla,Toyota,Corolla,2023,1.8,99000,Bakı,3,24750.0
+22500,https://turbo.az/autos/10375131-ford-fusion-north-america,Ford,Fusion (North America),2019,1.5,77025,Bakı,7,9628.125
+12300,https://turbo.az/autos/10346646-ford-transit,Ford,Transit,1999,2.5,152368,Bərdə,27,5441.714285714285
+130050,https://turbo.az/autos/10391668-bmw-x7,BMW,X7,2021,3.0,49000,Bakı,5,8166.666666666667
+38550,https://turbo.az/autos/10394401-tesla-model-3,Tesla,Model 3,2023,19950.0,126500,Bakı,3,31625.0
+12500,https://turbo.az/autos/10388559-mercedes-c-230,Mercedes,C 230,2000,2.3,210000,Ağsu,26,7777.777777777777
+77593,https://turbo.az/autos/10319401-volkswagen-teramont,Volkswagen,Teramont,2026,2.0,0,Bakı,0,0.0
+88000,https://turbo.az/autos/10340751-kia-sorento,Kia,Sorento,2024,2.2,31000,Bakı,2,10333.333333333334
+24500,https://turbo.az/autos/10391115-changan-nevo-a05,Changan,Nevo A05,2024,1.5,19000,Bakı,2,6333.333333333333
+53900,https://turbo.az/autos/10391731-jeep-wrangler,Jeep,Wrangler,2023,2.0,106217,Bakı,3,26554.25
+20000,https://turbo.az/autos/9735812-mitsubishi-asx,Mitsubishi,ASX,2014,2.0,121500,Bakı,12,9346.153846153846
+63500,https://turbo.az/autos/10245319-toyota-rav4,Toyota,RAV4,2025,2.5,10000,Bakı,1,5000.0
+15600,https://turbo.az/autos/10325656-mercedes-vito,Mercedes,Vito,2007,2.1,338000,Bakı,19,16900.0
+18850,https://turbo.az/autos/10352234-lada-vaz-granta,LADA,(VAZ) Granta,2024,1.6,40000,Bakı,2,13333.333333333334
+11800,https://turbo.az/autos/10353765-jeep-compass,Jeep,Compass,2013,2.4,250000,Bakı,13,17857.14285714286
+28900,https://turbo.az/autos/10359416-bmw-x6,BMW,X6,2011,3.0,173000,Bakı,15,10812.5
+15900,https://turbo.az/autos/10391141-chevrolet-cruze,Chevrolet,Cruze,2018,1.4,140000,Bakı,8,15555.555555555555
+9200,https://turbo.az/autos/10392907-mercedes-e-200,Mercedes,E 200,1997,2.0,228000,Bakı,29,7600.0
+23100,https://turbo.az/autos/10385982-kia-sportage,Kia,Sportage,2013,2.0,103500,Bakı,13,7392.857142857143
+62777,https://turbo.az/autos/10319065-bmw-x5,BMW,X5,2018,3.0,67600,Bakı,8,7511.111111111111
+52777,https://turbo.az/autos/10319083-lexus-gx-460,Lexus,GX 460,2013,4.6,192000,Bakı,13,13714.285714285714
+32800,https://turbo.az/autos/10393101-hyundai-sonata,Hyundai,Sonata,2020,1.6,100123,Bakı,6,14303.285714285714
+11800,https://turbo.az/autos/10399295-toyota-corolla,Toyota,Corolla,2005,1.4,432451,Gəncə,21,19656.863636363636
+92000,https://turbo.az/autos/10348823-porsche-taycan,Porsche,Taycan,2021,65000.0,126500,Bakı,5,21083.333333333332
+15800,https://turbo.az/autos/10395085-kia-rio,Kia,Rio,2018,1.6,159325,Bakı,8,17702.777777777777
+13000,https://turbo.az/autos/10399293-chevrolet-cruze,Chevrolet,Cruze,2011,1.4,248000,Bakı,15,15500.0
+15500,https://turbo.az/autos/10291892-mercedes-e-220,Mercedes,E 220,2000,2.2,340000,Bakı,26,12592.592592592593
+39000,https://turbo.az/autos/10399279-changan-qiyuan-a06,Changan,Qiyuan A06,2023,1.5,22500,Bakı,3,5625.0
+13300,https://turbo.az/autos/10399290-chevrolet-cruze,Chevrolet,Cruze,2015,1.4,100000,Gəncə,11,8333.333333333334
+23500,https://turbo.az/autos/10390913-chevrolet-captiva,Chevrolet,Captiva,2016,2.0,156000,Bakı,10,14181.818181818182
+14000,https://turbo.az/autos/10364536-chevrolet-aveo,Chevrolet,Aveo,2021,1.4,191000,Bakı,5,31833.333333333332
+26500,https://turbo.az/autos/10396897-mazda-cx-5,Mazda,CX-5,2014,2.0,81000,Bakı,12,6230.7692307692305
+52900,https://turbo.az/autos/10126254-volkswagen-touareg,Volkswagen,Touareg,2020,3.0,170000,Bakı,6,24285.714285714286
+17300,https://turbo.az/autos/10374802-ford-fusion-north-america,Ford,Fusion (North America),2014,2.0,170000,Gəncə,12,13076.923076923076
+24400,https://turbo.az/autos/9803486-hyundai-elantra,Hyundai,Elantra,2017,1.6,78000,Bakı,9,7800.0
+19500,https://turbo.az/autos/10340928-hyundai-santa-fe,Hyundai,Santa Fe,2009,2.0,265135,Bakı,17,14729.722222222223
+4700,https://turbo.az/autos/10398368-lada-vaz-2104,LADA,(VAZ) 2104,2002,1.6,258666,Mingəçevir,24,10346.64
+17900,https://turbo.az/autos/10332207-ford-ecosport,Ford,Ecosport,2018,1.0,42000,Bakı,8,4666.666666666667
+96900,https://turbo.az/autos/10336490-mercedes-g-65-amg,Mercedes,G 65 AMG,2012,6.0,139000,Bakı,14,9266.666666666666
+34000,https://turbo.az/autos/10091665-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+35900,https://turbo.az/autos/10399283-hyundai-sonata,Hyundai,Sonata,2023,2.0,78500,Bakı,3,19625.0
+28500,https://turbo.az/autos/10399286-hyundai-santa-fe,Hyundai,Santa Fe,2016,2.0,124000,Bakı,10,11272.727272727272
+4090,https://turbo.az/autos/9998548-haojue-ka150,Haojue,KA150,2025,0.2,0,Bakı,1,0.0
+39500,https://turbo.az/autos/10030442-geely-galaxy-starship-7,Geely,Galaxy Starship 7,2025,1.5,0,Bakı,1,0.0
+36200,https://turbo.az/autos/10311278-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+38900,https://turbo.az/autos/10381513-hyundai-santa-fe,Hyundai,Santa Fe,2020,2.0,105000,Sumqayıt,6,15000.0
+41000,https://turbo.az/autos/9779228-volvo-c40,Volvo,C40,2023,42000.0,126500,Bakı,3,31625.0
+22000,https://turbo.az/autos/10136061-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2006,2.7,275000,Göyçay,20,13095.238095238095
+55000,https://turbo.az/autos/10163550-mercedes-280-sel,Mercedes,280 SEL,1970,2.8,100000,Bakı,56,1754.3859649122808
+44900,https://turbo.az/autos/10340306-mercedes-e-220-d,Mercedes,E 220 d,2017,2.0,175000,Bakı,9,17500.0
+55250,https://turbo.az/autos/10365402-mercedes-gl-63-amg,Mercedes,GL 63 AMG,2014,5.5,191000,Bakı,12,14692.307692307691
+27800,https://turbo.az/autos/10388420-kia-sportage,Kia,Sportage,2016,1.7,205194,Bakı,10,18654.0
+69000,https://turbo.az/autos/10390739-bmw-530,BMW,530,2020,2.0,134000,Bakı,6,19142.85714285714
+27500,https://turbo.az/autos/10398388-toyota-corolla,Toyota,Corolla,2024,1.8,60000,Bakı,2,20000.0
+28500,https://turbo.az/autos/10399286-hyundai-santa-fe,Hyundai,Santa Fe,2016,2.0,124000,Bakı,10,11272.727272727272
+36300,https://turbo.az/autos/10367353-changan-deepal-s07,Changan,Deepal S07,2025,1.5,0,Bakı,1,0.0
+11700,https://turbo.az/autos/10394839-nissan-note,Nissan,Note,2012,1.6,289000,Sumqayıt,14,19266.666666666668
+14000,https://turbo.az/autos/10220944-mini-countryman,Mini,Countryman,2011,2.0,243000,Bakı,15,15187.5
+29064,https://turbo.az/autos/10399284-lada-vaz-vesta-cross,LADA,(VAZ) Vesta Cross,2024,1.8,34000,Bakı,2,11333.333333333334
+21800,https://turbo.az/autos/10396678-mercedes-vito-115-cdi,Mercedes,Vito 115 CDI,2006,2.1,340000,Bakı,20,16190.47619047619
+13500,https://turbo.az/autos/10391782-chevrolet-cruze,Chevrolet,Cruze,2017,1.4,250000,Bakı,9,25000.0
+8700,https://turbo.az/autos/10399285-volkswagen-jetta,Volkswagen,Jetta,2011,2.5,296119,Bakı,15,18507.4375
+46000,https://turbo.az/autos/9973094-lexus-es-250,Lexus,ES 250,2018,2.5,195000,Bakı,8,21666.666666666668
+8800,https://turbo.az/autos/10089240-chevrolet-cruze,Chevrolet,Cruze,2012,1.4,220000,Xırdalan,14,14666.666666666666
+18499,https://turbo.az/autos/10379388-ford-fusion-north-america,Ford,Fusion (North America),2017,1.5,143000,Bakı,9,14300.0
+14800,https://turbo.az/autos/10147977-ford-fusion-north-america,Ford,Fusion (North America),2016,1.5,151000,Xırdalan,10,13727.272727272728
+23500,https://turbo.az/autos/10205276-bmw-320,BMW,320,2015,2.0,248000,Bakı,11,20666.666666666668
+25000,https://turbo.az/autos/10391854-kia-sorento,Kia,Sorento,2012,2.4,261000,Bakı,14,17400.0
+71500,https://turbo.az/autos/10399287-lexus-lx-570,Lexus,LX 570,2014,5.7,176000,Bakı,12,13538.461538461539
+43200,https://turbo.az/autos/10340407-bmw-x5,BMW,X5,2015,2.0,195000,Bakı,11,16250.0
+83300,https://turbo.az/autos/10007244-jeep-wrangler,Jeep,Wrangler,2023,2.0,18000,Bakı,3,4500.0
+10800,https://turbo.az/autos/10373015-mercedes-e-230,Mercedes,E 230,1997,2.3,302000,Sumqayıt,29,10066.666666666666
+5400,https://turbo.az/autos/10399281-bmw-318,BMW,318,1994,1.8,320000,Bakı,32,9696.969696969696
+32200,https://turbo.az/autos/9945310-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+24000,https://turbo.az/autos/10127495-mercedes-s-500,Mercedes,S 500,2012,4.7,217946,Sumqayıt,14,14529.733333333334
+23500,https://turbo.az/autos/10293771-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+30000,https://turbo.az/autos/10399280-mercedes-e-250-4matic,Mercedes,E 250 4MATIC,2014,2.1,296000,Bakı,12,22769.23076923077
+20900,https://turbo.az/autos/10353806-hyundai-elantra,Hyundai,Elantra,2014,1.8,109000,Bakı,12,8384.615384615385
+65600,https://turbo.az/autos/10088056-jetour-t2-i-dm,JETOUR,T2 i-DM,2025,1.5,0,Bakı,1,0.0
+26500,https://turbo.az/autos/10277575-mercedes-e-250-4matic,Mercedes,E 250 4MATIC,2015,2.1,259000,Bakı,11,21583.333333333332
+32700,https://turbo.az/autos/10362633-icar-v23,iCar,V23,2025,12000.0,126500,Bakı,1,63250.0
+32700,https://turbo.az/autos/10362652-icar-v23,iCar,V23,2025,9000.0,126500,Bakı,1,63250.0
+60350,https://turbo.az/autos/9609213-mercedes-e-200,Mercedes,E 200,2020,2.0,118000,Bakı,6,16857.14285714286
+38000,https://turbo.az/autos/10133081-mercedes-sprinter-311,Mercedes,Sprinter 311,2011,2.2,178000,Bakı,15,11125.0
+72000,https://turbo.az/autos/10317663-mercedes-cls-300,Mercedes,CLS 300,2019,2.0,114000,Bakı,7,14250.0
+88800,https://turbo.az/autos/10330094-land-rover-rr-velar,Land,Rover RR Velar,2023,3.0,37000,Bakı,3,9250.0
+17700,https://turbo.az/autos/10335284-hyundai-avante,Hyundai,Avante,2014,1.6,161154,Bakı,12,12396.461538461539
+44900,https://turbo.az/autos/10340306-mercedes-e-220-d,Mercedes,E 220 d,2017,2.0,175000,Bakı,9,17500.0
+24900,https://turbo.az/autos/10390274-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,88147,Gəncə,7,11018.375
+17000,https://turbo.az/autos/10393882-subaru-forester,Subaru,Forester,2011,2.0,246000,Bakı,15,15375.0
+20900,https://turbo.az/autos/10353806-hyundai-elantra,Hyundai,Elantra,2014,1.8,109000,Bakı,12,8384.615384615385
+12500,https://turbo.az/autos/9858986-volkswagen-passat-cc,Volkswagen,Passat CC,2010,2.0,94000,Bakı,16,5529.411764705882
+17300,https://turbo.az/autos/10321946-chevrolet-malibu,Chevrolet,Malibu,2017,1.5,185698,Sumqayıt,9,18569.8
+49200,https://turbo.az/autos/10154376-jac-t9,JAC,T9,2025,2.0,40000,Bakı,1,20000.0
+132600,https://turbo.az/autos/9083161-bmw-x5,BMW,X5,2022,3.0,48000,Bakı,4,9600.0
+28800,https://turbo.az/autos/10390821-tesla-model-3,Tesla,Model 3,2023,30000.0,126500,Bakı,3,31625.0
+21500,https://turbo.az/autos/10293906-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+24999,https://turbo.az/autos/10294122-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+37499,https://turbo.az/autos/10293874-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+19900,https://turbo.az/autos/10293785-byd-qin-plus,BYD,Qin Plus,2026,1.5,0,Bakı,0,0.0
+57800,https://turbo.az/autos/10267265-toyota-land-cruiser,Toyota,Land Cruiser,2012,4.6,248000,Sumqayıt,14,16533.333333333332
+6500,https://turbo.az/autos/10399276-lada-vaz-21011,LADA,(VAZ) 21011,1977,1.3,97637,Ağcabədi,49,1952.74
+24500,https://turbo.az/autos/10394053-mercedes-vito-116-cdi,Mercedes,Vito 116 CDI,2010,2.1,290078,Şirvan,16,17063.41176470588
+10500,https://turbo.az/autos/10349970-chevrolet-cruze,Chevrolet,Cruze,2012,1.4,281200,Bakı,14,18746.666666666668
+8500,https://turbo.az/autos/10399277-renault-megane,Renault,Megane,2009,1.5,496450,Zaqatala,17,27580.555555555555
+25700,https://turbo.az/autos/10399265-hyundai-grandeur,Hyundai,Grandeur,2013,3.0,290000,Bakı,13,20714.285714285714
+67700,https://turbo.az/autos/10305399-gac-s7,GAC,S7,2025,1.5,0,Bakı,1,0.0
+50000,https://turbo.az/autos/10351292-toyota-land-cruiser,Toyota,Land Cruiser,2012,4.0,148500,Bakı,14,9900.0
+35000,https://turbo.az/autos/9540881-geely-galaxy-starship-7,Geely,Galaxy Starship 7,2025,1.5,0,Bakı,1,0.0
+64000,https://turbo.az/autos/10305295-geely-galaxy-m9,Geely,Galaxy M9,2025,1.5,0,Bakı,1,0.0
+14000,https://turbo.az/autos/10395779-chevrolet-cruze,Chevrolet,Cruze,2015,1.4,225200,Bakı,11,18766.666666666668
+47900,https://turbo.az/autos/10380103-hyundai-santa-fe,Hyundai,Santa Fe,2025,1.6,5551,Bakı,1,2775.5
+35500,https://turbo.az/autos/9932880-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+96900,https://turbo.az/autos/10394387-bmw-x7,BMW,X7,2020,3.0,162000,Bakı,6,23142.85714285714
+7000,https://turbo.az/autos/10098680-kia-rio,Kia,Rio,2005,1.5,355956,Sumqayıt,21,16179.818181818182
+18000,https://turbo.az/autos/10334870-chevrolet-equinox,Chevrolet,Equinox,2018,1.5,101490,Bakı,8,11276.666666666666
+47900,https://turbo.az/autos/10353640-porsche-panamera-gts,Porsche,Panamera GTS,2013,4.8,118000,Bakı,13,8428.57142857143
+66900,https://turbo.az/autos/10398241-avatr-07,Avatr,07,2026,1.5,0,Bakı,0,0.0
+97900,https://turbo.az/autos/10150587-li-auto-l7,Li,Auto L7,2025,1.5,0,Bakı,1,0.0
+39900,https://turbo.az/autos/10247250-mercedes-c-300,Mercedes,C 300,2019,2.0,45500,Bakı,7,5687.5
+15400,https://turbo.az/autos/10290867-nissan-note,Nissan,Note,2018,1.2,203456,Bakı,8,22606.222222222223
+78500,https://turbo.az/autos/10380143-land-rover-range-rover,Land,Rover Range Rover,2018,3.0,96000,Bakı,8,10666.666666666666
+37500,https://turbo.az/autos/10386905-mercedes-c-300,Mercedes,C 300,2016,2.0,147000,Bakı,10,13363.636363636364
+38000,https://turbo.az/autos/10392000-bmw-530,BMW,530,2017,2.0,183241,Bakı,9,18324.1
+28500,https://turbo.az/autos/10393654-hyundai-ix35,Hyundai,ix35,2014,2.0,81044,Bakı,12,6234.153846153846
+3700,https://turbo.az/autos/10395418-lada-vaz-2106,LADA,(VAZ) 2106,1996,1.5,71000,Bakı,30,2290.3225806451615
+96900,https://turbo.az/autos/10394387-bmw-x7,BMW,X7,2020,3.0,162000,Bakı,6,23142.85714285714
+16800,https://turbo.az/autos/10164877-hyundai-accent,Hyundai,Accent,2014,1.4,142500,Bakı,12,10961.538461538461
+11400,https://turbo.az/autos/10389042-chevrolet-cruze,Chevrolet,Cruze,2012,1.4,320000,Bakı,14,21333.333333333332
+15900,https://turbo.az/autos/10343545-ford-fusion-north-america,Ford,Fusion (North America),2016,1.5,192000,Bakı,10,17454.545454545456
+38900,https://turbo.az/autos/10380149-hyundai-santa-fe,Hyundai,Santa Fe,2022,1.6,61155,Bakı,4,12231.0
+32000,https://turbo.az/autos/9944616-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+55900,https://turbo.az/autos/10389657-bmw-x5,BMW,X5,2018,3.0,95000,Bakı,8,10555.555555555555
+54000,https://turbo.az/autos/10008537-lynk-co-08,Lynk,& Co 08,2025,1.5,0,Bakı,1,0.0
+23500,https://turbo.az/autos/10361973-hyundai-santa-fe,Hyundai,Santa Fe,2012,2.4,180000,Bakı,14,12000.0
+13000,https://turbo.az/autos/9577053-ford-transit,Ford,Transit,1999,2.5,401000,Gəncə,27,14321.42857142857
+9000,https://turbo.az/autos/10399275-cfmoto-450-cl-c,CFMOTO,450 CL-C,2024,4503.0,6000,Bakı,2,2000.0
+26300,https://turbo.az/autos/10386388-kia-sorento,Kia,Sorento,2012,2.0,231214,Xırdalan,14,15414.266666666666
+17900,https://turbo.az/autos/10289711-hyundai-veloster,Hyundai,Veloster,2014,1.6,110435,Xırdalan,12,8495.0
+111111,https://turbo.az/autos/10281188-mercedes-g-63-amg,Mercedes,G 63 AMG,2014,5.5,172700,Bakı,12,13284.615384615385
+36800,https://turbo.az/autos/10354209-hyundai-sonata,Hyundai,Sonata,2021,2.0,132000,Bakı,5,22000.0
+20300,https://turbo.az/autos/10392071-mitsubishi-pajero,Mitsubishi,Pajero,2007,3.0,278021,Xırdalan,19,13901.05
+28800,https://turbo.az/autos/10285432-mercedes-e-250,Mercedes,E 250,2015,2.1,257934,Xırdalan,11,21494.5
+10500,https://turbo.az/autos/10148957-bmw-320,BMW,320,2003,2.2,473000,Bakı,23,19708.333333333332
+4700,https://turbo.az/autos/10399274-bajaj-pulsar-ns-200,Bajaj,Pulsar NS 200,2021,2003.0,36600,Bakı,5,6100.0
+26500,https://turbo.az/autos/10381281-mercedes-e-220,Mercedes,E 220,2014,2.1,256000,Bakı,12,19692.30769230769
+27500,https://turbo.az/autos/10367259-kia-optima,Kia,Optima,2017,2.0,125350,Bakı,9,12535.0
+28000,https://turbo.az/autos/10360063-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,27000,Sumqayıt,1,13500.0
+9500,https://turbo.az/autos/10379071-mercedes-c-180,Mercedes,C 180,1997,1.8,335213,Bakı,29,11173.766666666666
+32400,https://turbo.az/autos/10378872-kia-sorento,Kia,Sorento,2015,2.0,175775,Sumqayıt,11,14647.916666666666
+191000,https://turbo.az/autos/9850522-chevrolet-tahoe,Chevrolet,Tahoe,2026,6.2,0,Bakı,0,0.0
+77900,https://turbo.az/autos/9930667-changan-deepal-s09,Changan,Deepal S09,2025,1.5,0,Bakı,1,0.0
+37250,https://turbo.az/autos/10145496-hyundai-santa-fe,Hyundai,Santa Fe,2019,2.0,116097,Bakı,7,14512.125
+38900,https://turbo.az/autos/10350956-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+9900,https://turbo.az/autos/10158316-ford-focus,Ford,Focus,2013,1.6,202000,Bakı,13,14428.57142857143
+75480,https://turbo.az/autos/10320837-bmw-x5,BMW,X5,2018,3.0,143025,Bakı,8,15891.666666666666
+25500,https://turbo.az/autos/10357160-hyundai-santa-fe,Hyundai,Santa Fe,2014,2.2,227500,Bakı,12,17500.0
+29500,https://turbo.az/autos/10372064-kia-k5,Kia,K5,2020,1.6,174000,Bakı,6,24857.14285714286
+26000,https://turbo.az/autos/10374137-ford-fusion-north-america,Ford,Fusion (North America),2017,2.0,93000,Bakı,9,9300.0
+19700,https://turbo.az/autos/10379799-kia-optima,Kia,Optima,2011,2.0,199000,Gəncə,15,12437.5
+8500,https://turbo.az/autos/10388218-chevrolet-cruze,Chevrolet,Cruze,2010,1.6,138484,Xaçmaz,16,8146.117647058823
+28800,https://turbo.az/autos/10394192-bmw-528,BMW,528,2015,2.0,204117,Salyan,11,17009.75
+32400,https://turbo.az/autos/10378872-kia-sorento,Kia,Sorento,2015,2.0,175775,Sumqayıt,11,14647.916666666666
+7400,https://turbo.az/autos/10399273-opel-astra,Opel,Astra,2006,1.3,267000,Bakı,20,12714.285714285714
+18500,https://turbo.az/autos/10399272-hyundai-elantra,Hyundai,Elantra,2012,1.8,228065,Sumqayıt,14,15204.333333333334
+3900,https://turbo.az/autos/10399270-opel-astra,Opel,Astra,1993,1.6,680000,Xaçmaz,33,20000.0
+48500,https://turbo.az/autos/9611581-mercedes-e-220-d,Mercedes,E 220 d,2019,2.0,190000,Bakı,7,23750.0
+40800,https://turbo.az/autos/10399269-kia-sorento,Kia,Sorento,2017,2.0,150260,Bakı,9,15026.0
+29900,https://turbo.az/autos/10380079-hyundai-sonata,Hyundai,Sonata,2023,1.6,98170,Bakı,3,24542.5
+21150,https://turbo.az/autos/10391849-ford-fusion-north-america,Ford,Fusion (North America),2016,1.5,154000,Bakı,10,14000.0
+172000,https://turbo.az/autos/10353750-zeekr-9x,ZEEKR,9X,2025,2.0,0,Bakı,1,0.0
+170000,https://turbo.az/autos/10353755-zeekr-9x,ZEEKR,9X,2025,2.0,0,Bakı,1,0.0
+15500,https://turbo.az/autos/10335795-chevrolet-cobalt,Chevrolet,Cobalt,2023,1.5,32000,Bakı,3,8000.0
+15300,https://turbo.az/autos/10399266-kia-soul,Kia,Soul,2011,1.6,202000,Bakı,15,12625.0
+49900,https://turbo.az/autos/10380622-jeep-grand-cherokee,Jeep,Grand Cherokee,2023,2.0,67592,Bakı,3,16898.0
+24800,https://turbo.az/autos/10379903-lada-vaz-niva,LADA,(VAZ) Niva,2024,1.7,10200,Bakı,2,3400.0
+15600,https://turbo.az/autos/10399262-hyundai-santa-fe,Hyundai,Santa Fe,2007,2.7,256450,Bakı,19,12822.5
+30000,https://turbo.az/autos/10367302-kia-sorento,Kia,Sorento,2012,2.0,344872,Bakı,14,22991.466666666667
+53000,https://turbo.az/autos/10282130-hyundai-tucson,Hyundai,Tucson,2025,1.6,11500,Bakı,1,5750.0
+41500,https://turbo.az/autos/10352566-kia-sorento,Kia,Sorento,2018,2.0,157000,Bakı,8,17444.444444444445
+7300,https://turbo.az/autos/10399260-lada-vaz-2114,LADA,(VAZ) 2114,2010,1.6,186000,Sumqayıt,16,10941.176470588236
+14900,https://turbo.az/autos/10399261-mitsubishi-mirage,Mitsubishi,Mirage,2014,1.2,54465,Bakı,12,4189.615384615385
+48900,https://turbo.az/autos/10051114-jaecoo-j7-shs,JAECOO,J7 SHS,2025,1.5,0,Bakı,1,0.0
+43700,https://turbo.az/autos/10399241-kia-carnival,Kia,Carnival,2017,2.2,240000,Bakı,9,24000.0
+75000,https://turbo.az/autos/10010293-jaecoo-j8,JAECOO,J8,2025,1.5,0,Bakı,1,0.0
+11500,https://turbo.az/autos/10148369-nissan-note,Nissan,Note,2011,1.6,122300,Bakı,15,7643.75
+28500,https://turbo.az/autos/9143116-bestune-t55,Bestune,T55,2026,1.5,0,Bakı,0,0.0
+33333,https://turbo.az/autos/9655308-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+65500,https://turbo.az/autos/10388747-toyota-rav4,Toyota,RAV4,2026,2.0,0,Bakı,0,0.0
+15700,https://turbo.az/autos/10395148-hyundai-i10,Hyundai,i10,2014,1.3,151001,Sumqayıt,12,11615.461538461539
+21800,https://turbo.az/autos/10293612-dodge-durango,Dodge,Durango,2013,3.6,164700,Bakı,13,11764.285714285714
+9995,https://turbo.az/autos/10304420-benda-napoleonbob-500,BENDA,Napoleonbob 500,2024,4763.0,500,Bakı,2,166.66666666666666
+87550,https://turbo.az/autos/10317130-bmw-x7,BMW,X7,2019,3.0,65128,Bakı,7,8141.0
+51500,https://turbo.az/autos/10317651-mercedes-e-220-d,Mercedes,E 220 d,2016,2.0,103000,Bakı,10,9363.636363636364
+9900,https://turbo.az/autos/10324682-opel-astra,Opel,Astra,2006,1.3,365600,Bakı,20,17409.52380952381
+36800,https://turbo.az/autos/10368481-kia-sorento,Kia,Sorento,2017,2.0,170000,Bakı,9,17000.0
+19300,https://turbo.az/autos/10382929-kia-forte,Kia,Forte,2015,1.8,135000,Göyçay,11,11250.0
+47900,https://turbo.az/autos/10398202-mercedes-cls-500,Mercedes,CLS 500,2013,4.7,175000,Bakı,13,12500.0
+11500,https://turbo.az/autos/10148369-nissan-note,Nissan,Note,2011,1.6,122300,Bakı,15,7643.75
+146710,https://turbo.az/autos/10394182-lexus-lx-450d,Lexus,LX 450d,2018,4.5,39200,Bakı,8,4355.555555555556
+123590,https://turbo.az/autos/10394222-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2024,2.8,9100,Bakı,2,3033.3333333333335
+149777,https://turbo.az/autos/10361004-mercedes-amg-gt-43-4matic,Mercedes,AMG GT 43 4MATIC+,2022,3.0,36500,Bakı,4,7300.0
+15500,https://turbo.az/autos/10128278-ford-transit,Ford,Transit,2007,2.4,440000,Gəncə,19,22000.0
+44200,https://turbo.az/autos/10150612-porsche-cayenne-s,Porsche,Cayenne S,2011,4.8,90000,Bakı,15,5625.0
+194040,https://turbo.az/autos/9498040-audi-q8,Audi,Q8,2026,3.0,0,Bakı,0,0.0
+11900,https://turbo.az/autos/10285280-mercedes-s-320,Mercedes,S 320,1998,3.2,398000,Bakı,28,13724.137931034482
+10000,https://turbo.az/autos/10399258-lada-vaz-niva,LADA,(VAZ) Niva,2010,1.7,289000,Lənkəran,16,17000.0
+137610,https://turbo.az/autos/10331740-audi-q5,Audi,Q5,2026,2.0,0,Bakı,0,0.0
+68500,https://turbo.az/autos/10389070-byd-leopard-7,BYD,Leopard 7,2025,1.5,9500,Bakı,1,4750.0
+40000,https://turbo.az/autos/10399256-mercedes-actros-1844,Mercedes,Actros 1844,2008,12.0,1000000,Bakı,18,52631.57894736842
+28500,https://turbo.az/autos/9589131-mercedes-e-220,Mercedes,E 220,2015,2.1,195000,Bakı,11,16250.0
+10400,https://turbo.az/autos/10399252-volkswagen-passat-cc,Volkswagen,Passat CC,2009,2.0,231000,Gəncə,17,12833.333333333334
+59000,https://turbo.az/autos/10239587-toyota-rav4,Toyota,RAV4,2023,2.5,55300,Bakı,3,13825.0
+28000,https://turbo.az/autos/10389399-mercedes-vito-113-cdi,Mercedes,Vito 113 CDI,2013,2.1,400000,Gəncə,13,28571.428571428572
+26900,https://turbo.az/autos/10395759-ford-transit,Ford,Transit,2008,2.4,221000,Bakı,18,11631.578947368422
+14500,https://turbo.az/autos/10367254-toyota-aqua,Toyota,Aqua,2017,1.5,233637,Sumqayıt,9,23363.7
+30500,https://turbo.az/autos/10399251-mitsubishi-l200,Mitsubishi,L200,2016,2.5,326000,Bakı,10,29636.363636363636
+14500,https://turbo.az/autos/10399249-changan-cs-35,Changan,CS 35,2015,1.6,116000,Bakı,11,9666.666666666666
+30800,https://turbo.az/autos/10020336-bmw-428,BMW,428,2015,2.0,119000,Bakı,11,9916.666666666666
+11900,https://turbo.az/autos/10362047-chevrolet-aveo,Chevrolet,Aveo,2015,1.6,184444,Bakı,11,15370.333333333334
+9800,https://turbo.az/autos/10399248-ford-mondeo,Ford,Mondeo,2008,2.3,297000,Bakı,18,15631.578947368422
+28700,https://turbo.az/autos/10367735-hyundai-sonata,Hyundai,Sonata,2018,2.0,103300,Bakı,8,11477.777777777777
+64500,https://turbo.az/autos/9442150-mazda-cx-5,Mazda,CX-5,2025,2.0,0,Bakı,1,0.0
+42900,https://turbo.az/autos/9793826-gwm-great-wall-motor-poer,GWM,(Great Wall Motor) Poer,2026,2.0,0,Bakı,0,0.0
+9500,https://turbo.az/autos/10033335-mercedes-c-270,Mercedes,C 270,2003,2.7,669968,Sumqayıt,23,27915.333333333332
+39800,https://turbo.az/autos/10087410-hyundai-sonata,Hyundai,Sonata,2025,1.5,0,Bakı,1,0.0
+41900,https://turbo.az/autos/10257572-hyundai-santa-fe,Hyundai,Santa Fe,2018,2.0,132000,Bakı,8,14666.666666666666
+38800,https://turbo.az/autos/10306075-hyundai-sonata,Hyundai,Sonata,2023,2.0,53000,Bakı,3,13250.0
+47500,https://turbo.az/autos/10329800-mg-7,MG,7,2024,2.0,11500,Bakı,2,3833.3333333333335
+33300,https://turbo.az/autos/10357876-bmw-520d,BMW,520d,2016,2.0,237100,Bakı,10,21554.545454545456
+26300,https://turbo.az/autos/10379094-kia-k5,Kia,K5,2015,2.0,148500,Bakı,11,12375.0
+18500,https://turbo.az/autos/10396260-hyundai-sonata,Hyundai,Sonata,2014,2.0,141000,Bakı,12,10846.153846153846
+26500,https://turbo.az/autos/10396897-mazda-cx-5,Mazda,CX-5,2014,2.0,81000,Bakı,12,6230.7692307692305
+27900,https://turbo.az/autos/10398975-kia-forte,Kia,Forte,2020,2.0,80000,Bakı,6,11428.57142857143
+14200,https://turbo.az/autos/10352577-hyundai-avante,Hyundai,Avante,2008,1.6,224600,Sumqayıt,18,11821.052631578947
+33900,https://turbo.az/autos/10226294-kia-sorento,Kia,Sorento,2014,2.0,250000,Bakı,12,19230.76923076923
+15900,https://turbo.az/autos/10391141-chevrolet-cruze,Chevrolet,Cruze,2018,1.4,140000,Bakı,8,15555.555555555555
+25500,https://turbo.az/autos/10399250-chevrolet-equinox,Chevrolet,Equinox,2018,2.0,212000,Bakı,8,23555.555555555555
+12300,https://turbo.az/autos/10389106-mercedes-e-200,Mercedes,E 200,2004,1.8,302369,Xırdalan,22,13146.478260869566
+24700,https://turbo.az/autos/10361256-chevrolet-captiva,Chevrolet,Captiva,2020,1.5,93000,Bakı,6,13285.714285714286
+23900,https://turbo.az/autos/10393077-mercedes-sprinter-315,Mercedes,Sprinter 315,2007,2.2,299000,Bakı,19,14950.0
+39900,https://turbo.az/autos/10320061-bmw-530,BMW,530,2017,2.0,182000,Bakı,9,18200.0
+8600,https://turbo.az/autos/10390741-mercedes-c-220,Mercedes,C 220,1999,2.2,236523,Bakı,27,8447.25
+32500,https://turbo.az/autos/10390898-hyundai-santa-fe,Hyundai,Santa Fe,2014,2.0,95000,Bakı,12,7307.692307692308
+7000,https://turbo.az/autos/10399246-chevrolet-aveo,Chevrolet,Aveo,2011,1.2,444445,Gəncə,15,27777.8125
+73950,https://turbo.az/autos/10398252-lexus-es-300h,Lexus,ES 300h,2023,2.5,53000,Bakı,3,13250.0
+13500,https://turbo.az/autos/10360791-bmw-525,BMW,525,2001,2.5,490000,Bakı,25,18846.153846153848
+5700,https://turbo.az/autos/10399222-lada-vaz-niva,LADA,(VAZ) Niva,2011,1.7,294075,Bakı,15,18379.6875
+11700,https://turbo.az/autos/10392026-kia-cerato,Kia,Cerato,2008,2.0,256389,Bakı,18,13494.157894736842
+24000,https://turbo.az/autos/10399242-kia-ceed,Kia,Ceed,2020,1.6,146000,Bakı,6,20857.14285714286
+32300,https://turbo.az/autos/8410182-audi-a6,Audi,A6,2015,2.0,115000,Bakı,11,9583.333333333334
+124950,https://turbo.az/autos/10317197-bmw-x5,BMW,X5,2023,3.0,28000,Bakı,3,7000.0
+4700,https://turbo.az/autos/10399245-volkswagen-golf,Volkswagen,Golf,1999,2.0,330104,Bakı,27,11789.42857142857
+10800,https://turbo.az/autos/10394636-kia-optima,Kia,Optima,2007,2.0,167857,Sumqayıt,19,8392.85
+18600,https://turbo.az/autos/10230423-ford-fusion-north-america,Ford,Fusion (North America),2020,1.5,130000,Bakı,6,18571.428571428572
+11200,https://turbo.az/autos/10399244-chevrolet-cruze,Chevrolet,Cruze,2012,1.4,195000,Bakı,14,13000.0
+29600,https://turbo.az/autos/10005635-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+87550,https://turbo.az/autos/10317130-bmw-x7,BMW,X7,2019,3.0,65128,Bakı,7,8141.0
+78642,https://turbo.az/autos/9433582-seres-aito-m7,Seres,Aito M7,2025,1.5,0,Bakı,1,0.0
+59500,https://turbo.az/autos/9902236-jetour-t2-i-dm,JETOUR,T2 i-DM,2025,1.5,0,Bakı,1,0.0
+142000,https://turbo.az/autos/10159927-toyota-land-cruiser,Toyota,Land Cruiser,2022,3.3,42800,Bakı,4,8560.0
+453420,https://turbo.az/autos/10350372-porsche-911,Porsche,911,2026,3.6,0,Bakı,0,0.0
+18000,https://turbo.az/autos/8814505-can-am-spyder-rs,Can-Am,Spyder RS,2010,0.9,3661,Bakı,16,215.35294117647058
+29500,https://turbo.az/autos/10288718-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,0,Bakı,1,0.0
+39000,https://turbo.az/autos/10342995-kia-sorento,Kia,Sorento,2018,2.0,183788,Yevlax,8,20420.88888888889
+13400,https://turbo.az/autos/10364811-toyota-aqua,Toyota,Aqua,2015,1.5,142014,Bakı,11,11834.5
+16100,https://turbo.az/autos/10372807-hyundai-sonata,Hyundai,Sonata,2008,2.0,298000,Xaçmaz,18,15684.21052631579
+48000,https://turbo.az/autos/10375134-audi-q7,Audi,Q7,2017,2.0,79627,Bakı,9,7962.7
+24500,https://turbo.az/autos/10380395-bmw-528,BMW,528,2015,2.0,190000,Bakı,11,15833.333333333334
+74800,https://turbo.az/autos/10398872-land-rover-rr-velar,Land,Rover RR Velar,2020,2.0,78000,Bakı,6,11142.857142857143
+87550,https://turbo.az/autos/10317130-bmw-x7,BMW,X7,2019,3.0,65128,Bakı,7,8141.0
+115000,https://turbo.az/autos/10364997-bmw-x7,BMW,X7,2021,3.0,50466,Bakı,5,8411.0
+99000,https://turbo.az/autos/10314622-mercedes-gls-350-4matic,Mercedes,GLS 350 4MATIC,2017,3.0,205000,Gəncə,9,20500.0
+32500,https://turbo.az/autos/9982963-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+8900,https://turbo.az/autos/10394625-volkswagen-jetta,Volkswagen,Jetta,2009,1.6,295080,Sumqayıt,17,16393.333333333332
+13900,https://turbo.az/autos/10375014-chevrolet-cruze,Chevrolet,Cruze,2012,1.4,242349,Bakı,14,16156.6
+14300,https://turbo.az/autos/10399247-chevrolet-cruze,Chevrolet,Cruze,2014,1.4,231381,Bakı,12,17798.53846153846
+5999,https://turbo.az/autos/10346127-lada-vaz-2107,LADA,(VAZ) 2107,2007,1.7,36000,Bakı,19,1800.0
+3600,https://turbo.az/autos/10399237-lada-vaz-2106,LADA,(VAZ) 2106,1990,1.6,325636,Qəbələ,36,8800.972972972973
+43300,https://turbo.az/autos/10389087-bmw-540,BMW,540,2017,3.0,159381,Bakı,9,15938.1
+10800,https://turbo.az/autos/10390409-mercedes-c-220,Mercedes,C 220,2001,2.1,300000,Bakı,25,11538.461538461539
+10600,https://turbo.az/autos/10385333-opel-astra,Opel,Astra,2007,1.4,240000,Qusar,19,12000.0
+66900,https://turbo.az/autos/10098109-jetour-t2-i-dm,JETOUR,T2 i-DM,2025,1.5,0,Bakı,1,0.0
+64900,https://turbo.az/autos/10350929-honda-cr-v,Honda,CR-V,2025,2.0,0,Bakı,1,0.0
+17000,https://turbo.az/autos/10355974-hyundai-sonata,Hyundai,Sonata,2009,2.0,132000,Bakı,17,7333.333333333333
+65800,https://turbo.az/autos/10375054-jetour-t2-i-dm,JETOUR,T2 i-DM,2025,1.5,0,Bakı,1,0.0
+18900,https://turbo.az/autos/10387689-ford-ecosport,Ford,Ecosport,2016,1.5,70300,Bakı,10,6390.909090909091
+15200,https://turbo.az/autos/10387216-ford-transit,Ford,Transit,2008,2.2,198000,Qazax,18,10421.052631578947
+17200,https://turbo.az/autos/10194369-nissan-note,Nissan,Note,2018,1.2,25453,Bakı,8,2828.1111111111113
+12400,https://turbo.az/autos/10381908-ford-fusion-north-america,Ford,Fusion (North America),2013,1.5,202000,Xaçmaz,13,14428.57142857143
+43000,https://turbo.az/autos/10006121-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+22700,https://turbo.az/autos/10007999-byd-qin-plus,BYD,Qin Plus,2025,1.5,0,Bakı,1,0.0
+4400,https://turbo.az/autos/10321869-bmw-523,BMW,523,1997,2.5,380000,Bakı,29,12666.666666666666
+20800,https://turbo.az/autos/9998981-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+29500,https://turbo.az/autos/9500993-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,0,Bakı,1,0.0
+16300,https://turbo.az/autos/10199183-nissan-note,Nissan,Note,2017,1.2,61000,Bakı,9,6100.0
+25900,https://turbo.az/autos/10241237-changan-oshan-x5-plus,Changan,Oshan X5 Plus,2026,1.5,0,Bakı,0,0.0
+64900,https://turbo.az/autos/10393878-mercedes-gle-400-4matic,Mercedes,GLE 400 4MATIC,2018,3.0,136000,Bakı,8,15111.111111111111
+167450,https://turbo.az/autos/9847612-mercedes-amg-gt-43-4matic,Mercedes,AMG GT 43 4MATIC+,2022,3.0,49600,Bakı,4,9920.0
+24700,https://turbo.az/autos/10283821-tesla-model-s,Tesla,Model S,2016,134000.0,126500,Bakı,10,11500.0
+95200,https://turbo.az/autos/10312252-li-auto-l9,Li,Auto L9,2024,1.5,14000,Bakı,2,4666.666666666667
+103600,https://turbo.az/autos/10355962-toyota-land-cruiser,Toyota,Land Cruiser,2019,4.0,147500,Bakı,7,18437.5
+44900,https://turbo.az/autos/10385503-hyundai-tucson,Hyundai,Tucson,2023,1.6,72500,Bakı,3,18125.0
+12999,https://turbo.az/autos/10389268-chevrolet-malibu,Chevrolet,Malibu,2013,2.4,301896,Bakı,13,21564.0
+82450,https://turbo.az/autos/10397135-li-auto-l9,Li,Auto L9,2024,1.5,52500,Bakı,2,17500.0
+47900,https://turbo.az/autos/10398202-mercedes-cls-500,Mercedes,CLS 500,2013,4.7,175000,Bakı,13,12500.0
+7900,https://turbo.az/autos/10395961-mercedes-c-220,Mercedes,C 220,1998,2.2,452369,Bakı,28,15598.931034482759
+25500,https://turbo.az/autos/10248287-mercedes-cla-250-4matic,Mercedes,CLA 250 4MATIC,2015,2.0,102000,Bakı,11,8500.0
+43500,https://turbo.az/autos/9774176-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+105000,https://turbo.az/autos/9997191-li-auto-l7,Li,Auto L7,2025,1.5,0,Bakı,1,0.0
+96900,https://turbo.az/autos/9950977-land-rover-range-rover,Land,Rover Range Rover,2019,3.0,146000,Bakı,7,18250.0
+17200,https://turbo.az/autos/10399000-nissan-juke,Nissan,Juke,2015,1.5,58000,Bakı,11,4833.333333333333
+66550,https://turbo.az/autos/9937022-jetour-t2-i-dm,JETOUR,T2 i-DM,2025,1.5,0,Bakı,1,0.0
+28500,https://turbo.az/autos/9804397-changan-cs-55-plus,Changan,CS 55 Plus,2025,1.5,0,Bakı,1,0.0
+11500,https://turbo.az/autos/10399240-mercedes-vito-108-d,Mercedes,Vito 108 D,1999,2.3,199900,Şəmkir,27,7139.285714285715
+39500,https://turbo.az/autos/9976991-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+19800,https://turbo.az/autos/10353055-mazda-cx-5,Mazda,CX-5,2012,2.0,299300,Bakı,14,19953.333333333332
+50000,https://turbo.az/autos/10392990-iveco-eurotech,Iveco,EuroTech,2000,7.6,613338,Bakı,26,22716.222222222223
+17700,https://turbo.az/autos/10335284-hyundai-avante,Hyundai,Avante,2014,1.6,161154,Bakı,12,12396.461538461539
+12000,https://turbo.az/autos/10284220-nissan-tiida,Nissan,Tiida,2007,1.6,306301,Bakı,19,15315.05
+3300,https://turbo.az/autos/10399186-lada-vaz-21099,LADA,(VAZ) 21099,1993,1.5,270000,Xaçmaz,33,7941.176470588235
+23000,https://turbo.az/autos/10209298-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2006,2.7,258000,Bakı,20,12285.714285714286
+21800,https://turbo.az/autos/10374939-hyundai-santa-fe,Hyundai,Santa Fe,2012,2.4,203000,Xaçmaz,14,13533.333333333334
+7000,https://turbo.az/autos/10370153-lada-vaz-2107,LADA,(VAZ) 2107,2010,1.7,24000,Bakı,16,1411.764705882353
+24900,https://turbo.az/autos/10364163-kia-sorento,Kia,Sorento,2012,2.4,212000,Bakı,14,14133.333333333334
+24000,https://turbo.az/autos/10350072-hyundai-sonata,Hyundai,Sonata,2016,2.0,106700,Gəncə,10,9700.0
+62050,https://turbo.az/autos/10380909-lexus-gx-460,Lexus,GX 460,2014,4.6,179000,Bakı,12,13769.23076923077
+3100,https://turbo.az/autos/10358474-lada-vaz-2106,LADA,(VAZ) 2106,2005,1.6,96635,Bakı,21,4392.5
+34900,https://turbo.az/autos/10342821-toyota-corolla,Toyota,Corolla,2025,1.8,0,Bakı,1,0.0
+16500,https://turbo.az/autos/10302649-land-rover-range-rover,Land,Rover Range Rover,2004,4.4,291000,Xırdalan,22,12652.173913043478
+27700,https://turbo.az/autos/9959296-dfsk-c-35,DFSK,C-35,2025,1.5,0,Bakı,1,0.0
+55300,https://turbo.az/autos/10396362-mazda-cx-5,Mazda,CX-5,2026,2.0,0,Bakı,0,0.0
+248800,https://turbo.az/autos/10396741-land-rover-range-rover,Land,Rover Range Rover,2025,3.0,14088,Bakı,1,7044.0
+13500,https://turbo.az/autos/10397630-toyota-camry,Toyota,Camry,2007,3.5,261001,Sumqayıt,19,13050.05
+46900,https://turbo.az/autos/10048576-toyota-corolla,Toyota,Corolla,2025,1.8,115,Bakı,1,57.5
+27000,https://turbo.az/autos/10116690-bmw-528,BMW,528,2014,2.0,184805,Bakı,12,14215.76923076923
+46800,https://turbo.az/autos/10178139-tesla-model-3,Tesla,Model 3,2025,6000.0,126500,Bakı,1,63250.0
+49950,https://turbo.az/autos/10189801-bmw-540,BMW,540,2017,3.0,122000,Bakı,9,12200.0
+22900,https://turbo.az/autos/10337377-ford-fusion-north-america,Ford,Fusion (North America),2017,2.0,77000,Bakı,9,7700.0
+60800,https://turbo.az/autos/10370042-toyota-camry,Toyota,Camry,2025,2.0,10000,Bakı,1,5000.0
+29500,https://turbo.az/autos/10373126-hyundai-santa-fe,Hyundai,Santa Fe,2015,2.0,117482,Bakı,11,9790.166666666666
+24900,https://turbo.az/autos/10390274-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,88147,Gəncə,7,11018.375
+67830,https://turbo.az/autos/10399236-land-rover-rr-velar,Land,Rover RR Velar,2019,2.0,99000,Bakı,7,12375.0
+17500,https://turbo.az/autos/10376538-hyundai-sonata,Hyundai,Sonata,2015,2.4,321869,Bakı,11,26822.416666666668
+62000,https://turbo.az/autos/9263333-land-rover-rr-sport,Land,Rover RR Sport,2017,3.0,88500,Bakı,9,8850.0
+27800,https://turbo.az/autos/10391958-kia-sorento,Kia,Sorento,2013,2.2,215000,Bakı,13,15357.142857142857
+11000,https://turbo.az/autos/10399215-toyota-prius,Toyota,Prius,2006,1.5,416052,Gəncə,20,19812.0
+16999,https://turbo.az/autos/10076184-ford-fusion-north-america,Ford,Fusion (North America),2018,1.5,175000,Bakı,8,19444.444444444445
+18800,https://turbo.az/autos/10373738-kia-k3,Kia,K3,2015,1.6,225000,Bakı,11,18750.0
+9995,https://turbo.az/autos/10304420-benda-napoleonbob-500,BENDA,Napoleonbob 500,2024,4763.0,500,Bakı,2,166.66666666666666
+28500,https://turbo.az/autos/10346632-changan-cs-55-plus,Changan,CS 55 Plus,2025,1.5,8200,Bakı,1,4100.0
+62730,https://turbo.az/autos/10340285-land-rover-range-rover,Land,Rover Range Rover,2016,3.0,119000,Bakı,10,10818.181818181818
+26400,https://turbo.az/autos/10373815-hyundai-santa-fe,Hyundai,Santa Fe,2013,2.0,198000,Bakı,13,14142.857142857143
+30500,https://turbo.az/autos/10386016-lexus-gs-250,Lexus,GS 250,2013,2.5,135000,Bakı,13,9642.857142857143
+22900,https://turbo.az/autos/10399233-hyundai-sonata,Hyundai,Sonata,2014,2.0,249000,Qəbələ,12,19153.846153846152
+47900,https://turbo.az/autos/10398202-mercedes-cls-500,Mercedes,CLS 500,2013,4.7,175000,Bakı,13,12500.0
+77000,https://turbo.az/autos/10359908-gwm-great-wall-motor-tank-500,GWM,(Great Wall Motor) Tank 500,2025,2.0,8000,Bakı,1,4000.0
+41900,https://turbo.az/autos/9559907-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+117300,https://turbo.az/autos/9951535-porsche-taycan,Porsche,Taycan,2023,31500.0,126500,Bakı,3,31625.0
+4700,https://turbo.az/autos/10399232-lada-vaz-2107,LADA,(VAZ) 2107,2004,1.6,41752,Ağdaş,22,1815.304347826087
+12800,https://turbo.az/autos/10334104-mercedes-s-320,Mercedes,S 320,2002,3.2,289000,Sumqayıt,24,11560.0
+6500,https://turbo.az/autos/10399234-nissan-maxima,Nissan,Maxima,2004,3.0,305000,Bakı,22,13260.869565217392
+75000,https://turbo.az/autos/10397797-li-auto-l6,Li,Auto L6,2025,1.5,440,Bakı,1,220.0
+18800,https://turbo.az/autos/10399227-bmw-x6,BMW,X6,2009,4.4,190350,Bakı,17,10575.0
+19000,https://turbo.az/autos/10256684-mitsubishi-pajero,Mitsubishi,Pajero,2007,3.0,270000,Bakı,19,13500.0
+29500,https://turbo.az/autos/10358445-toyota-rav4,Toyota,RAV4,2013,2.0,187000,Bakı,13,13357.142857142857
+46900,https://turbo.az/autos/8867731-skoda-octavia,Skoda,Octavia,2024,1.5,0,Bakı,2,0.0
+42999,https://turbo.az/autos/9996351-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+155550,https://turbo.az/autos/10051802-zeekr-9x,ZEEKR,9X,2026,2.0,0,Bakı,0,0.0
+26900,https://turbo.az/autos/10170381-changan-eado,Changan,Eado,2025,1.5,0,Bakı,1,0.0
+63500,https://turbo.az/autos/10225588-hyundai-grandeur,Hyundai,Grandeur,2023,1.6,100000,Bakı,3,25000.0
+48500,https://turbo.az/autos/10333605-toyota-land-cruiser,Toyota,Land Cruiser,2012,4.0,192000,Goranboy,14,12800.0
+18200,https://turbo.az/autos/10356054-hyundai-sonata,Hyundai,Sonata,2009,2.0,261000,Bakı,17,14500.0
+36800,https://turbo.az/autos/10368311-kia-sorento,Kia,Sorento,2016,2.0,89000,Bakı,10,8090.909090909091
+2600,https://turbo.az/autos/10369477-zaz-slavuta,ZAZ,Slavuta,2006,1.3,190000,Bakı,20,9047.619047619048
+7900,https://turbo.az/autos/10373415-mercedes-e-230,Mercedes,E 230,1997,2.3,386488,Bakı,29,12882.933333333332
+23500,https://turbo.az/autos/10387427-hyundai-avante,Hyundai,Avante,2018,1.6,183000,Bakı,8,20333.333333333332
+10300,https://turbo.az/autos/10388729-mercedes-c-230,Mercedes,C 230,1997,2.3,342631,Sumqayıt,29,11421.033333333333
+12800,https://turbo.az/autos/10399225-mercedes-e-200,Mercedes,E 200,2000,2.0,310000,Sumqayıt,26,11481.481481481482
+108800,https://turbo.az/autos/10102167-mercedes-e-450-4matic,Mercedes,E 450 4MATIC,2023,3.0,22000,Bakı,3,5500.0
+5700,https://turbo.az/autos/10399175-lada-vaz-2107,LADA,(VAZ) 2107,2004,1.6,85400,Qazax,22,3713.0434782608695
+38500,https://turbo.az/autos/9437398-porsche-cayenne,Porsche,Cayenne,2012,3.6,140000,Bakı,14,9333.333333333334
+16500,https://turbo.az/autos/10111544-bmc-pro-827,BMC,Pro 827,2005,8.5,150000,Bakı,21,6818.181818181818
+7800,https://turbo.az/autos/10399135-mitsubishi-lancer,Mitsubishi,Lancer,2008,1.3,405000,Bakı,18,21315.78947368421
+29000,https://turbo.az/autos/10367242-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+140000,https://turbo.az/autos/10337796-mercedes-g-350,Mercedes,G 350,2015,3.0,135000,Bakı,11,11250.0
+15600,https://turbo.az/autos/10399228-nissan-tiida,Nissan,Tiida,2010,1.6,139887,Bakı,16,8228.64705882353
+7000,https://turbo.az/autos/10399229-mercedes-c-250,Mercedes,C 250,1997,2.5,300000,Bakı,29,10000.0
+30900,https://turbo.az/autos/10239050-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+44999,https://turbo.az/autos/10318505-porsche-panamera,Porsche,Panamera,2014,3.0,168600,Bakı,12,12969.23076923077
+8900,https://turbo.az/autos/10375231-mercedes-e-280,Mercedes,E 280,1999,2.8,382000,Bakı,27,13642.857142857143
+49500,https://turbo.az/autos/10334833-lexus-lx-570,Lexus,LX 570,2008,5.7,133000,Sumqayıt,18,7000.0
+6500,https://turbo.az/autos/10399226-kia-k2700,Kia,K2700,2005,2.7,218000,Qax,21,9909.09090909091
+14300,https://turbo.az/autos/9889537-toyota-aqua,Toyota,Aqua,2018,1.5,130000,Bakı,8,14444.444444444445
+18600,https://turbo.az/autos/10399163-mercedes-e-200,Mercedes,E 200,2008,1.8,325526,Bakı,18,17132.947368421053
+21400,https://turbo.az/autos/10395158-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,170000,Gəncə,7,21250.0
+30000,https://turbo.az/autos/10374446-mercedes-actros-1844,Mercedes,Actros 1844,2015,13.0,940447,Bakı,11,78370.58333333333
+7800,https://turbo.az/autos/10367003-lada-vaz-niva,LADA,(VAZ) Niva,2015,1.7,340000,Bakı,11,28333.333333333332
+11200,https://turbo.az/autos/10339513-hyundai-terracan,Hyundai,Terracan,2006,2.9,399000,Bakı,20,19000.0
+11500,https://turbo.az/autos/10388149-chevrolet-cruze,Chevrolet,Cruze,2013,1.4,254463,Bakı,13,18175.928571428572
+89250,https://turbo.az/autos/10385526-land-rover-range-rover,Land,Rover Range Rover,2018,3.0,109000,Bakı,8,12111.111111111111
+31200,https://turbo.az/autos/10278483-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+55900,https://turbo.az/autos/8958807-geely-monjaro,Geely,Monjaro,2025,1.5,0,Bakı,1,0.0
+61800,https://turbo.az/autos/9967684-hyundai-santa-fe,Hyundai,Santa Fe,2024,1.6,700,Bakı,2,233.33333333333334
+12900,https://turbo.az/autos/10338828-opel-corsa,Opel,Corsa,2015,1.4,243888,Sumqayıt,11,20324.0
+123250,https://turbo.az/autos/10360220-land-rover-range-rover,Land,Rover Range Rover,2019,2.0,77421,Bakı,7,9677.625
+45900,https://turbo.az/autos/9004802-mercedes-e-220-d,Mercedes,E 220 d,2016,2.0,169000,Bakı,10,15363.636363636364
+19800,https://turbo.az/autos/9856650-mercedes-vito-115-cdi,Mercedes,Vito 115 CDI,2007,2.1,480000,Bakı,19,24000.0
+36000,https://turbo.az/autos/10262900-haval-dargo,Haval,Dargo,2022,2.0,61000,Bakı,4,12200.0
+23800,https://turbo.az/autos/10340084-kia-sorento,Kia,Sorento,2009,2.0,214505,Bakı,17,11916.944444444445
+38300,https://turbo.az/autos/10369647-kia-sportage,Kia,Sportage,2022,1.6,103000,Bakı,4,20600.0
+25900,https://turbo.az/autos/10380712-mercedes-e-250,Mercedes,E 250,2012,1.8,234000,Gəncə,14,15600.0
+22300,https://turbo.az/autos/10383451-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,177000,Gəncə,7,22125.0
+26500,https://turbo.az/autos/10392268-tesla-model-3,Tesla,Model 3,2020,135000.0,126500,Bakı,6,18071.428571428572
+31200,https://turbo.az/autos/10278483-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+32000,https://turbo.az/autos/10184933-mercedes-c-220-d,Mercedes,C 220 d,2017,2.1,132500,Bakı,9,13250.0
+12500,https://turbo.az/autos/10284374-lada-vaz-granta,LADA,(VAZ) Granta,2019,1.6,211000,Lənkəran,7,26375.0
+9400,https://turbo.az/autos/10399224-opel-astra,Opel,Astra,2008,1.9,328000,Ağcabədi,18,17263.157894736843
+1900,https://turbo.az/autos/10399223-lada-vaz-2107,LADA,(VAZ) 2107,1994,1.6,358456,Bakı,32,10862.30303030303
+23400,https://turbo.az/autos/10397697-hyundai-ix35,Hyundai,ix35,2011,2.0,48300,Gəncə,15,3018.75
+19900,https://turbo.az/autos/10391748-kia-k3,Kia,K3,2017,1.6,205000,Bakı,9,20500.0
+25900,https://turbo.az/autos/10399220-mercedes-vito,Mercedes,Vito,2013,2.1,287000,Bakı,13,20500.0
+17500,https://turbo.az/autos/10182445-nissan-juke,Nissan,Juke,2017,1.6,122000,Bakı,9,12200.0
+71500,https://turbo.az/autos/10398129-hyundai-grandeur,Hyundai,Grandeur,2024,1.6,50000,Bakı,2,16666.666666666668
+45800,https://turbo.az/autos/10367038-toyota-fj-cruiser,Toyota,FJ Cruiser,2011,4.0,196000,Bakı,15,12250.0
+25080,https://turbo.az/autos/10388907-chevrolet-cobalt,Chevrolet,Cobalt,2024,1.5,144000,Bakı,2,48000.0
+4700,https://turbo.az/autos/10380534-opel-astra,Opel,Astra,1997,1.6,321222,Lənkəran,29,10707.4
+60860,https://turbo.az/autos/10379693-mercedes-e-220-d,Mercedes,E 220 d,2019,2.0,51044,Bakı,7,6380.5
+41500,https://turbo.az/autos/10358644-zeekr-007,ZEEKR,007,2024,67000.0,126500,Bakı,2,42166.666666666664
+14400,https://turbo.az/autos/10394567-chevrolet-cruze,Chevrolet,Cruze,2016,1.4,168000,Bakı,10,15272.727272727272
+31900,https://turbo.az/autos/10245446-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+8800,https://turbo.az/autos/10384387-bmw-525,BMW,525,2001,2.5,250000,Bakı,25,9615.384615384615
+283050,https://turbo.az/autos/10391755-land-rover-range-rover,Land,Rover Range Rover,2022,3.0,24000,Bakı,4,4800.0
+17800,https://turbo.az/autos/10196165-hyundai-accent,Hyundai,Accent,2013,1.6,169000,Bakı,13,12071.42857142857
+16000,https://turbo.az/autos/10399221-toyota-prius,Toyota,Prius,2009,1.8,232000,Sumqayıt,17,12888.888888888889
+24900,https://turbo.az/autos/10397676-infiniti-fx35,Infiniti,FX35,2012,3.5,183000,Bakı,14,12200.0
+11500,https://turbo.az/autos/10399191-chevrolet-cruze,Chevrolet,Cruze,2012,1.4,250000,Gəncə,14,16666.666666666668
+23500,https://turbo.az/autos/10399212-changan-qiyuan-a05,Changan,Qiyuan A05,2024,1.5,18423,Sumqayıt,2,6141.0
+74500,https://turbo.az/autos/7804284-hyundai-mighty-ex9,Hyundai,Mighty EX9,2024,3.9,0,Bakı,2,0.0
+20400,https://turbo.az/autos/9294866-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,0,Bakı,1,0.0
+138402,https://turbo.az/autos/10301048-audi-q5,Audi,Q5,2026,2.0,0,Bakı,0,0.0
+33900,https://turbo.az/autos/10392218-toyota-camry,Toyota,Camry,2019,2.5,92000,Bakı,7,11500.0
+21900,https://turbo.az/autos/9392155-kia-optima,Kia,Optima,2012,2.0,261000,Bakı,14,17400.0
+25900,https://turbo.az/autos/10310693-geely-coolray,Geely,Coolray,2023,1.5,61000,Bakı,3,15250.0
+23000,https://turbo.az/autos/10335976-hyundai-elantra,Hyundai,Elantra,2020,1.6,173000,Bakı,6,24714.285714285714
+21900,https://turbo.az/autos/10341181-lada-vaz-niva,LADA,(VAZ) Niva,2025,1.7,8900,Bakı,1,4450.0
+3600,https://turbo.az/autos/10372901-lada-vaz-niva,LADA,(VAZ) Niva,1993,1.6,25694,Sabirabad,33,755.7058823529412
+13200,https://turbo.az/autos/10379905-nissan-sunny,Nissan,Sunny,2006,1.6,186000,Bakı,20,8857.142857142857
+65000,https://turbo.az/autos/10383273-porsche-panamera-4s-executive,Porsche,Panamera 4S Executive,2014,3.0,106231,Bakı,12,8171.615384615385
+21800,https://turbo.az/autos/10384751-chevrolet-equinox,Chevrolet,Equinox,2018,1.5,70000,Bakı,8,7777.777777777777
+23500,https://turbo.az/autos/10399212-changan-qiyuan-a05,Changan,Qiyuan A05,2024,1.5,18423,Sumqayıt,2,6141.0
+104900,https://turbo.az/autos/10299862-bmw-x5,BMW,X5,2022,2.0,96000,Bakı,4,19200.0
+134900,https://turbo.az/autos/10388348-bmw-x5,BMW,X5,2024,3.0,58484,Bakı,2,19494.666666666668
+57500,https://turbo.az/autos/10399219-nissan-patrol,Nissan,Patrol,2014,5.6,127800,Bakı,12,9830.76923076923
+6999,https://turbo.az/autos/10373313-lada-vaz-2115,LADA,(VAZ) 2115,2011,1.6,249000,Bakı,15,15562.5
+61900,https://turbo.az/autos/9883280-dongfeng-yipai-008,DongFeng,YiPai 008,2025,1.5,0,Bakı,1,0.0
+11450,https://turbo.az/autos/10339080-kia-rio,Kia,Rio,2006,1.4,285000,Bakı,20,13571.42857142857
+20500,https://turbo.az/autos/10304806-mazda-cx-9,Mazda,CX-9,2014,3.7,185000,Bakı,12,14230.76923076923
+22300,https://turbo.az/autos/10399213-kia-optima,Kia,Optima,2015,2.0,196340,Gəncə,11,16361.666666666666
+42500,https://turbo.az/autos/10085762-changan-deepal-s07,Changan,Deepal S07,2025,1.5,0,Bakı,1,0.0
+15800,https://turbo.az/autos/10399217-hyundai-elantra,Hyundai,Elantra,2012,1.6,295000,Bakı,14,19666.666666666668
+17500,https://turbo.az/autos/10399216-nissan-juke,Nissan,Juke,2014,1.6,74800,Bakı,12,5753.846153846154
+2800,https://turbo.az/autos/10399214-lada-vaz-2106,LADA,(VAZ) 2106,1985,1.5,15555,Masallı,41,370.35714285714283
+2900,https://turbo.az/autos/10398904-iran-khodro-samand,Iran,Khodro Samand,2006,1.8,290000,Bakı,20,13809.52380952381
+27600,https://turbo.az/autos/8913223-mercedes-sprinter-315,Mercedes,Sprinter 315,2008,2.2,181900,Bakı,18,9573.684210526315
+7000,https://turbo.az/autos/10399211-mercedes-e-280,Mercedes,E 280,1995,2.8,391000,Bakı,31,12218.75
+14900,https://turbo.az/autos/10375749-chevrolet-nexia,Chevrolet,Nexia,2022,1.5,95050,Bakı,4,19010.0
+19500,https://turbo.az/autos/10368391-hyundai-sonata,Hyundai,Sonata,2010,2.0,214000,Bakı,16,12588.235294117647
+26500,https://turbo.az/autos/10388415-kia-sorento,Kia,Sorento,2014,2.0,110000,Bakı,12,8461.538461538461
+42500,https://turbo.az/autos/10026477-lincoln-town-car,Lincoln,Town Car,2008,4.6,95000,Bakı,18,5000.0
+23900,https://turbo.az/autos/10376350-changan-qiyuan-a05,Changan,Qiyuan A05,2025,1.5,25100,Bakı,1,12550.0
+116450,https://turbo.az/autos/10239223-lincoln-navigator,Lincoln,Navigator,2018,3.5,75000,Bakı,8,8333.333333333334
+40900,https://turbo.az/autos/10387510-changan-deepal-s07,Changan,Deepal S07,2025,1.5,0,Bakı,1,0.0
+32899,https://turbo.az/autos/10103290-changan-qiyuan-a07,Changan,Qiyuan A07,2025,1.5,0,Bakı,1,0.0
+20900,https://turbo.az/autos/9600993-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,0,Bakı,1,0.0
+59840,https://turbo.az/autos/9688593-land-rover-rr-velar,Land,Rover RR Velar,2019,2.0,107200,Bakı,7,13400.0
+125000,https://turbo.az/autos/9822190-li-auto-l9,Li,Auto L9,2025,1.5,0,Bakı,1,0.0
+154700,https://turbo.az/autos/10287596-voyah-taishan,Voyah,Taishan,2026,1.5,0,Bakı,0,0.0
+20000,https://turbo.az/autos/9944253-man-le-12-180,MAN,LE 12.180,2005,4.5,300000,Bakı,21,13636.363636363636
+24700,https://turbo.az/autos/10283821-tesla-model-s,Tesla,Model S,2016,134000.0,126500,Bakı,10,11500.0
+31500,https://turbo.az/autos/10295328-haval-h6,Haval,H6,2022,2.0,106000,Bakı,4,21200.0
+7600,https://turbo.az/autos/10334420-opel-astra,Opel,Astra,2000,1.6,650282,Bakı,26,24084.51851851852
+13900,https://turbo.az/autos/10360529-nissan-note,Nissan,Note,2015,1.2,191000,Bakı,11,15916.666666666666
+9900,https://turbo.az/autos/10372453-hyundai-getz,Hyundai,Getz,2008,1.4,215000,Bakı,18,11315.78947368421
+96900,https://turbo.az/autos/10394387-bmw-x7,BMW,X7,2020,3.0,162000,Bakı,6,23142.85714285714
+22300,https://turbo.az/autos/10399213-kia-optima,Kia,Optima,2015,2.0,196340,Gəncə,11,16361.666666666666
+32000,https://turbo.az/autos/10364113-tesla-model-3,Tesla,Model 3,2022,86000.0,126500,Bakı,4,25300.0
+114750,https://turbo.az/autos/10234308-bmw-i5,BMW,i5,2024,9900.0,126500,Bakı,2,42166.666666666664
+25500,https://turbo.az/autos/10332684-changan-oshan-x5-plus,Changan,Oshan X5 Plus,2025,1.5,0,Bakı,1,0.0
+96560,https://turbo.az/autos/10312538-toyota-land-cruiser,Toyota,Land Cruiser,2019,4.0,129000,Bakı,7,16125.0
+3400,https://turbo.az/autos/10399203-volkswagen-passat,Volkswagen,Passat,2004,1.8,228000,Bakı,22,9913.04347826087
+23500,https://turbo.az/autos/10395477-chevrolet-equinox,Chevrolet,Equinox,2020,1.5,118300,Şəmkir,6,16900.0
+12650,https://turbo.az/autos/10361389-chevrolet-cruze,Chevrolet,Cruze,2015,1.4,216000,Bakı,11,18000.0
+25800,https://turbo.az/autos/10343757-lexus-ct-200h,Lexus,CT 200h,2014,1.8,199065,Bakı,12,15312.692307692309
+44400,https://turbo.az/autos/10279396-mercedes-vito-119-cdi,Mercedes,Vito 119 CDI,2015,2.1,315000,Bakı,11,26250.0
+38900,https://turbo.az/autos/9056575-dongfeng-aeolus-mage-hev,DongFeng,Aeolus Mage HEV,2026,1.5,0,Bakı,0,0.0
+14500,https://turbo.az/autos/10374042-jeep-grand-cherokee,Jeep,Grand Cherokee,1997,4.0,354000,Sumqayıt,29,11800.0
+49900,https://turbo.az/autos/9996402-hyundai-tucson-l,Hyundai,Tucson L,2025,2.0,0,Bakı,1,0.0
+10300,https://turbo.az/autos/10368957-kia-rio,Kia,Rio,2007,1.5,445844,Bakı,19,22292.2
+38000,https://turbo.az/autos/10088869-volkswagen-passat,Volkswagen,Passat,2021,1.4,65000,Bakı,5,10833.333333333334
+29800,https://turbo.az/autos/10389015-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+13500,https://turbo.az/autos/10382696-chevrolet-cruze,Chevrolet,Cruze,2015,1.4,235000,Bakı,11,19583.333333333332
+7500,https://turbo.az/autos/10399204-hyundai-grandeur,Hyundai,Grandeur,2008,3.3,235000,Bakı,18,12368.421052631578
+14600,https://turbo.az/autos/10166867-hyundai-elantra,Hyundai,Elantra,2007,2.0,278200,Bakı,19,13910.0
+112880,https://turbo.az/autos/10341200-land-rover-range-rover,Land,Rover Range Rover,2020,3.0,152000,Bakı,6,21714.285714285714
+13400,https://turbo.az/autos/10399207-hyundai-sonata,Hyundai,Sonata,2007,2.4,183000,Bakı,19,9150.0
+61200,https://turbo.az/autos/10324979-land-rover-discovery,Land,Rover Discovery,2020,3.0,89000,Bakı,6,12714.285714285714
+25700,https://turbo.az/autos/10173493-kia-sorento,Kia,Sorento,2011,2.0,113400,Gəncə,15,7087.5
+33500,https://turbo.az/autos/9657397-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+26900,https://turbo.az/autos/10061704-dfsk-fengon-380,DFSK,Fengon 380,2025,1.5,0,Bakı,1,0.0
+23500,https://turbo.az/autos/9589291-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,0,Bakı,1,0.0
+45900,https://turbo.az/autos/10040885-cfmoto-zforce-z10,CFMOTO,ZFORCE Z10,2025,1.0,0,Bakı,1,0.0
+212500,https://turbo.az/autos/10054699-ford-mustang,Ford,Mustang,1969,5.8,4555,Bakı,57,78.53448275862068
+63600,https://turbo.az/autos/10352600-toyota-camry,Toyota,Camry,2025,2.0,0,Bakı,1,0.0
+16200,https://turbo.az/autos/10227150-mercedes-vito,Mercedes,Vito,2008,2.1,349000,Bakı,18,18368.42105263158
+22200,https://turbo.az/autos/10232295-hyundai-elantra,Hyundai,Elantra,2016,1.6,157000,Bakı,10,14272.727272727272
+31500,https://turbo.az/autos/10330994-mercedes-c-200-d,Mercedes,C 200 d,2015,1.6,250000,Bakı,11,20833.333333333332
+79050,https://turbo.az/autos/10373227-bmw-530e,BMW,530e,2021,2.0,113400,Bakı,5,18900.0
+24500,https://turbo.az/autos/10380395-bmw-528,BMW,528,2015,2.0,190000,Bakı,11,15833.333333333334
+5500,https://turbo.az/autos/10392209-lada-vaz-2107,LADA,(VAZ) 2107,1995,1.6,350000,Bakı,31,10937.5
+12500,https://turbo.az/autos/10397821-ford-transit,Ford,Transit,2007,2.4,120000,Bakı,19,6000.0
+15500,https://turbo.az/autos/10399210-toyota-prius,Toyota,Prius,2010,1.8,230000,Bakı,16,13529.411764705883
+26900,https://turbo.az/autos/10061704-dfsk-fengon-380,DFSK,Fengon 380,2025,1.5,0,Bakı,1,0.0
+21500,https://turbo.az/autos/10394580-hyundai-avante,Hyundai,Avante,2015,1.6,197000,Mingəçevir,11,16416.666666666668
+15500,https://turbo.az/autos/10367033-chevrolet-cruze,Chevrolet,Cruze,2017,1.4,220000,Bakı,9,22000.0
+26900,https://turbo.az/autos/10371520-changan-oshan-x5-plus,Changan,Oshan X5 Plus,2026,1.5,0,Bakı,0,0.0
+35000,https://turbo.az/autos/9944465-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+13500,https://turbo.az/autos/10323755-mercedes-e-200,Mercedes,E 200,2000,2.0,221700,Bakı,26,8211.111111111111
+37999,https://turbo.az/autos/8973459-bmw-x4,BMW,X4,2015,2.0,183000,Bakı,11,15250.0
+18800,https://turbo.az/autos/10015039-volkswagen-passat-cc,Volkswagen,Passat CC,2012,2.0,181000,Bakı,14,12066.666666666666
+14500,https://turbo.az/autos/10237669-nissan-sunny,Nissan,Sunny,2011,1.6,222000,Bakı,15,13875.0
+61900,https://turbo.az/autos/10085485-dongfeng-yipai-008,DongFeng,YiPai 008,2025,1.5,0,Bakı,1,0.0
+29000,https://turbo.az/autos/10323772-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2008,2.7,173000,Bakı,18,9105.263157894737
+73000,https://turbo.az/autos/10056371-kia-sorento,Kia,Sorento,2023,1.6,26000,Bakı,3,6500.0
+37775,https://turbo.az/autos/10358333-hyundai-elantra,Hyundai,Elantra,2024,1.6,2200,Gəncə,2,733.3333333333334
+18599,https://turbo.az/autos/9951469-nissan-note,Nissan,Note,2020,1.2,144000,Gəncə,6,20571.428571428572
+26900,https://turbo.az/autos/10224906-jac-js6,JAC,JS6,2025,1.5,9500,Bakı,1,4750.0
+21000,https://turbo.az/autos/8064595-mercedes-e-220,Mercedes,E 220,2007,2.2,276000,Bakı,19,13800.0
+25000,https://turbo.az/autos/10399202-ford-transit,Ford,Transit,2011,2.4,383983,Qusar,15,23998.9375
+87500,https://turbo.az/autos/10141626-li-auto-l9,Li,Auto L9,2024,1.5,68000,Bakı,2,22666.666666666668
+20800,https://turbo.az/autos/10277795-kia-k3,Kia,K3,2017,1.6,118341,Sumqayıt,9,11834.1
+33900,https://turbo.az/autos/8899488-dongfeng-aeolus-mage-ev,DongFeng,Aeolus Mage EV,2025,0.0,126500,Bakı,1,63250.0
+15700,https://turbo.az/autos/10340271-volkswagen-touareg,Volkswagen,Touareg,2006,3.6,230000,Gəncə,20,10952.380952380952
+38500,https://turbo.az/autos/10053387-jeep-grand-cherokee,Jeep,Grand Cherokee,2015,3.6,169000,Gəncə,11,14083.333333333334
+25500,https://turbo.az/autos/10068958-hyundai-sonata,Hyundai,Sonata,2015,2.0,169000,Bakı,11,14083.333333333334
+27500,https://turbo.az/autos/10054091-toyota-camry,Toyota,Camry,2014,2.5,187000,Bakı,12,14384.615384615385
+55900,https://turbo.az/autos/8958807-geely-monjaro,Geely,Monjaro,2025,1.5,0,Bakı,1,0.0
+210000,https://turbo.az/autos/10187496-golden-dragon-splendor,Golden,Dragon Splendor,2026,6.7,0,Bakı,0,0.0
+16200,https://turbo.az/autos/10209270-nissan-note,Nissan,Note,2018,1.2,68700,Bakı,8,7633.333333333333
+38900,https://turbo.az/autos/10381513-hyundai-santa-fe,Hyundai,Santa Fe,2020,2.0,105000,Sumqayıt,6,15000.0
+19500,https://turbo.az/autos/10136359-jeep-grand-cherokee,Jeep,Grand Cherokee,2005,3.0,238000,Bakı,21,10818.181818181818
+18500,https://turbo.az/autos/10274293-hyundai-elantra,Hyundai,Elantra,2012,1.8,178200,Bakı,14,11880.0
+18000,https://turbo.az/autos/10286992-ford-fusion-north-america,Ford,Fusion (North America),2013,2.0,219000,Bakı,13,15642.857142857143
+13200,https://turbo.az/autos/10308937-nissan-x-trail,Nissan,X-Trail,2008,2.5,348000,Bakı,18,18315.78947368421
+99999,https://turbo.az/autos/10323332-li-auto-l7,Li,Auto L7,2025,1.5,0,Bakı,1,0.0
+44900,https://turbo.az/autos/10340306-mercedes-e-220-d,Mercedes,E 220 d,2017,2.0,175000,Bakı,9,17500.0
+31000,https://turbo.az/autos/10366559-toyota-corolla,Toyota,Corolla,2023,1.8,38000,Bakı,3,9500.0
+25500,https://turbo.az/autos/10372970-mercedes-cla-250-4matic,Mercedes,CLA 250 4MATIC,2016,2.0,80000,Bakı,10,7272.727272727273
+27500,https://turbo.az/autos/10054091-toyota-camry,Toyota,Camry,2014,2.5,187000,Bakı,12,14384.615384615385
+24800,https://turbo.az/autos/10399200-bmw-528,BMW,528,2015,2.0,202777,Yevlax,11,16898.083333333332
+53999,https://turbo.az/autos/10002762-leapmotor-c16,Leapmotor,C16,2025,1.5,0,Bakı,1,0.0
+19000,https://turbo.az/autos/10109719-chevrolet-orlando,Chevrolet,Orlando,2013,1.8,175000,Bakı,13,12500.0
+29999,https://turbo.az/autos/10399195-changan-uni-z,Changan,Uni-Z,2025,1.5,6800,Bakı,1,3400.0
+13000,https://turbo.az/autos/10399199-nissan-x-trail,Nissan,X-Trail,2004,2.0,240000,Hacıqabul,22,10434.782608695652
+64600,https://turbo.az/autos/10141642-toyota-camry,Toyota,Camry,2023,2.5,28000,Bakı,3,7000.0
+33000,https://turbo.az/autos/10205684-toyota-corolla,Toyota,Corolla,2025,1.8,0,Bakı,1,0.0
+61900,https://turbo.az/autos/9833467-dongfeng-yipai-008,DongFeng,YiPai 008,2025,1.5,0,Bakı,1,0.0
+23500,https://turbo.az/autos/10399198-honda-cr-v,Honda,CR-V,2012,2.4,230000,Bakı,14,15333.333333333334
+45500,https://turbo.az/autos/10299723-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2014,2.7,162000,Bakı,12,12461.538461538461
+19800,https://turbo.az/autos/10349070-hyundai-sonata,Hyundai,Sonata,2017,2.4,214043,Sumqayıt,9,21404.3
+24900,https://turbo.az/autos/10368121-kia-k5,Kia,K5,2016,1.7,69000,Bakı,10,6272.727272727273
+19500,https://turbo.az/autos/9706991-ford-fusion-north-america,Ford,Fusion (North America),2019,1.5,154000,Bakı,7,19250.0
+33800,https://turbo.az/autos/10286243-skoda-superb,Skoda,Superb,2020,2.0,115000,Bakı,6,16428.571428571428
+35200,https://turbo.az/autos/10398345-kia-k5,Kia,K5,2021,1.6,90000,Bakı,5,15000.0
+72000,https://turbo.az/autos/10245670-lexus-lx-570,Lexus,LX 570,2014,5.7,140600,Bakı,12,10815.384615384615
+39900,https://turbo.az/autos/10185916-dongfeng-yipai-007,DongFeng,YiPai 007,2025,1.5,0,Bakı,1,0.0
+28700,https://turbo.az/autos/10381622-kia-sorento,Kia,Sorento,2016,2.0,205000,Bakı,10,18636.363636363636
+16900,https://turbo.az/autos/10377230-changan-alsvin,Changan,Alsvin,2024,1.5,28000,Bakı,2,9333.333333333334
+33800,https://turbo.az/autos/10092944-mitsubishi-l200,Mitsubishi,L200,2017,2.5,189000,Bakı,9,18900.0
+33100,https://turbo.az/autos/10399190-hyundai-santa-fe,Hyundai,Santa Fe,2017,2.0,115000,Bakı,9,11500.0
+61900,https://turbo.az/autos/9853739-dongfeng-yipai-008,DongFeng,YiPai 008,2025,1.5,0,Bakı,1,0.0
+18500,https://turbo.az/autos/10390813-kia-cerato,Kia,Cerato,2013,1.8,194000,Sumqayıt,13,13857.142857142857
+146000,https://turbo.az/autos/7967830-hyundai-county,Hyundai,County,2025,3.9,0,Bakı,1,0.0
+118900,https://turbo.az/autos/10213204-bmw-x1,BMW,X1,2025,1.5,0,Bakı,1,0.0
+26600,https://turbo.az/autos/10239996-changan-oshan-x5-plus,Changan,Oshan X5 Plus,2026,1.5,0,Bakı,0,0.0
+17500,https://turbo.az/autos/10257386-nissan-note,Nissan,Note,2018,1.2,75172,Bakı,8,8352.444444444445
+29900,https://turbo.az/autos/9777041-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+14300,https://turbo.az/autos/9889537-toyota-aqua,Toyota,Aqua,2018,1.5,130000,Bakı,8,14444.444444444445
+26200,https://turbo.az/autos/10328683-mercedes-vito-116-cdi,Mercedes,Vito 116 CDI,2011,2.1,205000,Kürdəmir,15,12812.5
+21900,https://turbo.az/autos/10361190-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,51700,Bakı,7,6462.5
+29700,https://turbo.az/autos/10363394-land-rover-discovery-sport,Land,Rover Discovery Sport,2017,2.0,168000,Bakı,9,16800.0
+10500,https://turbo.az/autos/10370059-opel-astra,Opel,Astra,2005,1.4,253000,Bakı,21,11500.0
+11200,https://turbo.az/autos/10384039-mercedes-c-200,Mercedes,C 200,1998,2.0,280000,Bakı,28,9655.172413793103
+17500,https://turbo.az/autos/10390754-baic-m60,Baic,M60,2020,1.5,80000,Bakı,6,11428.57142857143
+68000,https://turbo.az/autos/6987499-mercedes-e-220-d,Mercedes,E 220 d,2018,2.0,92000,Bakı,8,10222.222222222223
+18900,https://turbo.az/autos/10331229-ford-fusion-north-america,Ford,Fusion (North America),2019,1.5,195000,Sumqayıt,7,24375.0
+6800,https://turbo.az/autos/10399192-lada-vaz-2107,LADA,(VAZ) 2107,2008,1.6,325000,Bakı,18,17105.263157894737
+41500,https://turbo.az/autos/7749999-jeep-wrangler,Jeep,Wrangler,2013,3.6,136000,Bakı,13,9714.285714285714
+39500,https://turbo.az/autos/10263147-toyota-land-cruiser,Toyota,Land Cruiser,2011,4.0,290000,Bakı,15,18125.0
+38000,https://turbo.az/autos/10397593-hyundai-tucson,Hyundai,Tucson,2024,2.0,104000,Bakı,2,34666.666666666664
+36800,https://turbo.az/autos/10399193-hyundai-sonata,Hyundai,Sonata,2019,2.0,85650,Bakı,7,10706.25
+26600,https://turbo.az/autos/10360692-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,53166,Bakı,1,26583.0
+14500,https://turbo.az/autos/10394961-nissan-teana,Nissan,Teana,2009,3.5,230000,Sumqayıt,17,12777.777777777777
+10500,https://turbo.az/autos/10390575-mercedes-c-240,Mercedes,C 240,2000,2.6,190000,Sumqayıt,26,7037.037037037037
+43500,https://turbo.az/autos/10381534-hyundai-sonata,Hyundai,Sonata,2023,2.0,25428,Sumqayıt,3,6357.0
+20800,https://turbo.az/autos/10370387-hyundai-avante,Hyundai,Avante,2015,1.6,161000,Sumqayıt,11,13416.666666666666
+12800,https://turbo.az/autos/10368864-nissan-micra,Nissan,Micra,2011,1.2,211000,Sumqayıt,15,13187.5
+14300,https://turbo.az/autos/10285319-kia-morning,Kia,Morning,2014,1.0,170000,Sumqayıt,12,13076.923076923076
+94350,https://turbo.az/autos/10394342-bmw-x5,BMW,X5,2020,3.0,112000,Bakı,6,16000.0
+19500,https://turbo.az/autos/10399188-ford-transit,Ford,Transit,2009,1.5,187165,Bakı,17,10398.055555555555
+12400,https://turbo.az/autos/10399187-chevrolet-cruze,Chevrolet,Cruze,2014,1.4,250000,Bakı,12,19230.76923076923
+36000,https://turbo.az/autos/7772246-dodge-durango,Dodge,Durango,2014,3.6,144000,Bakı,12,11076.923076923076
+8500,https://turbo.az/autos/10399048-hyundai-elantra,Hyundai,Elantra,2008,2.0,328750,Bakı,18,17302.63157894737
+29000,https://turbo.az/autos/10281233-hyundai-sonata,Hyundai,Sonata,2019,2.0,123000,Bakı,7,15375.0
+27500,https://turbo.az/autos/10388140-kia-sorento,Kia,Sorento,2014,2.0,251100,Quba,12,19315.384615384617
+5300,https://turbo.az/autos/10399182-lada-vaz-2115,LADA,(VAZ) 2115,2004,1.6,245238,Bakı,22,10662.521739130434
+38000,https://turbo.az/autos/10345725-jeep-wrangler,Jeep,Wrangler,2011,3.6,204000,Bakı,15,12750.0
+45500,https://turbo.az/autos/10079806-peugeot-508,Peugeot,508,2024,1.6,24000,Bakı,2,8000.0
+151300,https://turbo.az/autos/10012797-zeekr-9x,ZEEKR,9X,2025,2.0,460,Bakı,1,230.0
+84660,https://turbo.az/autos/10111015-toyota-hilux,Toyota,Hilux,2025,2.8,0,Bakı,1,0.0
+33900,https://turbo.az/autos/10355521-leapmotor-c11,Leapmotor,C11,2023,36500.0,126500,Bakı,3,31625.0
+119000,https://turbo.az/autos/10373306-bmw-x5,BMW,X5,2024,3.0,56327,Bakı,2,18775.666666666668
+45640,https://turbo.az/autos/9928196-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,22000,Bakı,1,11000.0
+20800,https://turbo.az/autos/10277795-kia-k3,Kia,K3,2017,1.6,118341,Sumqayıt,9,11834.1
+27500,https://turbo.az/autos/10355487-ford-explorer,Ford,Explorer,2011,3.5,168000,Bakı,15,10500.0
+67830,https://turbo.az/autos/10359271-mercedes-cla-250-e,Mercedes,CLA 250 e,2023,1.3,37000,Bakı,3,9250.0
+109650,https://turbo.az/autos/10360109-mercedes-gle-350-e-4matic,Mercedes,GLE 350 e 4MATIC,2021,2.0,61900,Bakı,5,10316.666666666666
+27500,https://turbo.az/autos/10368720-ford-transit,Ford,Transit,2016,2.2,225572,Bakı,10,20506.545454545456
+35900,https://turbo.az/autos/10369033-kia-sorento,Kia,Sorento,2017,2.0,202000,Bakı,9,20200.0
+13700,https://turbo.az/autos/10393465-kia-ceed-sw,Kia,Ceed SW,2011,1.6,370102,Şabran,15,23131.375
+36000,https://turbo.az/autos/10353078-bmw-530,BMW,530,2019,2.0,120020,Bakı,7,15002.5
+24000,https://turbo.az/autos/10281251-hyundai-elantra,Hyundai,Elantra,2020,2.0,91171,Bakı,6,13024.42857142857
+59900,https://turbo.az/autos/10399184-land-rover-range-rover,Land,Rover Range Rover,2016,3.0,130000,Bakı,10,11818.181818181818
+24000,https://turbo.az/autos/10398524-ford-transit,Ford,Transit,2009,2.2,102000,Bakı,17,5666.666666666667
+31000,https://turbo.az/autos/7310046-mercedes-ml-350-4matic,Mercedes,ML 350 4MATIC,2010,3.5,306000,Bakı,16,18000.0
+38999,https://turbo.az/autos/10158074-haval-h6-gt,Haval,H6 GT,2023,2.0,30789,Bakı,3,7697.25
+27900,https://turbo.az/autos/10368763-mini-clubman,Mini,Clubman,2016,2.0,110000,Bakı,10,10000.0
+34000,https://turbo.az/autos/10380086-bmw-520d,BMW,520d,2016,2.0,210000,Bakı,10,19090.909090909092
+89400,https://turbo.az/autos/10390781-toyota-rav4,Toyota,RAV4,2026,2.5,0,Bakı,0,0.0
+43500,https://turbo.az/autos/10187628-lexus-lx-570,Lexus,LX 570,2009,5.7,182000,Bakı,17,10111.111111111111
+12600,https://turbo.az/autos/10399180-mercedes-s-350,Mercedes,S 350,2005,3.5,240000,Bakı,21,10909.09090909091
+24300,https://turbo.az/autos/10302583-fiat-doblo,Fiat,Doblo,2020,1.4,82000,Bakı,6,11714.285714285714
+12500,https://turbo.az/autos/9682393-toyota-corolla,Toyota,Corolla,2007,1.4,298000,Bakı,19,14900.0
+81600,https://turbo.az/autos/10399181-bmw-x6,BMW,X6,2020,3.0,171155,Bakı,6,24450.714285714286
+34500,https://turbo.az/autos/10375533-kia-sorento,Kia,Sorento,2016,2.0,197000,Bakı,10,17909.090909090908
+11000,https://turbo.az/autos/10399183-opel-astra,Opel,Astra,2007,1.4,349000,Bakı,19,17450.0
+64500,https://turbo.az/autos/6704977-lexus-lx-570,Lexus,LX 570,2012,5.7,161000,Bakı,14,10733.333333333334
+8400,https://turbo.az/autos/10397039-opel-astra,Opel,Astra,2010,1.3,358741,Sumqayıt,16,21102.41176470588
+19500,https://turbo.az/autos/10391601-hyundai-santa-fe,Hyundai,Santa Fe,2009,2.2,376000,Bakı,17,20888.88888888889
+5900,https://turbo.az/autos/10399178-lada-vaz-2107,LADA,(VAZ) 2107,2001,1.6,96558,Salyan,25,3713.769230769231
+25000,https://turbo.az/autos/9778947-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2006,2.7,361000,Bakı,20,17190.47619047619
+38900,https://turbo.az/autos/8899516-dongfeng-aeolus-mage-hev,DongFeng,Aeolus Mage HEV,2026,1.5,0,Bakı,0,0.0
+6500,https://turbo.az/autos/10391530-gaz-31105-volga,GAZ,"31105 ""Volga""",2006,2.3,322044,Sabirabad,20,15335.42857142857
+44777,https://turbo.az/autos/10375818-bmw-530,BMW,530,2018,2.0,182000,Zaqatala,8,20222.222222222223
+44900,https://turbo.az/autos/10085542-dongfeng-yipai-007,DongFeng,YiPai 007,2025,1.5,0,Bakı,1,0.0
+25000,https://turbo.az/autos/10294065-hyundai-elantra,Hyundai,Elantra,2019,2.0,104000,Bakı,7,13000.0
+32900,https://turbo.az/autos/10357255-hyundai-i20,Hyundai,i20,2025,1.4,0,Bakı,1,0.0
+3500,https://turbo.az/autos/10397070-bmw-523,BMW,523,1997,2.5,310852,Xırdalan,29,10361.733333333334
+56100,https://turbo.az/autos/10228657-toyota-camry,Toyota,Camry,2021,2.5,96000,Bakı,5,16000.0
+49500,https://turbo.az/autos/10349539-lexus-gx-460,Lexus,GX 460,2011,4.6,136000,Bakı,15,8500.0
+23500,https://turbo.az/autos/10349824-kia-optima,Kia,Optima,2015,2.0,224521,Bakı,11,18710.083333333332
+11000,https://turbo.az/autos/10359186-volkswagen-passat-cc,Volkswagen,Passat CC,2010,2.0,190156,Bakı,16,11185.64705882353
+35800,https://turbo.az/autos/10364628-toyota-corolla,Toyota,Corolla,2024,1.8,48000,Bakı,2,16000.0
+48500,https://turbo.az/autos/10375654-toyota-rav4,Toyota,RAV4,2022,2.0,57200,Bakı,4,11440.0
+272000,https://turbo.az/autos/10386602-mercedes-v-250,Mercedes,V 250,2020,2.0,32540,Bakı,6,4648.571428571428
+14900,https://turbo.az/autos/10395909-mercedes-e-270,Mercedes,E 270,2001,2.7,495000,Bakı,25,19038.46153846154
+15500,https://turbo.az/autos/10398948-kia-cerato-koup,Kia,Cerato Koup,2011,1.6,158500,Bakı,15,9906.25
+97500,https://turbo.az/autos/10399168-bmw-x7,BMW,X7,2019,3.0,125000,Bakı,7,15625.0
+26500,https://turbo.az/autos/10382450-mercedes-vito-115-cdi,Mercedes,Vito 115 CDI,2008,2.1,270000,Bakı,18,14210.526315789473
+12400,https://turbo.az/autos/10376276-nissan-sunny,Nissan,Sunny,2008,1.6,290000,Bakı,18,15263.157894736842
+27900,https://turbo.az/autos/10305354-bmw-528,BMW,528,2015,2.0,155000,Bakı,11,12916.666666666666
+6400,https://turbo.az/autos/10372960-mitsubishi-airtrek,Mitsubishi,Airtrek,2002,2.4,304000,Sumqayıt,24,12160.0
+30900,https://turbo.az/autos/8561722-dongfeng-aeolus-shine-gs,DongFeng,Aeolus Shine GS,2025,1.5,0,Bakı,1,0.0
+44900,https://turbo.az/autos/10340306-mercedes-e-220-d,Mercedes,E 220 d,2017,2.0,175000,Bakı,9,17500.0
+8700,https://turbo.az/autos/10399170-mercedes-e-200,Mercedes,E 200,1998,2.0,446788,Bakı,28,15406.48275862069
+248800,https://turbo.az/autos/10396741-land-rover-range-rover,Land,Rover Range Rover,2025,3.0,14088,Bakı,1,7044.0
+118983,https://turbo.az/autos/9493894-polaris-rzr-pro-r-ultimate,Polaris,RZR Pro R Ultimate,2025,2.0,0,Bakı,1,0.0
+19000,https://turbo.az/autos/10337475-kia-optima,Kia,Optima,2011,2.0,188000,Bakı,15,11750.0
+25000,https://turbo.az/autos/10399169-kia-sportage,Kia,Sportage,2017,2.0,76000,Bakı,9,7600.0
+18900,https://turbo.az/autos/10399167-hyundai-accent,Hyundai,Accent,2013,1.6,148500,Bakı,13,10607.142857142857
+96900,https://turbo.az/autos/10327084-land-rover-range-rover,Land,Rover Range Rover,2020,3.0,32000,Bakı,6,4571.428571428572
+180200,https://turbo.az/autos/10399172-mercedes-s-500-4matic,Mercedes,S 500 4MATIC,2020,3.0,38000,Bakı,6,5428.571428571428
+8800,https://turbo.az/autos/10394884-volkswagen-jetta,Volkswagen,Jetta,2006,2.5,270000,Bakı,20,12857.142857142857
+27000,https://turbo.az/autos/10399166-haval-h6-gt,Haval,H6 GT,2021,2.0,152000,Sumqayıt,5,25333.333333333332
+125800,https://turbo.az/autos/10399165-bmw-840,BMW,840,2023,3.0,69408,Bakı,3,17352.0
+19999,https://turbo.az/autos/10396753-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,249000,Bakı,7,31125.0
+33000,https://turbo.az/autos/10399164-howo-sinotruk,HOWO,Sinotruk,2010,9.5,389795,Bakı,16,22929.117647058825
+15500,https://turbo.az/autos/10343170-kia-rio,Kia,Rio,2013,1.6,196000,Gəncə,13,14000.0
+7800,https://turbo.az/autos/10392365-nissan-teana,Nissan,Teana,2007,2.3,302000,Sumqayıt,19,15100.0
+65500,https://turbo.az/autos/10369945-toyota-rav4,Toyota,RAV4,2026,2.0,0,Bakı,0,0.0
+109900,https://turbo.az/autos/10112101-hyundai-palisade,Hyundai,Palisade,2026,2.5,0,Bakı,0,0.0
+34500,https://turbo.az/autos/10287063-mercedes-e-400-4matic,Mercedes,E 400 4MATIC,2014,3.0,122000,Bakı,12,9384.615384615385
+24100,https://turbo.az/autos/10377571-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,0,Bakı,1,0.0
+22500,https://turbo.az/autos/10394506-jeep-grand-cherokee,Jeep,Grand Cherokee,2011,3.6,217000,Bakı,15,13562.5
+30000,https://turbo.az/autos/9580706-bmw-528,BMW,528,2015,2.0,162000,Bakı,11,13500.0
+21700,https://turbo.az/autos/9755000-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+36400,https://turbo.az/autos/9883952-kia-k5,Kia,K5,2022,1.6,73000,Bakı,4,14600.0
+52000,https://turbo.az/autos/10066256-bmw-x5,BMW,X5,2017,2.0,120000,Bakı,9,12000.0
+9900,https://turbo.az/autos/10195211-bmw-520,BMW,520,2004,2.2,420000,Bakı,22,18260.869565217392
+24000,https://turbo.az/autos/10363797-kia-sportage,Kia,Sportage,2014,2.0,242000,Bakı,12,18615.384615384617
+32300,https://turbo.az/autos/10368645-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+59900,https://turbo.az/autos/10378925-zeekr-001,ZEEKR,001,2024,0.0,126500,Bakı,2,42166.666666666664
+10000,https://turbo.az/autos/10399158-bmw-330,BMW,330,2006,3.0,445800,Gəncə,20,21228.571428571428
+25500,https://turbo.az/autos/10340467-bmw-528,BMW,528,2015,2.0,147000,Bakı,11,12250.0
+28900,https://turbo.az/autos/10196874-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,0,Bakı,1,0.0
+26500,https://turbo.az/autos/10382622-changan-oshan-x5-plus,Changan,Oshan X5 Plus,2026,1.5,0,Bakı,0,0.0
+11500,https://turbo.az/autos/10397645-honda-insight,Honda,Insight,2009,1.3,306000,Bakı,17,17000.0
+10800,https://turbo.az/autos/10399161-kia-ceed,Kia,Ceed,2007,1.4,299158,Bakı,19,14957.9
+29900,https://turbo.az/autos/9989340-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+24500,https://turbo.az/autos/10382716-mercedes-e-250,Mercedes,E 250,2009,1.8,239700,Bakı,17,13316.666666666666
+99790,https://turbo.az/autos/10369663-land-rover-range-rover,Land,Rover Range Rover,2020,3.0,60600,Bakı,6,8657.142857142857
+59900,https://turbo.az/autos/10195694-zeekr-001,ZEEKR,001,2024,0.0,126500,Bakı,2,42166.666666666664
+7700,https://turbo.az/autos/10399154-opel-astra,Opel,Astra,2000,1.6,242000,Bakı,26,8962.962962962964
+74800,https://turbo.az/autos/9874272-mercedes-glb-250-4matic,Mercedes,GLB 250 4MATIC,2021,2.0,51000,Bakı,5,8500.0
+19900,https://turbo.az/autos/10382586-nissan-x-trail,Nissan,X-Trail,2013,2.5,368000,Bakı,13,26285.714285714286
+35800,https://turbo.az/autos/10379883-hyundai-sonata,Hyundai,Sonata,2019,1.6,167000,Bakı,7,20875.0
+2400,https://turbo.az/autos/10399152-lada-vaz-2106,LADA,(VAZ) 2106,1983,1.5,66646,Tovuz,43,1514.6818181818182
+41700,https://turbo.az/autos/10157211-jeep-grand-cherokee,Jeep,Grand Cherokee,2014,3.0,122300,Bakı,12,9407.692307692309
+46700,https://turbo.az/autos/10241186-toyota-land-cruiser,Toyota,Land Cruiser,2012,4.0,155200,Bakı,14,10346.666666666666
+35500,https://turbo.az/autos/10318884-nissan-altima,Nissan,Altima,2019,2.0,45000,Bakı,7,5625.0
+32300,https://turbo.az/autos/10368645-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+9000,https://turbo.az/autos/10390864-opel-astra,Opel,Astra,1999,1.6,400000,Bakı,27,14285.714285714286
+14800,https://turbo.az/autos/10383316-nissan-note,Nissan,Note,2015,1.2,80555,Bakı,11,6712.916666666667
+8400,https://turbo.az/autos/10399142-daewoo-gentra,Daewoo,Gentra,2013,1.5,450000,Xaçmaz,13,32142.85714285714
+127500,https://turbo.az/autos/10399155-bmw-x5,BMW,X5,2023,3.0,12881,Bakı,3,3220.25
+24900,https://turbo.az/autos/10399150-bmw-328,BMW,328,2015,2.0,182692,Bakı,11,15224.333333333334
+23900,https://turbo.az/autos/10136336-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2005,2.7,229000,Bakı,21,10409.09090909091
+35800,https://turbo.az/autos/10153700-changan-qiyuan-a06,Changan,Qiyuan A06,2026,1.5,0,Bakı,0,0.0
+50000,https://turbo.az/autos/10172135-changan-k50-hunter,Changan,K50 (Hunter),2025,2.0,0,Bakı,1,0.0
+137610,https://turbo.az/autos/10331740-audi-q5,Audi,Q5,2026,2.0,0,Bakı,0,0.0
+27000,https://turbo.az/autos/8084689-mercedes-glk-350,Mercedes,GLK 350,2013,3.5,268000,Bakı,13,19142.85714285714
+93500,https://turbo.az/autos/10117384-land-rover-range-rover,Land,Rover Range Rover,2020,3.0,75000,Bakı,6,10714.285714285714
+32300,https://turbo.az/autos/10203056-changan-qiyuan-a07,Changan,Qiyuan A07,2023,1.5,30000,Bakı,3,7500.0
+16900,https://turbo.az/autos/10236922-chevrolet-trax,Chevrolet,Trax,2013,1.4,127000,Bakı,13,9071.42857142857
+29500,https://turbo.az/autos/10358445-toyota-rav4,Toyota,RAV4,2013,2.0,187000,Bakı,13,13357.142857142857
+7200,https://turbo.az/autos/10383412-mercedes-c-200,Mercedes,C 200,1998,2.0,574826,Yevlax,28,19821.58620689655
+44900,https://turbo.az/autos/10385503-hyundai-tucson,Hyundai,Tucson,2023,1.6,72500,Bakı,3,18125.0
+24600,https://turbo.az/autos/10398545-kia-sorento,Kia,Sorento,2010,2.0,198105,Bakı,16,11653.235294117647
+24900,https://turbo.az/autos/10399150-bmw-328,BMW,328,2015,2.0,182692,Bakı,11,15224.333333333334
+31700,https://turbo.az/autos/10399153-hyundai-santa-fe,Hyundai,Santa Fe,2017,2.0,141581,Bakı,9,14158.1
+6500,https://turbo.az/autos/10395883-volkswagen-passat,Volkswagen,Passat,2005,2.0,450000,Bakı,21,20454.545454545456
+16000,https://turbo.az/autos/10212218-toyota-corolla,Toyota,Corolla,2007,1.4,320000,Quba,19,16000.0
+4100,https://turbo.az/autos/10358449-lada-vaz-21011,LADA,(VAZ) 21011,1982,1.3,20000,Qax,44,444.44444444444446
+30000,https://turbo.az/autos/9580706-bmw-528,BMW,528,2015,2.0,162000,Bakı,11,13500.0
+5600,https://turbo.az/autos/10326459-tofas-dogan,Tofas,Dogan,2005,1.6,124000,Sumqayıt,21,5636.363636363636
+15500,https://turbo.az/autos/10396996-daf-95-xf,DAF,95 XF,2002,12.0,1300000,Bakı,24,52000.0
+14900,https://turbo.az/autos/10399148-volkswagen-scirocco,Volkswagen,Scirocco,2009,1.4,238000,Bakı,17,13222.222222222223
+13600,https://turbo.az/autos/10366576-lada-vaz-niva,LADA,(VAZ) Niva,2017,1.7,125000,Bakı,9,12500.0
+23000,https://turbo.az/autos/10365775-toyota-rav4,Toyota,RAV4,2012,2.0,230000,Bakı,14,15333.333333333334
+21500,https://turbo.az/autos/10207882-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2006,2.7,262000,Bakı,20,12476.190476190477
+11000,https://turbo.az/autos/10388671-toyota-prius,Toyota,Prius,2007,1.5,313000,Bakı,19,15650.0
+25900,https://turbo.az/autos/10241237-changan-oshan-x5-plus,Changan,Oshan X5 Plus,2026,1.5,0,Bakı,0,0.0
+2450,https://turbo.az/autos/10399146-saipa-132,Saipa,132,2013,1.3,409217,Bakı,13,29229.785714285714
+37500,https://turbo.az/autos/9983599-toyota-corolla-cross,Toyota,Corolla Cross,2025,2.0,0,Bakı,1,0.0
+115115,https://turbo.az/autos/9161074-polaris-rzr-pro-r-ultimate,Polaris,RZR Pro R Ultimate,2025,2.0,0,Bakı,1,0.0
+12700,https://turbo.az/autos/10399144-chevrolet-cruze,Chevrolet,Cruze,2012,1.4,260000,Bakı,14,17333.333333333332
+1700,https://turbo.az/autos/10399145-lada-vaz-21011,LADA,(VAZ) 21011,1985,1.3,95001,Şamaxı,41,2261.9285714285716
+88500,https://turbo.az/autos/10255196-bmw-x5,BMW,X5,2020,3.0,70000,Bakı,6,10000.0
+68850,https://turbo.az/autos/10087345-mercedes-e-450-4matic,Mercedes,E 450 4MATIC,2018,3.0,125000,Bakı,8,13888.888888888889
+33333,https://turbo.az/autos/10391690-geely-coolray,Geely,Coolray,2024,1.5,33000,Bakı,2,11000.0
+173400,https://turbo.az/autos/10399147-cadillac-escalade,Cadillac,Escalade,2023,3.0,81933,Bakı,3,20483.25
+18800,https://turbo.az/autos/10328681-chevrolet-trax,Chevrolet,Trax,2022,1.4,240275,Gəncə,4,48055.0
+45900,https://turbo.az/autos/9572723-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+82960,https://turbo.az/autos/9732651-li-auto-l9,Li,Auto L9,2024,1.5,49000,Bakı,2,16333.333333333334
+84660,https://turbo.az/autos/10036280-porsche-cayenne-turbo-s,Porsche,Cayenne Turbo S,2016,4.8,124000,Bakı,10,11272.727272727272
+35900,https://turbo.az/autos/10244892-bmw-530,BMW,530,2017,2.0,152000,Bakı,9,15200.0
+36200,https://turbo.az/autos/10169263-porsche-cayenne,Porsche,Cayenne,2012,3.6,168000,Bakı,14,11200.0
+36000,https://turbo.az/autos/10250976-kia-sorento,Kia,Sorento,2017,2.0,215400,Bakı,9,21540.0
+38500,https://turbo.az/autos/10318888-maserati-quattroporte,Maserati,Quattroporte,2011,4.7,179000,Bakı,15,11187.5
+24500,https://turbo.az/autos/10329944-ford-transit,Ford,Transit,1997,2.5,225000,Bakı,29,7500.0
+62730,https://turbo.az/autos/10340285-land-rover-range-rover,Land,Rover Range Rover,2016,3.0,119000,Bakı,10,10818.181818181818
+7799,https://turbo.az/autos/10378278-lada-vaz-2107,LADA,(VAZ) 2107,2011,1.7,77000,Bakı,15,4812.5
+101150,https://turbo.az/autos/10384912-jeep-wrangler,Jeep,Wrangler,2025,2.0,8500,Bakı,1,4250.0
+3700,https://turbo.az/autos/10395418-lada-vaz-2106,LADA,(VAZ) 2106,1996,1.5,71000,Bakı,30,2290.3225806451615
+29800,https://turbo.az/autos/10396732-kia-sportage,Kia,Sportage,2019,2.0,154658,Bakı,7,19332.25
+16800,https://turbo.az/autos/10399143-lexus-rx-350,Lexus,RX 350,2006,3.5,300000,Ağcabədi,20,14285.714285714286
+12900,https://turbo.az/autos/10389350-nissan-tiida,Nissan,Tiida,2011,1.5,97832,Bakı,15,6114.5
+34800,https://turbo.az/autos/10284396-kia-sorento,Kia,Sorento,2016,2.0,198000,Bakı,10,18000.0
+2500,https://turbo.az/autos/10399120-mercedes-190,Mercedes,190,1990,2.0,350000,Bakı,36,9459.45945945946
+21750,https://turbo.az/autos/10372615-lada-vaz-granta,LADA,(VAZ) Granta,2025,1.6,45000,Bakı,1,22500.0
+9200,https://turbo.az/autos/10399141-opel-astra,Opel,Astra,2008,1.3,290000,Bakı,18,15263.157894736842
+31200,https://turbo.az/autos/10379919-changan-qiyuan-q05,Changan,Qiyuan Q05,2026,0.0,126500,Bakı,0,126500.0
+11400,https://turbo.az/autos/10370513-bmw-320,BMW,320,2002,2.2,230000,Bakı,24,9200.0
+25500,https://turbo.az/autos/10257395-changan-cs-75-plus,Changan,CS 75 Plus,2020,2.0,170000,Bakı,6,24285.714285714286
+245000,https://turbo.az/autos/10147138-jaguar-daimler-double-six,Jaguar,Daimler Double-Six,1985,5.3,130,Bakı,41,3.0952380952380953
+11500,https://turbo.az/autos/10370732-toyota-prius,Toyota,Prius,2008,1.5,327000,Sumqayıt,18,17210.526315789473
+15000,https://turbo.az/autos/10243344-bmw-x5,BMW,X5,2002,4.4,246000,Sumqayıt,24,9840.0
+18500,https://turbo.az/autos/9979083-hyundai-azera,Hyundai,Azera,2011,3.0,220000,Bakı,15,13750.0
+24500,https://turbo.az/autos/10264771-mazda-3,Mazda,3,2018,1.5,100000,Bakı,8,11111.111111111111
+67150,https://turbo.az/autos/10353223-bmw-430,BMW,430,2019,2.0,55000,Bakı,7,6875.0
+3330,https://turbo.az/autos/10399140-lada-vaz-2105,LADA,(VAZ) 2105,1985,1.5,19850,Quba,41,472.6190476190476
+3000,https://turbo.az/autos/10399139-lada-vaz-2106,LADA,(VAZ) 2106,1984,1.6,10000,Bakı,42,232.5581395348837
+6200,https://turbo.az/autos/10385060-opel-astra,Opel,Astra,1998,1.6,442279,Bakı,28,15251.0
+14600,https://turbo.az/autos/10384472-nissan-note,Nissan,Note,2013,1.2,79000,Bakı,13,5642.857142857143
+25800,https://turbo.az/autos/10399138-toyota-prius,Toyota,Prius,2019,1.8,148500,Bakı,7,18562.5
+26000,https://turbo.az/autos/10182088-byd-destroyer-05,BYD,Destroyer 05,2024,1.5,83000,Bakı,2,27666.666666666668
+45000,https://turbo.az/autos/10391379-icar-v23,iCar,V23,2025,7500.0,126500,Bakı,1,63250.0
+11300,https://turbo.az/autos/10399137-toyota-prius,Toyota,Prius,2007,1.5,300660,Bakı,19,15033.0
+30900,https://turbo.az/autos/10239050-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+57500,https://turbo.az/autos/10315042-hyundai-santa-fe,Hyundai,Santa Fe,2021,1.6,141000,Bakı,5,23500.0
+31000,https://turbo.az/autos/10358216-kia-k5,Kia,K5,2021,1.6,133000,Bakı,5,22166.666666666668
+33900,https://turbo.az/autos/10375492-mitsubishi-pajero,Mitsubishi,Pajero,2014,3.8,165655,Bakı,12,12742.692307692309
+297500,https://turbo.az/autos/10062742-land-rover-range-rover,Land,Rover Range Rover,2023,3.0,58000,Bakı,3,14500.0
+64900,https://turbo.az/autos/10325551-bmw-530e,BMW,530e,2023,2.0,78000,Bakı,3,19500.0
+6900,https://turbo.az/autos/10329713-dongfeng-aeolus-s30,DongFeng,Aeolus S30,2014,1.6,225000,Bakı,12,17307.69230769231
+34900,https://turbo.az/autos/10342821-toyota-corolla,Toyota,Corolla,2025,1.8,0,Bakı,1,0.0
+18500,https://turbo.az/autos/10369675-kia-sportage,Kia,Sportage,2009,2.0,268000,Bakı,17,14888.888888888889
+37500,https://turbo.az/autos/10377590-man-tgs-18-440,MAN,TGS 18.440,2013,12.0,994000,Bakı,13,71000.0
+25500,https://turbo.az/autos/10399066-kia-sorento,Kia,Sorento,2009,2.0,310000,Bakı,17,17222.222222222223
+18600,https://turbo.az/autos/10399163-mercedes-e-200,Mercedes,E 200,2008,1.8,325526,Bakı,18,17132.947368421053
+11300,https://turbo.az/autos/10399137-toyota-prius,Toyota,Prius,2007,1.5,300660,Bakı,19,15033.0
+15100,https://turbo.az/autos/10396945-nissan-note,Nissan,Note,2017,1.2,40100,Bakı,9,4010.0
+31000,https://turbo.az/autos/10364595-ford-transit,Ford,Transit,2011,2.4,194000,Qax,15,12125.0
+9900,https://turbo.az/autos/10324682-opel-astra,Opel,Astra,2006,1.3,365600,Bakı,20,17409.52380952381
+24900,https://turbo.az/autos/10351352-hyundai-grandeur,Hyundai,Grandeur,2013,2.4,233900,Bakı,13,16707.14285714286
+40500,https://turbo.az/autos/10236186-mercedes-atego-816,Mercedes,Atego 816,2006,4.3,343187,Bakı,20,16342.238095238095
+6700,https://turbo.az/autos/10399134-chevrolet-aveo,Chevrolet,Aveo,2011,1.2,400000,Gəncə,15,25000.0
+28800,https://turbo.az/autos/9716200-byd-song-plus-dm-i,BYD,Song Plus DM-İ,2023,1.5,27000,Bakı,3,6750.0
+17000,https://turbo.az/autos/10197166-ford-transit,Ford,Transit,2007,2.4,255480,Bakı,19,12774.0
+26900,https://turbo.az/autos/10315301-hyundai-sonata,Hyundai,Sonata,2019,2.0,198000,Bakı,7,24750.0
+16900,https://turbo.az/autos/10293757-ford-fusion-north-america,Ford,Fusion (North America),2017,1.5,192200,İsmayıllı,9,19220.0
+18500,https://turbo.az/autos/10399106-mercedes-vito-115-cdi,Mercedes,Vito 115 CDI,2005,2.1,640000,Bakı,21,29090.909090909092
+11600,https://turbo.az/autos/10399132-toyota-corolla,Toyota,Corolla,2005,1.4,472000,Şəki,21,21454.545454545456
+21300,https://turbo.az/autos/10260664-ford-transit,Ford,Transit,2010,2.2,205457,Bakı,16,12085.70588235294
+83500,https://turbo.az/autos/10368903-lynk-co-900,Lynk,& Co 900,2025,1.5,18000,Bakı,1,9000.0
+12000,https://turbo.az/autos/10399133-toyota-prius,Toyota,Prius,2008,1.5,479261,Bakı,18,25224.263157894737
+3750,https://turbo.az/autos/10332597-lada-vaz-21099,LADA,(VAZ) 21099,1996,1.5,198777,Sumqayıt,30,6412.1612903225805
+22200,https://turbo.az/autos/10196003-ford-transit,Ford,Transit,2011,2.2,198363,Bakı,15,12397.6875
+110500,https://turbo.az/autos/10118997-land-rover-range-rover,Land,Rover Range Rover,2020,3.0,155000,Bakı,6,22142.85714285714
+7800,https://turbo.az/autos/10396625-opel-astra,Opel,Astra,1998,1.6,291000,Sumqayıt,28,10034.48275862069
+65450,https://turbo.az/autos/10355035-mitsubishi-pajero-sport,Mitsubishi,Pajero Sport,2023,2.4,59000,Bakı,3,14750.0
+16300,https://turbo.az/autos/10396647-toyota-corolla-fielder,Toyota,Corolla Fielder,2016,1.5,279000,Bakı,10,25363.636363636364
+134000,https://turbo.az/autos/10257808-lexus-lx-450d,Lexus,LX 450d,2018,4.5,149500,Bakı,8,16611.11111111111
+28900,https://turbo.az/autos/10359416-bmw-x6,BMW,X6,2011,3.0,173000,Bakı,15,10812.5
+20000,https://turbo.az/autos/9876797-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+109900,https://turbo.az/autos/9980676-bmw-i5,BMW,i5,2025,14900.0,126500,Bakı,1,63250.0
+64500,https://turbo.az/autos/10297366-toyota-camry,Toyota,Camry,2026,2.0,0,Bakı,0,0.0
+83300,https://turbo.az/autos/10393892-bmw-x7,BMW,X7,2020,3.0,147490,Bakı,6,21070.0
+85000,https://turbo.az/autos/10209172-lexus-lx-570,Lexus,LX 570,2013,5.7,70010,Bakı,13,5000.714285714285
+37000,https://turbo.az/autos/10288130-bmw-330,BMW,330,2019,2.0,119000,Bakı,7,14875.0
+10500,https://turbo.az/autos/10316078-toyota-prius,Toyota,Prius,2008,1.5,300000,Bakı,18,15789.473684210527
+16700,https://turbo.az/autos/10349204-hyundai-avante,Hyundai,Avante,2015,1.6,205000,Bakı,11,17083.333333333332
+18200,https://turbo.az/autos/10357671-ford-fusion-north-america,Ford,Fusion (North America),2018,1.5,168800,Bakı,8,18755.555555555555
+76800,https://turbo.az/autos/10358944-land-rover-range-rover,Land,Rover Range Rover,2018,3.0,228000,Bakı,8,25333.333333333332
+30900,https://turbo.az/autos/10379001-hyundai-santa-fe,Hyundai,Santa Fe,2016,2.0,118500,Bakı,10,10772.727272727272
+16000,https://turbo.az/autos/10396095-lada-vaz-granta,LADA,(VAZ) Granta,2022,1.6,144762,Gəncə,4,28952.4
+10000,https://turbo.az/autos/10375387-mercedes-c-240,Mercedes,C 240,2002,2.6,285680,Bakı,24,11427.2
+31000,https://turbo.az/autos/9838062-mercedes-viano,Mercedes,Viano,2010,2.1,380000,Bakı,16,22352.941176470587
+39900,https://turbo.az/autos/8265094-jac-ld3a3,JAC,LD3A3,2024,2.2,0,Bakı,2,0.0
+16200,https://turbo.az/autos/10399131-infiniti-fx35,Infiniti,FX35,2007,3.5,218300,Bakı,19,10915.0
+137700,https://turbo.az/autos/10301040-bmw-x5,BMW,X5,2021,3.0,41000,Bakı,5,6833.333333333333
+22000,https://turbo.az/autos/10374587-volkswagen-polo,Volkswagen,Polo,2021,1.6,129000,Bakı,5,21500.0
+153450,https://turbo.az/autos/10238433-audi-a6,Audi,A6,2026,3.0,0,Bakı,0,0.0
+36000,https://turbo.az/autos/9930452-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+2600,https://turbo.az/autos/10399096-lada-vaz-2107,LADA,(VAZ) 2107,1988,1.5,195608,Bakı,38,5015.589743589743
+38900,https://turbo.az/autos/10351326-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+18800,https://turbo.az/autos/10119946-hyundai-elantra,Hyundai,Elantra,2015,1.8,265542,Bakı,11,22128.5
+17200,https://turbo.az/autos/10399127-hyundai-accent,Hyundai,Accent,2015,1.6,182241,Bakı,11,15186.75
+135630,https://turbo.az/autos/9430783-audi-q7,Audi,Q7,2025,2.0,0,Bakı,1,0.0
+84830,https://turbo.az/autos/10246090-li-auto-l6,Li,Auto L6,2025,1.5,0,Bakı,1,0.0
+4400,https://turbo.az/autos/10399121-opel-astra,Opel,Astra,1994,1.6,248000,Bakı,32,7515.151515151515
+134640,https://turbo.az/autos/10003032-audi-a6,Audi,A6,2025,2.0,0,Bakı,1,0.0
+101830,https://turbo.az/autos/10246101-li-auto-l7,Li,Auto L7,2025,1.5,0,Bakı,1,0.0
+21500,https://turbo.az/autos/10303892-lada-vaz-niva,LADA,(VAZ) Niva,2025,1.7,16000,Bakı,1,8000.0
+56500,https://turbo.az/autos/10396713-lexus-lx-570,Lexus,LX 570,2013,5.7,273000,Gəncə,13,19500.0
+19800,https://turbo.az/autos/10398320-kia-optima,Kia,Optima,2013,2.0,163187,Bakı,13,11656.214285714286
+57000,https://turbo.az/autos/10331385-bmw-530e,BMW,530e,2019,2.0,55000,Bakı,7,6875.0
+8900,https://turbo.az/autos/10399128-mini-cooper,Mini,Cooper,2009,1.6,251000,Bakı,17,13944.444444444445
+69500,https://turbo.az/autos/10399119-toyota-highlander,Toyota,Highlander,2023,2.5,37000,Bakı,3,9250.0
+21900,https://turbo.az/autos/10369205-chevrolet-equinox,Chevrolet,Equinox,2019,1.5,123000,Bakı,7,15375.0
+87500,https://turbo.az/autos/9023975-bmw-x5,BMW,X5,2019,3.0,125000,Bakı,7,15625.0
+93900,https://turbo.az/autos/9875540-avatr-12,Avatr,12,2026,1.5,0,Bakı,0,0.0
+39500,https://turbo.az/autos/10030442-geely-galaxy-starship-7,Geely,Galaxy Starship 7,2025,1.5,0,Bakı,1,0.0
+64900,https://turbo.az/autos/10355127-toyota-camry,Toyota,Camry,2026,2.0,0,Bakı,0,0.0
+13200,https://turbo.az/autos/10075786-renault-duster,Renault,Duster,2012,2.0,136000,Bakı,14,9066.666666666666
+21000,https://turbo.az/autos/10152132-ford-transit,Ford,Transit,2009,2.4,325000,Bakı,17,18055.555555555555
+10900,https://turbo.az/autos/10184155-mercedes-s-300,Mercedes,S 300,1997,3.0,482000,Bakı,29,16066.666666666666
+18800,https://turbo.az/autos/10276274-kia-optima,Kia,Optima,2015,2.0,204044,Bakı,11,17003.666666666668
+29900,https://turbo.az/autos/10297146-hyundai-elantra,Hyundai,Elantra,2020,2.0,85000,Bakı,6,12142.857142857143
+16400,https://turbo.az/autos/10339082-chevrolet-cruze,Chevrolet,Cruze,2015,1.4,202000,Bakı,11,16833.333333333332
+11800,https://turbo.az/autos/10381581-ford-transit,Ford,Transit,1997,2.5,450000,Gəncə,29,15000.0
+15500,https://turbo.az/autos/10398227-uaz-patriot,UAZ,Patriot,2011,2.7,130000,Bakı,15,8125.0
+4400,https://turbo.az/autos/10399115-opel-vectra,Opel,Vectra,1996,1.6,318000,Bakı,30,10258.064516129032
+45000,https://turbo.az/autos/10374871-changan-deepal-s07,Changan,Deepal S07,2025,1.5,0,Bakı,1,0.0
+22800,https://turbo.az/autos/10368801-kia-optima,Kia,Optima,2011,2.0,156000,Bakı,15,9750.0
+10000,https://turbo.az/autos/10381619-lada-vaz-niva,LADA,(VAZ) Niva,2013,1.7,150000,Bakı,13,10714.285714285714
+14200,https://turbo.az/autos/10299983-volkswagen-jetta,Volkswagen,Jetta,2014,1.8,211000,Bakı,12,16230.76923076923
+2700,https://turbo.az/autos/10399122-lada-vaz-2109,LADA,(VAZ) 2109,1995,1.5,220000,Bakı,31,6875.0
+16800,https://turbo.az/autos/10396799-ford-transit,Ford,Transit,2009,2.4,234000,Bakı,17,13000.0
+182160,https://turbo.az/autos/10388925-mercedes-gle-450-e-4matic,Mercedes,GLE 450 e 4MATIC,2025,2.0,0,Bakı,1,0.0
+11500,https://turbo.az/autos/10399116-hyundai-i30,Hyundai,i30,2007,1.6,287000,Bakı,19,14350.0
+58650,https://turbo.az/autos/10377399-bmw-530e,BMW,530e,2020,2.0,98750,Bakı,6,14107.142857142857
+21500,https://turbo.az/autos/10399001-bmw-330,BMW,330,2015,2.0,176800,Bakı,11,14733.333333333334
+45390,https://turbo.az/autos/7713698-mercedes-e-300,Mercedes,E 300,2017,2.0,165000,Bakı,9,16500.0
+29300,https://turbo.az/autos/10247561-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2008,4.0,274000,Bakı,18,14421.052631578947
+32000,https://turbo.az/autos/10064615-toyota-corolla,Toyota,Corolla,2024,1.8,6000,Bakı,2,2000.0
+36888,https://turbo.az/autos/10331914-kia-sorento,Kia,Sorento,2019,2.0,186000,Bakı,7,23250.0
+30900,https://turbo.az/autos/10399114-bmw-x2,BMW,X2,2018,2.0,157000,Bakı,8,17444.444444444445
+22500,https://turbo.az/autos/10360565-hyundai-avante,Hyundai,Avante,2017,1.6,195000,Bakı,9,19500.0
+112030,https://turbo.az/autos/9611084-bmw-530,BMW,530,2024,2.0,17000,Bakı,2,5666.666666666667
+16000,https://turbo.az/autos/10399113-nissan-altima,Nissan,Altima,2013,3.5,305712,Bakı,13,21836.571428571428
+27800,https://turbo.az/autos/10230951-bmw-330,BMW,330,2017,2.0,155000,Bakı,9,15500.0
+28800,https://turbo.az/autos/10394192-bmw-528,BMW,528,2015,2.0,204117,Salyan,11,17009.75
+96900,https://turbo.az/autos/10382692-daf-xf-480,DAF,XF 480,2016,13.0,1100000,Bakı,10,100000.0
+21900,https://turbo.az/autos/10394197-hyundai-ix35,Hyundai,ix35,2012,2.0,175000,Bakı,14,11666.666666666666
+25700,https://turbo.az/autos/10385883-mercedes-e-200,Mercedes,E 200,2014,2.0,257519,Bakı,12,19809.153846153848
+59900,https://turbo.az/autos/8669900-gwm-great-wall-motor-tank-300,GWM,(Great Wall Motor) Tank 300,2025,2.0,0,Bakı,1,0.0
+31900,https://turbo.az/autos/9560819-changan-nevo-q05,Changan,Nevo Q05,2025,1.5,0,Bakı,1,0.0
+42000,https://turbo.az/autos/10114262-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+119000,https://turbo.az/autos/10373306-bmw-x5,BMW,X5,2024,3.0,56327,Bakı,2,18775.666666666668
+37999,https://turbo.az/autos/8973459-bmw-x4,BMW,X4,2015,2.0,183000,Bakı,11,15250.0
+16000,https://turbo.az/autos/9802183-chevrolet-cobalt,Chevrolet,Cobalt,2026,1.5,0,Bakı,0,0.0
+32500,https://turbo.az/autos/10042916-lexus-rx-350,Lexus,RX 350,2014,3.5,268800,Bakı,12,20676.923076923078
+16200,https://turbo.az/autos/10227150-mercedes-vito,Mercedes,Vito,2008,2.1,349000,Bakı,18,18368.42105263158
+14000,https://turbo.az/autos/10320274-chevrolet-cruze,Chevrolet,Cruze,2016,1.4,124500,Bakı,10,11318.181818181818
+14400,https://turbo.az/autos/10365083-chevrolet-cruze,Chevrolet,Cruze,2016,1.4,171731,Bakı,10,15611.90909090909
+23500,https://turbo.az/autos/10377898-bmw-x6,BMW,X6,2011,4.4,179100,Bakı,15,11193.75
+66300,https://turbo.az/autos/10396416-zeekr-001,ZEEKR,001,2024,11000.0,126500,Bakı,2,42166.666666666664
+25700,https://turbo.az/autos/10385883-mercedes-e-200,Mercedes,E 200,2014,2.0,257519,Bakı,12,19809.153846153848
+21800,https://turbo.az/autos/10394153-kia-sportage,Kia,Sportage,2010,2.0,205000,Bakı,16,12058.823529411764
+36500,https://turbo.az/autos/9244978-kia-sorento,Kia,Sorento,2016,2.0,168000,Bakı,10,15272.727272727272
+30500,https://turbo.az/autos/10088654-hyundai-grandeur,Hyundai,Grandeur,2017,2.4,280000,Bakı,9,28000.0
+197880,https://turbo.az/autos/10061825-toyota-land-cruiser,Toyota,Land Cruiser,2026,3.5,0,Bakı,0,0.0
+24777,https://turbo.az/autos/10399109-toyota-camry,Toyota,Camry,2014,2.5,207000,Bakı,12,15923.076923076924
+24500,https://turbo.az/autos/10377483-ford-transit,Ford,Transit,2011,2.4,306031,Bakı,15,19126.9375
+62500,https://turbo.az/autos/10357410-daf-105-xf,DAF,105 XF,2010,12.0,1000001,Masallı,16,58823.58823529412
+11200,https://turbo.az/autos/10384039-mercedes-c-200,Mercedes,C 200,1998,2.0,280000,Bakı,28,9655.172413793103
+49900,https://turbo.az/autos/10229377-leapmotor-c16,Leapmotor,C16,2024,1.5,0,Bakı,2,0.0
+10800,https://turbo.az/autos/10332587-kia-ceed-sw,Kia,Ceed SW,2007,1.4,356000,Bakı,19,17800.0
+49980,https://turbo.az/autos/9636379-toyota-corolla-cross,Toyota,Corolla Cross,2026,2.0,0,Bakı,0,0.0
+28500,https://turbo.az/autos/10391338-kia-k5,Kia,K5,2020,1.6,176000,Bakı,6,25142.85714285714
+41500,https://turbo.az/autos/9431297-byd-song-plus-dm-i,BYD,Song Plus DM-İ,2024,1.5,0,Bakı,2,0.0
+53550,https://turbo.az/autos/9680470-toyota-corolla-cross,Toyota,Corolla Cross,2026,2.0,0,Bakı,0,0.0
+25800,https://turbo.az/autos/10399101-kamaz-43101,KamAz,43101,2001,11.0,905600,Yevlax,25,34830.769230769234
+34500,https://turbo.az/autos/10251067-vgv-u75-plus,VGV,U75 Plus,2024,2.0,23000,Bakı,2,7666.666666666667
+53550,https://turbo.az/autos/10058608-toyota-corolla-cross,Toyota,Corolla Cross,2026,2.0,0,Bakı,0,0.0
+21300,https://turbo.az/autos/10399060-mercedes-cla-200,Mercedes,CLA 200,2013,1.6,230000,Bakı,13,16428.571428571428
+48500,https://turbo.az/autos/10399104-toyota-rav4,Toyota,RAV4,2022,2.0,48924,Bakı,4,9784.8
+20000,https://turbo.az/autos/10372471-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,13000,Sumqayıt,1,6500.0
+136850,https://turbo.az/autos/10088362-denza-n9,Denza,N9,2025,2.0,0,Bakı,1,0.0
+93500,https://turbo.az/autos/10202689-ford-f-150,Ford,F-150,2023,67000.0,126500,Bakı,3,31625.0
+49980,https://turbo.az/autos/10058594-toyota-corolla-cross,Toyota,Corolla Cross,2026,2.0,0,Bakı,0,0.0
+24300,https://turbo.az/autos/9500932-changan-eado,Changan,Eado,2025,1.5,0,Bakı,1,0.0
+340900,https://turbo.az/autos/9620968-bmw-m5,BMW,M5,2025,4.4,0,Bakı,1,0.0
+85900,https://turbo.az/autos/9981958-gwm-great-wall-motor-tank-400,GWM,(Great Wall Motor) Tank 400,2026,2.0,0,Bakı,0,0.0
+136900,https://turbo.az/autos/10389715-volkswagen-id-era-9x,Volkswagen,ID.Era 9X,2026,1.5,0,Bakı,0,0.0
+21900,https://turbo.az/autos/10272879-hyundai-accent,Hyundai,Accent,2022,1.6,78000,Bakı,4,15600.0
+46900,https://turbo.az/autos/10302627-jeep-wrangler,Jeep,Wrangler,2014,3.6,175000,Sumqayıt,12,13461.538461538461
+29100,https://turbo.az/autos/10308518-toyota-corolla,Toyota,Corolla,2025,1.8,0,Bakı,1,0.0
+23800,https://turbo.az/autos/10312445-hyundai-elantra,Hyundai,Elantra,2019,2.0,57000,Bakı,7,7125.0
+22500,https://turbo.az/autos/10339790-nissan-juke,Nissan,Juke,2012,1.6,85000,Bakı,14,5666.666666666667
+23700,https://turbo.az/autos/10364859-kia-sportage,Kia,Sportage,2014,2.0,241402,Bakı,12,18569.384615384617
+15300,https://turbo.az/autos/10388022-lada-vaz-niva,LADA,(VAZ) Niva,2015,1.7,150000,Bakı,11,12500.0
+56500,https://turbo.az/autos/10388633-bmw-x5,BMW,X5,2015,3.0,315360,Bakı,11,26280.0
+74800,https://turbo.az/autos/10211321-mercedes-e-300-de,Mercedes,E 300 de,2021,2.0,37000,Bakı,5,6166.666666666667
+105400,https://turbo.az/autos/10318035-bmw-m3,BMW,M3,2018,3.0,93725,Bakı,8,10413.888888888889
+20500,https://turbo.az/autos/10399102-land-rover-range-rover,Land,Rover Range Rover,2009,4.2,295000,Bakı,17,16388.88888888889
+194820,https://turbo.az/autos/10061677-toyota-land-cruiser,Toyota,Land Cruiser,2026,3.3,0,Bakı,0,0.0
+31500,https://turbo.az/autos/10399100-hyundai-sonata,Hyundai,Sonata,2016,2.0,70000,Bakı,10,6363.636363636364
+10700,https://turbo.az/autos/10392059-kia-ceed,Kia,Ceed,2007,1.4,294000,Bakı,19,14700.0
+31500,https://turbo.az/autos/10062588-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+10800,https://turbo.az/autos/10379682-chevrolet-cruze,Chevrolet,Cruze,2015,1.4,286463,Bakı,11,23871.916666666668
+15500,https://turbo.az/autos/9910410-volkswagen-golf,Volkswagen,Golf,2013,1.6,135000,Bakı,13,9642.857142857143
+223550,https://turbo.az/autos/10396692-gmc-yukon,GMC,Yukon,2025,3.0,5427,Bakı,1,2713.5
+32900,https://turbo.az/autos/10339120-toyota-rav4,Toyota,RAV4,2018,2.5,73000,Bakı,8,8111.111111111111
+61200,https://turbo.az/autos/10399097-lexus-lx-570,Lexus,LX 570,2012,5.7,191000,Bakı,14,12733.333333333334
+29499,https://turbo.az/autos/9769994-changan-cs-55-plus,Changan,CS 55 Plus,2025,1.5,0,Bakı,1,0.0
+19500,https://turbo.az/autos/10399095-hyundai-sonata,Hyundai,Sonata,2009,2.4,173000,Xaçmaz,17,9611.111111111111
+24899,https://turbo.az/autos/9954966-byd-destroyer-05,BYD,Destroyer 05,2025,1.5,0,Bakı,1,0.0
+66900,https://turbo.az/autos/10398241-avatr-07,Avatr,07,2026,1.5,0,Bakı,0,0.0
+16500,https://turbo.az/autos/10399093-mercedes-e-320,Mercedes,E 320,2000,3.2,225632,Ağdam,26,8356.74074074074
+16500,https://turbo.az/autos/10399094-kia-rio,Kia,Rio,2012,1.4,239000,Bakı,14,15933.333333333334
+33000,https://turbo.az/autos/9641378-changan-cs-55-plus,Changan,CS 55 Plus,2025,1.5,0,Bakı,1,0.0
+66130,https://turbo.az/autos/10056869-toyota-camry,Toyota,Camry,2026,2.5,0,Bakı,0,0.0
+38199,https://turbo.az/autos/9777363-changan-qiyuan-q07,Changan,Qiyuan Q07,2025,1.5,0,Bakı,1,0.0
+10500,https://turbo.az/autos/9435246-toyota-prius,Toyota,Prius,2007,1.5,225000,Bakı,19,11250.0
+28800,https://turbo.az/autos/10368469-hyundai-tucson,Hyundai,Tucson,2017,2.0,149669,Bakı,9,14966.9
+15900,https://turbo.az/autos/10376093-chevrolet-cruze,Chevrolet,Cruze,2015,1.4,220000,Bakı,11,18333.333333333332
+74900,https://turbo.az/autos/8648345-gac-m8,GAC,M8,2025,2.0,0,Bakı,1,0.0
+29499,https://turbo.az/autos/9469617-changan-uni-z,Changan,Uni-Z,2025,1.5,0,Bakı,1,0.0
+70700,https://turbo.az/autos/10164819-gac-s7,GAC,S7,2025,1.5,900,Bakı,1,450.0
+80580,https://turbo.az/autos/10368894-toyota-rav4,Toyota,RAV4,2026,2.5,0,Bakı,0,0.0
+20500,https://turbo.az/autos/10213088-nissan-kicks,Nissan,Kicks,2017,1.6,124751,Bakı,9,12475.1
+80000,https://turbo.az/autos/10352053-volvo-xc90,Volvo,XC90,2021,2.0,83500,Bakı,5,13916.666666666666
+70000,https://turbo.az/autos/10378557-kia-sorento,Kia,Sorento,2025,1.6,5600,Bakı,1,2800.0
+23800,https://turbo.az/autos/10392722-chevrolet-malibu,Chevrolet,Malibu,2023,1.5,65500,Bakı,3,16375.0
+24300,https://turbo.az/autos/10394833-bmw-528,BMW,528,2016,2.0,172000,Bakı,10,15636.363636363636
+12700,https://turbo.az/autos/10397878-mercedes-c-200,Mercedes,C 200,1998,2.0,410000,Bakı,28,14137.931034482759
+71500,https://turbo.az/autos/10398129-hyundai-grandeur,Hyundai,Grandeur,2024,1.6,50000,Bakı,2,16666.666666666668
+9500,https://turbo.az/autos/10398829-mercedes-e-200,Mercedes,E 200,1998,2.2,797000,Bakı,28,27482.758620689656
+15900,https://turbo.az/autos/10376093-chevrolet-cruze,Chevrolet,Cruze,2015,1.4,220000,Bakı,11,18333.333333333332
+76330,https://turbo.az/autos/8923227-toyota-camry,Toyota,Camry,2026,2.5,0,Bakı,0,0.0
+70700,https://turbo.az/autos/10361891-land-rover-range-rover,Land,Rover Range Rover,2016,3.0,163000,Bakı,10,14818.181818181818
+31500,https://turbo.az/autos/10399091-toyota-land-cruiser-prado,Toyota,Land Cruiser Prado,2008,2.7,300000,Şirvan,18,15789.473684210527
+25500,https://turbo.az/autos/10399066-kia-sorento,Kia,Sorento,2009,2.0,310000,Bakı,17,17222.222222222223
+12500,https://turbo.az/autos/10394161-hyundai-sonata,Hyundai,Sonata,2008,2.4,236000,Bakı,18,12421.052631578947
+24000,https://turbo.az/autos/10399082-mercedes-viano,Mercedes,Viano,2010,2.1,346000,Bakı,16,20352.941176470587
+19900,https://turbo.az/autos/10369838-byd-seal-05,BYD,Seal 05,2025,1.5,0,Bakı,1,0.0
+29300,https://turbo.az/autos/10326297-hyundai-santa-fe,Hyundai,Santa Fe,2016,2.0,206000,Bakı,10,18727.272727272728
+38250,https://turbo.az/autos/10346225-toyota-frontlander,Toyota,Frontlander,2025,2.0,19500,Bakı,1,9750.0
+12500,https://turbo.az/autos/10399090-mercedes-e-240,Mercedes,E 240,1998,2.4,264256,Bakı,28,9112.275862068966
+14200,https://turbo.az/autos/10281315-kia-forte,Kia,Forte,2012,2.4,180550,Şirvan,14,12036.666666666666
+25900,https://turbo.az/autos/9860806-kaiyi-x3,KAIYI,X3,2025,1.5,0,Bakı,1,0.0
+2700,https://turbo.az/autos/10399087-volkswagen-golf,Volkswagen,Golf,1990,1.6,328352,Bərdə,36,8874.378378378378
+16186,https://turbo.az/autos/10399089-khazar-ld,Khazar,LD,2024,1.7,120000,Bakı,2,40000.0
+23900,https://turbo.az/autos/9860753-kaiyi-e5,KAIYI,E5,2025,1.5,0,Bakı,1,0.0
+56700,https://turbo.az/autos/10204285-lexus-gs-300h,Lexus,GS 300h,2018,2.5,120000,Bakı,8,13333.333333333334
+212500,https://turbo.az/autos/10399086-porsche-cayenne-coupe,Porsche,Cayenne Coupe,2024,3.0,29501,Bakı,2,9833.666666666666
+39900,https://turbo.az/autos/10248840-toyota-camry,Toyota,Camry,2020,2.5,126000,Bakı,6,18000.0
+11900,https://turbo.az/autos/10399084-ford-transit,Ford,Transit,2000,2.5,525432,Ağdaş,26,19460.444444444445
+83900,https://turbo.az/autos/8441455-gwm-great-wall-motor-tank-500,GWM,(Great Wall Motor) Tank 500,2025,2.0,0,Bakı,1,0.0
+6500,https://turbo.az/autos/10398785-mercedes-200-d,Mercedes,200 D,1991,2.0,450000,Astara,35,12500.0
+39700,https://turbo.az/autos/7896177-land-rover-rr-evoque,Land,Rover RR Evoque,2015,2.0,185000,Sumqayıt,11,15416.666666666666
+42900,https://turbo.az/autos/9793826-gwm-great-wall-motor-poer,GWM,(Great Wall Motor) Poer,2026,2.0,0,Bakı,0,0.0
+43900,https://turbo.az/autos/10172720-changan-deepal-s05,Changan,Deepal S05,2025,1.5,0,Bakı,1,0.0
+22700,https://turbo.az/autos/10210413-changan-eado,Changan,Eado,2025,1.5,0,Bakı,1,0.0
+28300,https://turbo.az/autos/10229646-changan-cs-55-plus,Changan,CS 55 Plus,2025,1.5,0,Bakı,1,0.0
+59900,https://turbo.az/autos/10397088-toyota-land-cruiser,Toyota,Land Cruiser,2014,4.6,134525,Bakı,12,10348.076923076924
+28000,https://turbo.az/autos/10111829-mazda-cx-9,Mazda,CX-9,2014,3.7,183000,Bakı,12,14076.923076923076
+33999,https://turbo.az/autos/10237666-bmw-520d,BMW,520d,2016,2.0,120000,Bakı,10,10909.09090909091
+14000,https://turbo.az/autos/10320274-chevrolet-cruze,Chevrolet,Cruze,2016,1.4,124500,Bakı,10,11318.181818181818
+37800,https://turbo.az/autos/10356106-hyundai-sonata,Hyundai,Sonata,2022,2.0,58339,Bakı,4,11667.8
+21900,https://turbo.az/autos/10369126-bmw-528,BMW,528,2013,2.0,261000,Bakı,13,18642.85714285714
+5600,https://turbo.az/autos/10383564-lada-vaz-2107,LADA,(VAZ) 2107,2005,1.6,82510,Bakı,21,3750.4545454545455
+15400,https://turbo.az/autos/10386323-mercedes-e-200,Mercedes,E 200,2005,2.2,356278,Sumqayıt,21,16194.454545454546
+13500,https://turbo.az/autos/10394156-nissan-tiida,Nissan,Tiida,2011,1.5,90000,Bakı,15,5625.0
+39700,https://turbo.az/autos/7896177-land-rover-rr-evoque,Land,Rover RR Evoque,2015,2.0,185000,Sumqayıt,11,15416.666666666666
+42900,https://turbo.az/autos/9793826-gwm-great-wall-motor-poer,GWM,(Great Wall Motor) Poer,2026,2.0,0,Bakı,0,0.0
+17600,https://turbo.az/autos/10153143-nissan-note,Nissan,Note,2018,1.2,61000,Sumqayıt,8,6777.777777777777
+15700,https://turbo.az/autos/10399057-lada-vaz-niva,LADA,(VAZ) Niva,2021,1.7,94000,Bakı,5,15666.666666666666
+42900,https://turbo.az/autos/9786076-gwm-great-wall-motor-poer,GWM,(Great Wall Motor) Poer,2026,2.0,0,Bakı,0,0.0
+16500,https://turbo.az/autos/10198441-toyota-aqua,Toyota,Aqua,2017,1.5,190000,Bakı,9,19000.0
+98500,https://turbo.az/autos/9475522-gwm-great-wall-motor-wey-80,GWM,(Great Wall Motor) WEY 80,2025,1.5,0,Bakı,1,0.0
+3000,https://turbo.az/autos/10399081-renault-symbol,Renault,Symbol,2007,1.4,216000,Sumqayıt,19,10800.0
+31500,https://turbo.az/autos/10366387-hyundai-santa-fe,Hyundai,Santa Fe,2014,2.4,152000,Bakı,12,11692.307692307691
+65500,https://turbo.az/autos/10388747-toyota-rav4,Toyota,RAV4,2026,2.0,0,Bakı,0,0.0
+33000,https://turbo.az/autos/10399054-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,5000.0,126500,Bakı,1,63250.0
+35600,https://turbo.az/autos/10288865-bmw-530,BMW,530,2018,2.0,182000,Bakı,8,20222.222222222223
+45000,https://turbo.az/autos/10276065-mercedes-gl-350-4matic,Mercedes,GL 350 4MATIC,2013,3.0,245176,Bakı,13,17512.571428571428
+85900,https://turbo.az/autos/10170678-gwm-great-wall-motor-tank-400,GWM,(Great Wall Motor) Tank 400,2026,2.0,0,Bakı,0,0.0
+59160,https://turbo.az/autos/10390746-toyota-rav4,Toyota,RAV4,2022,2.5,40000,Bakı,4,8000.0
+22900,https://turbo.az/autos/10348634-kia-forte,Kia,Forte,2016,2.0,85000,Bakı,10,7727.272727272727
+24800,https://turbo.az/autos/10372284-kia-forte,Kia,Forte,2019,2.0,67000,Bakı,7,8375.0
+32300,https://turbo.az/autos/9620679-changan-cs-55-plus,Changan,CS 55 Plus,2025,1.5,0,Bakı,1,0.0
+30300,https://turbo.az/autos/9478903-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,0,Bakı,1,0.0
+30300,https://turbo.az/autos/9432250-changan-qiyuan-q05,Changan,Qiyuan Q05,2025,1.5,0,Bakı,1,0.0
+50900,https://turbo.az/autos/10396671-hyundai-tucson,Hyundai,Tucson,2024,1.6,24700,Bakı,2,8233.333333333334
+92310,https://turbo.az/autos/10389254-mercedes-g-63-amg,Mercedes,G 63 AMG,2013,5.5,166000,Bakı,13,11857.142857142857
+68680,https://turbo.az/autos/10024314-bmw-i3,BMW,i3,2025,5500.0,126500,Bakı,1,63250.0
+69900,https://turbo.az/autos/8433146-gwm-great-wall-motor-tank-300,GWM,(Great Wall Motor) Tank 300,2026,2.0,0,Bakı,0,0.0
